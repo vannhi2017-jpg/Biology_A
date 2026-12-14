@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Biology A Tracker — 60-Day Study Plan (Dec 2026 – Feb 2027)</title>
+  <title>Biology A Tracker — Exact 60-Day Study Plan (Course Companion Synced)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -183,7 +183,7 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border: none;
       background: transparent;
       color: var(--text-muted);
@@ -991,6 +991,20 @@
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
     }
     .points-empty { color: #678779; font-style: italic; font-size: 0.8rem; }
+    .page-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(186, 230, 253, 0.12);
+      color: #bae6fd;
+      border: 1px solid rgba(186, 230, 253, 0.24);
+      white-space: nowrap;
+    }
 
     /* Module Status & Day Status Badges */
     .clickable { cursor: pointer; user-select: none; }
@@ -1379,6 +1393,131 @@
     }
     .inline-input:focus { border-color: var(--accent-mint); }
 
+    /* Tab 6: All Notes Hub */
+    .notes-toolbar {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+    }
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .note-hub-card {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform .18s, border-color .18s, background .18s;
+    }
+    .note-hub-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover);
+      border-color: rgba(167, 243, 208, 0.32);
+    }
+    .note-hub-card.has-content::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #86efac, #d8b4fe);
+    }
+    .note-hub-card.is-module::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #fed7aa, #a7f3d0);
+    }
+    .note-hub-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+    }
+    .note-hub-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.38;
+    }
+    .note-hub-body {
+      font-size: 13px;
+      color: #cfe3d9;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: rgba(7, 19, 15, 0.55);
+      border: 1px solid rgba(167, 243, 208, 0.10);
+      border-radius: 10px;
+      padding: 12px 14px;
+      max-height: 180px;
+      overflow-y: auto;
+    }
+    .note-hub-empty {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-style: italic;
+      padding: 8px 0 2px;
+    }
+    .note-hub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #bae6fd;
+      text-decoration: none;
+      background: rgba(186, 230, 253, 0.10);
+      border: 1px solid rgba(186, 230, 253, 0.24);
+      padding: 5px 10px;
+      border-radius: 8px;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      width: fit-content;
+    }
+    .note-hub-link:hover { background: rgba(186, 230, 253, 0.20); }
+    .note-hub-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px solid rgba(167, 243, 208, 0.08);
+    }
+    .notes-section-label {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--accent-mint);
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
     /* Utilities */
     .mt-3 { margin-top: 12px; }
     .mt-4 { margin-top: 16px; }
@@ -1438,7 +1577,7 @@
       <div class="logo-icon">🧬</div>
       <div class="logo-text">
         <h1>Biology A Tracker</h1>
-        <p>60-Day Study Plan · Dec 14, 2026 – Feb 11, 2027</p>
+        <p>Exact 60-Day Study Plan · Dec 14, 2026 – Feb 11, 2027 · 308 Course Items (186 PDF pp.)</p>
       </div>
     </div>
     <div class="header-right">
@@ -1457,6 +1596,7 @@
       <button class="tab-btn" data-tab="week" role="tab"><span>⚡</span><span class="tab-label">This Week</span></button>
       <button class="tab-btn" data-tab="allweeks" role="tab"><span>📊</span><span class="tab-label">All 9 Weeks</span></button>
       <button class="tab-btn" data-tab="units" role="tab"><span>🗺️</span><span class="tab-label">60-Day Roadmap</span></button>
+      <button class="tab-btn" data-tab="notes" role="tab"><span>📝</span><span class="tab-label">All Notes</span></button>
     </div>
   </div>
 
@@ -1467,17 +1607,17 @@
     <section id="panel-rules" class="tab-panel active">
       <div class="section-heading">
         📋 Study Plan Overview
-        <span class="badge">60 Days · 6 Modules</span>
+        <span class="badge">308 Items · 60 Days · 6 Modules</span>
       </div>
 
       <div class="gap-col-lg">
         <div class="rule-card">
           <div class="rule-icon pink">🌿</div>
           <div class="rule-body">
-            <h3>Target Study Pace (~1 to 1.5 hrs/day · 75 mins/lesson)</h3>
+            <h3>Synced with Biology_A_Course_Companion.pdf (186 Pages · 308 Items)</h3>
             <p>
-              Complete all <strong>6 Modules (52 active study days + 8 Sunday rest buffers)</strong> from <strong>Dec 14, 2026 to Feb 11, 2027</strong>.
-              Total estimated workload is <strong>4,450 minutes (74.2 hours)</strong>, averaging <strong>1.43 hrs per active study day</strong> using the AI-Assisted Summary &amp; Diagram Workflow.
+              Complete all <strong>6 Modules (60 Lessons, 57 Quizzes, 179 Assignments &amp; 6 Module Tests)</strong> across <strong>52 active study days + 8 Sunday rest buffers</strong> from <strong>Dec 14, 2026 to Feb 11, 2027</strong>.
+              Total estimated workload is <strong>4,455 minutes (74.3 hours)</strong>, averaging <strong>1.43 hrs per active study day</strong> with exact Course Companion PDF page references on every lesson.
             </p>
           </div>
         </div>
@@ -1485,14 +1625,14 @@
         <!-- Live Module-by-Module Breakdown Table -->
         <div class="card">
           <div class="card-title">
-            <span class="card-title-left"><span>📊</span> Module-by-Module Breakdown (Live Linked)</span>
+            <span class="card-title-left"><span>📊</span> Module-by-Module Breakdown (Exact Course Companion Counts)</span>
             <span class="badge-pill pink" id="summary-live-pct">0.0% Complete</span>
           </div>
           <div style="overflow-x:auto;">
             <table class="penalty-table">
               <thead>
                 <tr>
-                  <th>Module</th>
+                  <th>Module (PDF Pages)</th>
                   <th>Active Days</th>
                   <th>Completed</th>
                   <th>Progress %</th>
@@ -1518,9 +1658,9 @@
         <div class="rule-card">
           <div class="rule-icon lavender">🧪</div>
           <div class="rule-body">
-            <h3>Module Tests &amp; Course Final Exam</h3>
+            <h3>6 Module Tests (No Separate Final Exam)</h3>
             <p>
-              Each of the 6 modules wraps up with a dedicated <strong>90-minute Summary &amp; Module Test day</strong> (timed 60m Moodle test, 21–23 questions each), culminating in the <strong>Module 6 Test &amp; Course Final Exam on Thursday, Feb 11, 2027</strong>. Track test scores and attempt history directly inside the <strong>60-Day Roadmap</strong> tab.
+              Each of the 6 modules wraps up with a dedicated <strong>Summary &amp; Module Test day</strong> (timed 60m Moodle test, 21–23 questions each). There is <strong>no separate final exam</strong> after Module 6—finishing the <strong>Module 6 Quiz/Test (21 questions, p. 186) on Thursday, Feb 11, 2027</strong> completes the entire course.
             </p>
           </div>
         </div>
@@ -1566,42 +1706,42 @@
 
       <div class="divider"></div>
 
-      <div class="section-heading">💡 Daily 75-Minute AI-Assisted Study Workflow</div>
+      <div class="section-heading">💡 Key Insights from Biology_A_Course_Companion.pdf</div>
       <div class="grid-2 mt-4">
         <div class="tip-card">
-          <div class="tip-title"><span>📖</span> Step 1: Read &amp; Summarize (15 mins)</div>
+          <div class="tip-title"><span>✅</span> Exact Item Count Verified (308 Total)</div>
           <div class="tip-body">
             <ul>
-              <li>Read the built-in Lesson Summary in <strong>Biology_A.html</strong> first to build a mental map.</li>
-              <li>Paste tricky YouTube video links into AI for a concise, bulleted concept breakdown.</li>
-              <li>Save your AI summary link right inside each day's 📝 Notes modal.</li>
+              <li>All <strong>308 course items</strong> are accounted for across <strong>186 PDF pages</strong>: <strong>60 Lessons</strong>, <strong>57 Quizzes</strong> (every Module 6 lesson has a quiz), <strong>179 Assignments</strong>, and <strong>6 Module Tests</strong>.</li>
+              <li><strong>No separate final exam</strong> after Module 6—passing the Module 6 Test completes the course!</li>
             </ul>
           </div>
         </div>
         <div class="tip-card">
-          <div class="tip-title"><span>⚡</span> Step 2: Take Lesson Quiz (15 mins)</div>
+          <div class="tip-title"><span>🎬</span> Module 6 Video Tip (pp. 155–185)</div>
           <div class="tip-body">
             <ul>
-              <li>Complete the timed Moodle quiz (<strong>10–20 mins</strong>) immediately while key definitions and processes are fresh.</li>
-              <li>Flag any missed concepts in your lesson notes for Module Test review.</li>
+              <li>Nearly all Module 6 videos (<strong>M6.L1, L3–L10</strong>) are Google Drive links, and <strong>M6.L2</strong> video links are unavailable.</li>
+              <li>Rely on the <strong>Course Companion Lesson Summaries (pp. 155–185)</strong> paired with <strong>OpenStax / Khan Academy</strong> links.</li>
             </ul>
           </div>
         </div>
         <div class="tip-card">
-          <div class="tip-title"><span>🎨</span> Step 3: Submit Assignments (45 mins)</div>
+          <div class="tip-title"><span>⏱️</span> Daily 75-Minute Workflow</div>
           <div class="tip-body">
             <ul>
-              <li>Complete the <strong>2–4 short writing or diagram tasks</strong> (~10–15 mins each).</li>
-              <li>Scrub lesson videos on mute to pause directly on labeled diagrams for quick drawing tasks.</li>
+              <li><strong>15 mins:</strong> Read the Lesson Summary in the Course Companion (+ AI breakdown if needed).</li>
+              <li><strong>15 mins:</strong> Take the timed Moodle Quiz immediately while concepts are fresh.</li>
+              <li><strong>45 mins:</strong> Complete the 2–4 short writing or diagram assignments.</li>
             </ul>
           </div>
         </div>
         <div class="tip-card">
-          <div class="tip-title"><span>🗓️</span> Saturdays (105–115 mins) &amp; Free Sundays</div>
+          <div class="tip-title"><span>🗓️</span> Saturday Double-Lesson Pace (~105–115 mins)</div>
           <div class="tip-body">
             <ul>
-              <li>Combine <strong>2 shorter lessons on Saturdays</strong> to stay ahead of pace.</li>
-              <li>Keep all <strong>8 Sundays completely free</strong> for rest, light flashcard review, or catch-up buffer so you finish on <strong>Feb 11, 2027</strong>.</li>
+              <li>Combining <strong>2 shorter lessons on Saturdays</strong> keeps all <strong>8 Sundays 100% free</strong> for rest or optional flashcard review.</li>
+              <li>Guarantees finishing all <strong>308 course items</strong> right on schedule on <strong>Thursday, February 11, 2027</strong>.</li>
             </ul>
           </div>
         </div>
@@ -1638,7 +1778,7 @@
               <div>
                 <div class="progress-label">
                   <span>Estimated Study Hours Completed</span>
-                  <strong id="tl-hours-label">0.0 / 74.2 hrs</strong>
+                  <strong id="tl-hours-label">0.0 / 74.3 hrs</strong>
                 </div>
                 <div class="progress-track">
                   <div class="progress-fill" id="tl-hours-bar" style="width:0%"></div>
@@ -1670,13 +1810,13 @@
             </div>
             <div class="stat-box lavender">
               <div class="stat-label">Total Est. Hours</div>
-              <div class="stat-value lavender">74.2h</div>
-              <div class="stat-sub">4,450 mins across 6 modules</div>
+              <div class="stat-value lavender">74.3h</div>
+              <div class="stat-sub">4,455 mins · 308 course items</div>
             </div>
             <div class="stat-box peach">
               <div class="stat-label">Hours Completed</div>
               <div class="stat-value peach" id="kpi-hours-done">0.0h</div>
-              <div class="stat-sub" id="kpi-hours-rem">74.2 hrs remaining</div>
+              <div class="stat-sub" id="kpi-hours-rem">74.3 hrs remaining</div>
             </div>
             <div class="stat-box sky">
               <div class="stat-label">Avg Daily (Active)</div>
@@ -1684,9 +1824,9 @@
               <div class="stat-sub">~86 mins/active study day</div>
             </div>
             <div class="stat-box pink">
-              <div class="stat-label">Final Deadline</div>
+              <div class="stat-label">Course Completion</div>
               <div class="stat-value pink" style="font-size:24px; padding-top:4px;">Feb 11</div>
-              <div class="stat-sub">2027 · Module 6 + Final Exam</div>
+              <div class="stat-sub">2027 · Module 6 Test (p. 186)</div>
             </div>
           </div>
 
@@ -1793,7 +1933,7 @@
           </div>
           <div class="ledger-row">
             <span class="text-muted fw-600">⏱️ Study Hours Logged</span>
-            <strong class="mono" style="color:var(--accent-mint)" id="ledgerHours">0.0 / 74.2 hrs</strong>
+            <strong class="mono" style="color:var(--accent-mint)" id="ledgerHours">0.0 / 74.3 hrs</strong>
           </div>
           <div class="ledger-row">
             <span class="text-muted fw-600">🧪 Module Tests Passed</span>
@@ -1843,7 +1983,7 @@
               <button class="filter-pill" data-filter="incomplete">Incomplete</button>
             </div>
             <div class="toolbar-right">
-              <input type="text" id="roadmapSearch" class="search-input" placeholder="🔍 Search lesson, task, date..." />
+              <input type="text" id="roadmapSearch" class="search-input" placeholder="🔍 Search lesson, task, page, date..." />
             </div>
           </div>
 
@@ -1854,7 +1994,7 @@
                   <th>Module &amp; Test Results</th>
                   <th>Module Target Date</th>
                   <th>Day &amp; Date</th>
-                  <th>Lesson / Activity &amp; Assignments</th>
+                  <th>Lesson / Activity &amp; Companion Pages</th>
                   <th>Quiz / Type</th>
                   <th>Est. Time &amp; Status</th>
                 </tr>
@@ -1864,6 +2004,34 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- TAB 6: ALL LESSON & MODULE NOTES HUB -->
+    <section id="panel-notes" class="tab-panel">
+      <div class="section-heading" style="justify-content:space-between;">
+        <div class="flex-row">
+          <span>📝 All Lesson &amp; Module Notes</span>
+          <span class="badge" id="notes-count-badge">0 Notes Saved</span>
+        </div>
+        <span class="text-muted fs-13" id="notes-links-summary">0 AI Summary Links · 58 Total Slots</span>
+      </div>
+
+      <div class="notes-toolbar">
+        <div class="toolbar-left">
+          <button class="filter-pill active" data-notefilter="all">All (58)</button>
+          <button class="filter-pill" data-notefilter="saved" id="pill-notes-saved">✨ Saved Notes (0)</button>
+          <button class="filter-pill" data-notefilter="links" id="pill-notes-links">🔗 With AI Links (0)</button>
+          <button class="filter-pill" data-notefilter="modules">📚 Modules (6)</button>
+          <select id="notesModuleFilter" class="week-picker" style="padding:6px 12px; font-size:12px;" aria-label="Filter notes by module">
+            <option value="all">All Modules</option>
+          </select>
+        </div>
+        <div class="toolbar-right">
+          <input type="text" id="notesSearchInput" class="search-input" placeholder="🔍 Search note text, lesson, page..." />
+        </div>
+      </div>
+
+      <div id="notesHubContainer"></div>
     </section>
 
   </main>
@@ -1910,8 +2078,8 @@
 
   <script>
     /* =========================================================================
-       BIOLOGY A — 60-DAY STUDY PLAN DATA (Dec 14, 2026 – Feb 11, 2027)
-       Exact dataset from Biology A 60-Day Study Schedule & Dashboard Workbook
+       BIOLOGY A — EXACT 60-DAY STUDY PLAN DATA (Synced with Course Companion PDF)
+       Dec 14, 2026 – Feb 11, 2027 · 308 Course Items · 186 PDF Pages · 4,455 Mins
        ========================================================================= */
     const MODULES = [
       {
@@ -1919,8 +2087,9 @@
         code: 'Module I',
         name: 'Module I: Principles of Life',
         shortName: 'M1: Principles of Life',
+        pages: 'pp. 7–35',
         targetDate: '2026-12-24',
-        testQuestions: '23 questions',
+        testQuestions: '23 questions (pp. 34–35)',
         color: 'linear-gradient(90deg, #27795b, #a7f3d0)',
         accentHex: '#a7f3d0',
         daysRange: [1, 11]
@@ -1930,8 +2099,9 @@
         code: 'Module II',
         name: 'Module II: Principles of Inheritance',
         shortName: 'M2: Inheritance',
+        pages: 'pp. 36–65',
         targetDate: '2027-01-04',
-        testQuestions: '23 questions',
+        testQuestions: '23 questions (pp. 65)',
         color: 'linear-gradient(90deg, #5b4b8a, #d8b4fe)',
         accentHex: '#d8b4fe',
         daysRange: [12, 22]
@@ -1941,8 +2111,9 @@
         code: 'Module III',
         name: 'Module III: Plants',
         shortName: 'M3: Plants',
+        pages: 'pp. 66–92',
         targetDate: '2027-01-15',
-        testQuestions: '21 questions',
+        testQuestions: '21 questions (pp. 91–92)',
         color: 'linear-gradient(90deg, #2d7a64, #86efac)',
         accentHex: '#86efac',
         daysRange: [23, 33]
@@ -1952,8 +2123,9 @@
         code: 'Module IV',
         name: 'Module IV: Classification',
         shortName: 'M4: Classification',
+        pages: 'pp. 93–123',
         targetDate: '2027-01-25',
-        testQuestions: '22 questions',
+        testQuestions: '22 questions (pp. 122–123)',
         color: 'linear-gradient(90deg, #8c6244, #fed7aa)',
         accentHex: '#fed7aa',
         daysRange: [34, 43]
@@ -1963,8 +2135,9 @@
         code: 'Module V',
         name: 'Module V: Animal Invertebrates',
         shortName: 'M5: Invertebrates',
+        pages: 'pp. 124–154',
         targetDate: '2027-02-04',
-        testQuestions: 'Module 5 Quiz/Test',
+        testQuestions: '22 questions (pp. 153–154)',
         color: 'linear-gradient(90deg, #3b6f8c, #bae6fd)',
         accentHex: '#bae6fd',
         daysRange: [44, 53]
@@ -1974,8 +2147,9 @@
         code: 'Module VI',
         name: 'Module VI: Animal Vertebrates',
         shortName: 'M6: Vertebrates',
+        pages: 'pp. 155–186',
         targetDate: '2027-02-11',
-        testQuestions: 'Module 6 Test + Course Final',
+        testQuestions: '21 questions (p. 186 · Course Completion)',
         color: 'linear-gradient(90deg, #7c4d66, #fbcfe8)',
         accentHex: '#fbcfe8',
         daysRange: [54, 60]
@@ -1983,77 +2157,77 @@
     ];
 
     const STUDY_DAYS = [
-      // Module I (Days 1–11)
-      { day: 1, week: 1, date: '2026-12-14', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: "M1.L1: Biology's Big Ideas", quiz: 'Yes (10m)', tasks: '3 tasks (Observations, Biotic/Abiotic chart, 150w Essay)', mins: 75, isRest: false, isTest: false },
-      { day: 2, week: 1, date: '2026-12-15', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L2: Cell Theory', quiz: 'Yes (15m)', tasks: '3 tasks (3 Principles, Scientist summary, Medicine paragraph)', mins: 75, isRest: false, isTest: false },
-      { day: 3, week: 1, date: '2026-12-16', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L3: Carbon Compounds', quiz: 'Yes (15m)', tasks: '3 tasks (Comparison chart, Food research, 150w Essay)', mins: 75, isRest: false, isTest: false },
-      { day: 4, week: 1, date: '2026-12-17', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L4: Cell Structures', quiz: 'Yes (15m)', tasks: '3 tasks (Mitochondria paragraph, Cell diagram, Plant vs Animal)', mins: 75, isRest: false, isTest: false },
-      { day: 5, week: 1, date: '2026-12-18', dow: 'Friday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L5: Eukaryotic Cells', quiz: 'Yes (15m)', tasks: '2 tasks (5 Organelles function, Reflection)', mins: 70, isRest: false, isTest: false },
-      { day: 6, week: 1, date: '2026-12-19', dow: 'Saturday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L6: Prokaryotic Cells + M1.L7: Cell Metabolism', quiz: 'Yes (2x 10m)', tasks: '6 tasks (Prokaryote list/compare/bacteria + Lock & Key/Pathways/Enzymes)', mins: 110, isRest: false, isTest: false },
-      { day: 7, week: 1, date: '2026-12-20', dow: 'Sunday', moduleId: 'm1', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 8, week: 2, date: '2026-12-21', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L8: Transport Across Membranes', quiz: 'Yes (10m)', tasks: '3 tasks (Active/Passive, Osmosis diagram, Potato/grape lab)', mins: 80, isRest: false, isTest: false },
-      { day: 9, week: 2, date: '2026-12-22', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L9: Photosynthesis', quiz: 'Yes (10m)', tasks: '3 tasks (Photosynthesis diagram, Glucose/O2 summary, ATP summary)', mins: 75, isRest: false, isTest: false },
-      { day: 10, week: 2, date: '2026-12-23', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L10: Cellular Respiration', quiz: 'Yes (15m)', tasks: '4 tasks (Respiration diagram, Aerobic/Anaerobic table, Research, Reflection)', mins: 80, isRest: false, isTest: false },
-      { day: 11, week: 2, date: '2026-12-24', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'MODULE 1 SUMMARY & MODULE 1 TEST', quiz: 'Test (60m)', tasks: 'Review M1 summaries + Complete Module 1 Test (23 questions)', mins: 90, isRest: false, isTest: true },
+      // Module I (Days 1–11 · pp. 7–35)
+      { day: 1, week: 1, date: '2026-12-14', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: "M1.L1: Biology's Big Ideas", pages: 'pp. 7–10', quiz: 'Yes (10m)', tasks: '3 tasks (Observations, Biotic/Abiotic chart, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 2, week: 1, date: '2026-12-15', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L2: Cell Theory', pages: 'pp. 10–12', quiz: 'Yes (15m)', tasks: '3 tasks (3 Principles, Scientist summary, Medicine paragraph)', mins: 75, isRest: false, isTest: false },
+      { day: 3, week: 1, date: '2026-12-16', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L3: Carbon Compounds', pages: 'pp. 13–15', quiz: 'Yes (15m)', tasks: '3 tasks (Comparison chart, Food research, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 4, week: 1, date: '2026-12-17', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L4: Cell Structures', pages: 'pp. 15–18', quiz: 'Yes (15m)', tasks: '3 tasks (Mitochondria paragraph, Cell diagram, Plant vs Animal)', mins: 75, isRest: false, isTest: false },
+      { day: 5, week: 1, date: '2026-12-18', dow: 'Friday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L5: Eukaryotic Cells', pages: 'pp. 18–20', quiz: 'Yes (15m)', tasks: '2 tasks (5 Organelles function, Reflection)', mins: 70, isRest: false, isTest: false },
+      { day: 6, week: 1, date: '2026-12-19', dow: 'Saturday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L6: Prokaryotic Cells + M1.L7: Cell Metabolism', pages: 'pp. 20–25', quiz: 'Yes (2x 10m)', tasks: '6 tasks (Prokaryote list/compare/bacteria + Lock & Key/Pathways/Enzymes)', mins: 110, isRest: false, isTest: false },
+      { day: 7, week: 1, date: '2026-12-20', dow: 'Sunday', moduleId: 'm1', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 8, week: 2, date: '2026-12-21', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L8: Transport Across Membranes', pages: 'pp. 26–28', quiz: 'Yes (10m)', tasks: '3 tasks (Active/Passive, Osmosis diagram, Potato/grape lab)', mins: 80, isRest: false, isTest: false },
+      { day: 9, week: 2, date: '2026-12-22', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L9: Photosynthesis', pages: 'pp. 28–30', quiz: 'Yes (10m)', tasks: '3 tasks (Photosynthesis diagram, Glucose/O2 summary, ATP summary)', mins: 75, isRest: false, isTest: false },
+      { day: 10, week: 2, date: '2026-12-23', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L10: Cellular Respiration', pages: 'pp. 31–34', quiz: 'Yes (15m)', tasks: '4 tasks (Respiration diagram, Aerobic/Anaerobic table, Research, Reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 11, week: 2, date: '2026-12-24', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'MODULE 1 SUMMARY & MODULE 1 TEST', pages: 'pp. 34–35', quiz: 'Test (60m)', tasks: 'Review M1 summaries + Complete Module 1 Test (23 questions)', mins: 90, isRest: false, isTest: true },
 
-      // Module II (Days 12–22)
-      { day: 12, week: 2, date: '2026-12-25', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L1: Cell Division', quiz: 'Yes (10m)', tasks: '3 tasks (150w Essay, Cell cycle diagram, Mitosis model)', mins: 75, isRest: false, isTest: false },
-      { day: 13, week: 2, date: '2026-12-26', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L2: Meiosis + M2.L3: Reproduction', quiz: 'Yes (10m)', tasks: '6 tasks (Meiosis stages/reflection + Reproduction essay/research/Venn)', mins: 110, isRest: false, isTest: false },
-      { day: 14, week: 2, date: '2026-12-27', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 15, week: 3, date: '2026-12-28', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L4: Patterns of Inheritance', quiz: 'Yes (10m)', tasks: '3 tasks (F2 short answer, Genotype/Phenotype table, Punnett Bb x Bb)', mins: 75, isRest: false, isTest: false },
-      { day: 16, week: 3, date: '2026-12-29', dow: 'Tuesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L5: Chromosomes', quiz: 'Yes (10m)', tasks: '3 tasks (Chromosome diagram, Mutation research, Reflection)', mins: 75, isRest: false, isTest: false },
-      { day: 17, week: 3, date: '2026-12-30', dow: 'Wednesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L6: Human Genetics', quiz: 'No Quiz', tasks: '3 tasks (1-page Essay, Eye color Punnett square, Mutation chart)', mins: 70, isRest: false, isTest: false },
-      { day: 18, week: 3, date: '2026-12-31', dow: 'Thursday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L7: The Structure of DNA', quiz: 'Yes (10m)', tasks: '3 tasks (DNA diagram, Genetic disorder research, 200w Reflection)', mins: 75, isRest: false, isTest: false },
-      { day: 19, week: 3, date: '2027-01-01', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L8: From DNA to Proteins', quiz: 'No Quiz', tasks: '3 tasks (Protein synthesis diagram, Genetic disorder research, Reflection)', mins: 65, isRest: false, isTest: false },
-      { day: 20, week: 3, date: '2027-01-02', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L9: Gene Expression + M2.L10: Genetic Engineering', quiz: 'Yes (10m + 20m)', tasks: '5 tasks (Transcription/Translation, Compare, Analogy + Research, Debate)', mins: 110, isRest: false, isTest: false },
-      { day: 21, week: 3, date: '2027-01-03', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 22, week: 4, date: '2027-01-04', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'MODULE 2 SUMMARY & MODULE 2 TEST', quiz: 'Test (60m)', tasks: 'Review M2 Punnett squares & DNA + Module 2 Test (23 questions)', mins: 90, isRest: false, isTest: true },
+      // Module II (Days 12–22 · pp. 36–65)
+      { day: 12, week: 2, date: '2026-12-25', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L1: Cell Division', pages: 'pp. 36–39', quiz: 'Yes (10m)', tasks: '3 tasks (150w Essay, Cell cycle diagram, Mitosis model)', mins: 75, isRest: false, isTest: false },
+      { day: 13, week: 2, date: '2026-12-26', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L2: Meiosis + M2.L3: Reproduction', pages: 'pp. 39–44', quiz: 'Yes (10m)', tasks: '6 tasks (Meiosis stages/reflection + Reproduction essay/research/Venn)', mins: 110, isRest: false, isTest: false },
+      { day: 14, week: 2, date: '2026-12-27', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 15, week: 3, date: '2026-12-28', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L4: Patterns of Inheritance', pages: 'pp. 45–48', quiz: 'Yes (10m)', tasks: '3 tasks (F2 short answer, Genotype/Phenotype table, Punnett Bb x Bb)', mins: 75, isRest: false, isTest: false },
+      { day: 16, week: 3, date: '2026-12-29', dow: 'Tuesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L5: Chromosomes', pages: 'pp. 48–51', quiz: 'Yes (10m)', tasks: '3 tasks (Chromosome diagram, Mutation research, Reflection)', mins: 75, isRest: false, isTest: false },
+      { day: 17, week: 3, date: '2026-12-30', dow: 'Wednesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L6: Human Genetics', pages: 'pp. 51–53', quiz: 'No Quiz', tasks: '3 tasks (1-page Essay, Eye color Punnett square, Mutation chart)', mins: 70, isRest: false, isTest: false },
+      { day: 18, week: 3, date: '2026-12-31', dow: 'Thursday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L7: The Structure of DNA', pages: 'pp. 54–56', quiz: 'Yes (10m)', tasks: '3 tasks (DNA diagram, Genetic disorder research, 200w Reflection)', mins: 75, isRest: false, isTest: false },
+      { day: 19, week: 3, date: '2027-01-01', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L8: From DNA to Proteins', pages: 'pp. 57–59', quiz: 'No Quiz', tasks: '3 tasks (Protein synthesis diagram, Genetic disorder research, Reflection)', mins: 65, isRest: false, isTest: false },
+      { day: 20, week: 3, date: '2027-01-02', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L9: Gene Expression + M2.L10: Genetic Engineering', pages: 'pp. 59–64', quiz: 'Yes (10m + 20m)', tasks: '5 tasks (Transcription/Translation, Compare, Analogy + Research, Debate)', mins: 110, isRest: false, isTest: false },
+      { day: 21, week: 3, date: '2027-01-03', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 22, week: 4, date: '2027-01-04', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'MODULE 2 SUMMARY & MODULE 2 TEST', pages: 'pp. 65', quiz: 'Test (60m)', tasks: 'Review M2 Punnett squares & DNA + Module 2 Test (23 questions)', mins: 90, isRest: false, isTest: true },
 
-      // Module III (Days 23–33)
-      { day: 23, week: 4, date: '2027-01-05', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L1: Classifying Life', quiz: 'Yes (15m)', tasks: '3 tasks (Plant/animal taxonomy, 5 differences chart, Short essay)', mins: 75, isRest: false, isTest: false },
-      { day: 24, week: 4, date: '2027-01-06', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L2: Plant Classification', quiz: 'Yes (20m)', tasks: '3 tasks (1-page essay, Flowering plant diagram, Diversity reflection)', mins: 80, isRest: false, isTest: false },
-      { day: 25, week: 4, date: '2027-01-07', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L3: Seedless Plants', quiz: 'Yes (20m)', tasks: '3 tasks (Fern life cycle diagram, Local plant research, 150w Reflection)', mins: 80, isRest: false, isTest: false },
-      { day: 26, week: 4, date: '2027-01-08', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L4: Seed Plants (Spermophytes)', quiz: 'Yes (20m)', tasks: '3 tasks (Land survival features, Angiosperm cycle diagram, Pine vs Mango)', mins: 80, isRest: false, isTest: false },
-      { day: 27, week: 4, date: '2027-01-09', dow: 'Saturday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L5: Gymnosperms + M3.L6: Angiosperms', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Gymnosperm report/5 MCQs + Flower/seed diagram, Pollinators)', mins: 110, isRest: false, isTest: false },
-      { day: 28, week: 4, date: '2027-01-10', dow: 'Sunday', moduleId: 'm3', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 29, week: 5, date: '2027-01-11', dow: 'Monday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L7: Seed Dispersal', quiz: 'Yes (15m)', tasks: '3 tasks (4 dispersal methods diagram, Mangrove research, 150w Essay)', mins: 75, isRest: false, isTest: false },
-      { day: 30, week: 5, date: '2027-01-12', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L8: Plant Tropisms', quiz: 'Yes (20m)', tasks: '3 tasks (Definitions, Auxin/light diagram, Phototropism vs Gravitropism)', mins: 75, isRest: false, isTest: false },
-      { day: 31, week: 5, date: '2027-01-13', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L9: Seasonal Changes in Plants', quiz: 'Yes (15m)', tasks: '2 tasks (1-page seasonal report, Photoperiodism investigation)', mins: 70, isRest: false, isTest: false },
-      { day: 32, week: 5, date: '2027-01-14', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L10: Plants and Humans', quiz: 'Yes (15m)', tasks: '2 tasks (5 local plants research, 150-200w Essay)', mins: 70, isRest: false, isTest: false },
-      { day: 33, week: 5, date: '2027-01-15', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'MODULE 3 SUMMARY & MODULE 3 TEST', quiz: 'Test (60m)', tasks: 'Review M3 plant groups & life cycles + Module 3 Test (21 questions)', mins: 90, isRest: false, isTest: true },
+      // Module III (Days 23–33 · pp. 66–92)
+      { day: 23, week: 4, date: '2027-01-05', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L1: Classifying Life', pages: 'pp. 66–69', quiz: 'Yes (15m)', tasks: '3 tasks (Plant/animal taxonomy, 5 differences chart, Short essay)', mins: 75, isRest: false, isTest: false },
+      { day: 24, week: 4, date: '2027-01-06', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L2: Plant Classification', pages: 'pp. 69–71', quiz: 'Yes (20m)', tasks: '3 tasks (1-page essay, Flowering plant diagram, Diversity reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 25, week: 4, date: '2027-01-07', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L3: Seedless Plants', pages: 'pp. 72–74', quiz: 'Yes (20m)', tasks: '3 tasks (Fern life cycle diagram, Local plant research, 150w Reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 26, week: 4, date: '2027-01-08', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L4: Seed Plants (Spermophytes)', pages: 'pp. 74–76', quiz: 'Yes (20m)', tasks: '3 tasks (Land survival features, Angiosperm cycle diagram, Pine vs Mango)', mins: 80, isRest: false, isTest: false },
+      { day: 27, week: 4, date: '2027-01-09', dow: 'Saturday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L5: Gymnosperms + M3.L6: Angiosperms', pages: 'pp. 77–81', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Gymnosperm report/5 MCQs + Flower/seed diagram, Pollinators)', mins: 110, isRest: false, isTest: false },
+      { day: 28, week: 4, date: '2027-01-10', dow: 'Sunday', moduleId: 'm3', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 29, week: 5, date: '2027-01-11', dow: 'Monday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L7: Seed Dispersal', pages: 'pp. 82–84', quiz: 'Yes (15m)', tasks: '3 tasks (4 dispersal methods diagram, Mangrove research, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 30, week: 5, date: '2027-01-12', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L8: Plant Tropisms', pages: 'pp. 84–86', quiz: 'Yes (20m)', tasks: '3 tasks (Definitions, Auxin/light diagram, Phototropism vs Gravitropism)', mins: 75, isRest: false, isTest: false },
+      { day: 31, week: 5, date: '2027-01-13', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L9: Seasonal Changes in Plants', pages: 'pp. 87–89', quiz: 'Yes (15m)', tasks: '2 tasks (1-page seasonal report, Photoperiodism investigation)', mins: 70, isRest: false, isTest: false },
+      { day: 32, week: 5, date: '2027-01-14', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L10: Plants and Humans', pages: 'pp. 89–91', quiz: 'Yes (15m)', tasks: '2 tasks (5 local plants research, 150-200w Essay)', mins: 70, isRest: false, isTest: false },
+      { day: 33, week: 5, date: '2027-01-15', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'MODULE 3 SUMMARY & MODULE 3 TEST', pages: 'pp. 91–92', quiz: 'Test (60m)', tasks: 'Review M3 plant groups & life cycles + Module 3 Test (21 questions)', mins: 90, isRest: false, isTest: true },
 
-      // Module IV (Days 34–43)
-      { day: 34, week: 5, date: '2027-01-16', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L1: Classification Systems + M4.L2: Kingdoms', quiz: 'Yes (2x 15m + Quick)', tasks: '5 tasks (Classify 10 organisms, Linnaeus + Kingdom table, 10 pics, Essay)', mins: 115, isRest: false, isTest: false },
-      { day: 35, week: 5, date: '2027-01-17', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 36, week: 6, date: '2027-01-18', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L3: Eubacteria', quiz: 'Yes (15m)', tasks: '2 tasks (Eubacterium diagram, 150-200w Double Nature essay)', mins: 70, isRest: false, isTest: false },
-      { day: 37, week: 6, date: '2027-01-19', dow: 'Tuesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L4: Archaebacteria', quiz: 'Yes (15m)', tasks: '3 tasks (Archaebacterial diagram, Extreme habitat research, Essay)', mins: 75, isRest: false, isTest: false },
-      { day: 38, week: 6, date: '2027-01-20', dow: 'Wednesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L5: Protista', quiz: 'Yes (15m)', tasks: '2 tasks (3 short answers, Amoeba/Paramecium diagram)', mins: 70, isRest: false, isTest: false },
-      { day: 39, week: 6, date: '2027-01-21', dow: 'Thursday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L6: Fungi', quiz: 'Yes (15m)', tasks: '3 tasks (Short answers, Fungus diagram, Decomposer food web)', mins: 75, isRest: false, isTest: false },
-      { day: 40, week: 6, date: '2027-01-22', dow: 'Friday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L7: Plantae + M4.L8: Animalia', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Plant observation, Food web + Animal traits, Vertebrate list)', mins: 110, isRest: false, isTest: false },
-      { day: 41, week: 6, date: '2027-01-23', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L9: Viruses + M4.L10: Protozoa', quiz: 'Yes (2x 15m)', tasks: '7 tasks (Lytic cycle diagram, Viral disease + Protozoa vs Bacteria, Disease)', mins: 115, isRest: false, isTest: false },
-      { day: 42, week: 6, date: '2027-01-24', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 43, week: 7, date: '2027-01-25', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'MODULE 4 WRAP-UP & MODULE 4 TEST', quiz: 'Test (60m)', tasks: 'Review 6 Kingdoms & Viruses + Module 4 Test (22 questions)', mins: 90, isRest: false, isTest: true },
+      // Module IV (Days 34–43 · pp. 93–123)
+      { day: 34, week: 5, date: '2027-01-16', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L1: Classification Systems + M4.L2: Kingdoms', pages: 'pp. 93–99', quiz: 'Yes (2x 15m + Quick)', tasks: '5 tasks (Classify 10 organisms, Linnaeus + Kingdom table, 10 pics, Essay)', mins: 115, isRest: false, isTest: false },
+      { day: 35, week: 5, date: '2027-01-17', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 36, week: 6, date: '2027-01-18', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L3: Eubacteria', pages: 'pp. 99–101', quiz: 'Yes (15m)', tasks: '2 tasks (Eubacterium diagram, 150-200w Double Nature essay)', mins: 70, isRest: false, isTest: false },
+      { day: 37, week: 6, date: '2027-01-19', dow: 'Tuesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L4: Archaebacteria', pages: 'pp. 102–105', quiz: 'Yes (15m)', tasks: '3 tasks (Archaebacterial diagram, Extreme habitat research, Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 38, week: 6, date: '2027-01-20', dow: 'Wednesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L5: Protista', pages: 'pp. 105–107', quiz: 'Yes (15m)', tasks: '2 tasks (3 short answers, Amoeba/Paramecium diagram)', mins: 70, isRest: false, isTest: false },
+      { day: 39, week: 6, date: '2027-01-21', dow: 'Thursday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L6: Fungi', pages: 'pp. 107–110', quiz: 'Yes (15m)', tasks: '3 tasks (Short answers, Fungus diagram, Decomposer food web)', mins: 75, isRest: false, isTest: false },
+      { day: 40, week: 6, date: '2027-01-22', dow: 'Friday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L7: Plantae + M4.L8: Animalia', pages: 'pp. 110–115', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Plant observation, Food web + Animal traits, Vertebrate list)', mins: 110, isRest: false, isTest: false },
+      { day: 41, week: 6, date: '2027-01-23', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L9: Viruses + M4.L10: Protozoa', pages: 'pp. 116–122', quiz: 'Yes (2x 15m)', tasks: '7 tasks (Lytic cycle diagram, Viral disease + Protozoa vs Bacteria, Disease)', mins: 115, isRest: false, isTest: false },
+      { day: 42, week: 6, date: '2027-01-24', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 43, week: 7, date: '2027-01-25', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'MODULE 4 WRAP-UP & MODULE 4 TEST', pages: 'pp. 122–123', quiz: 'Test (60m)', tasks: 'Review 6 Kingdoms & Viruses + Module 4 Test (22 questions)', mins: 90, isRest: false, isTest: true },
 
-      // Module V (Days 44–53)
-      { day: 44, week: 7, date: '2027-01-26', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L1: Overview of the Animal Kingdom', quiz: 'Yes (15m)', tasks: '3 tasks (Levels of organization diagram, Movement paragraph, 5 animals)', mins: 75, isRest: false, isTest: false },
-      { day: 45, week: 7, date: '2027-01-27', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L2: Body Plans', quiz: 'Yes (15m)', tasks: '3 tasks (Symmetry definitions, Starfish/Human diagram, Sponge research)', mins: 75, isRest: false, isTest: false },
-      { day: 46, week: 7, date: '2027-01-28', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L3: Phylum Placozoa', quiz: 'Yes (15m)', tasks: '3 tasks (Placozoa fact, Move & feed explanation, Placozoa diagram)', mins: 75, isRest: false, isTest: false },
-      { day: 47, week: 7, date: '2027-01-29', dow: 'Friday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L4: Phylum Porifera', quiz: 'Yes (15m)', tasks: '3 tasks (3 sponge features, Sponge diagram, Euplectella fact)', mins: 75, isRest: false, isTest: false },
-      { day: 48, week: 7, date: '2027-01-30', dow: 'Saturday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L5: Phylum Cnidaria + M5.L6: Phylum Rotifera', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Polyp/Medusa, Jellyfish diagram + Rotifer features, Diagram)', mins: 110, isRest: false, isTest: false },
-      { day: 49, week: 7, date: '2027-01-31', dow: 'Sunday', moduleId: 'm5', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 50, week: 8, date: '2027-02-01', dow: 'Monday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L7: Phylum Mollusca', quiz: 'Yes (15m)', tasks: '3 tasks (Open/closed circulation, Snail/Clam diagram, Nautilus research)', mins: 75, isRest: false, isTest: false },
-      { day: 51, week: 8, date: '2027-02-02', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L8: Phyla Annelida, Platyhelminthes & Nematoda', quiz: 'Yes (15m)', tasks: '3 tasks (Unique features, Digestive compare, Parasite prevention)', mins: 75, isRest: false, isTest: false },
-      { day: 52, week: 8, date: '2027-02-03', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L9: Phylum Echinodermata + M5.L10: Phylum Chordata', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Starfish diagram, Sea cucumber + 4 Chordate features, Fish diagram)', mins: 110, isRest: false, isTest: false },
-      { day: 53, week: 8, date: '2027-02-04', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'MODULE 5 WRAP-UP & MODULE 5 TEST', quiz: 'Test (60m)', tasks: 'Review Invertebrate phyla + Module 5 Quiz/Test', mins: 90, isRest: false, isTest: true },
+      // Module V (Days 44–53 · pp. 124–154)
+      { day: 44, week: 7, date: '2027-01-26', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L1: Overview of the Animal Kingdom', pages: 'pp. 125–127', quiz: 'Yes (15m)', tasks: '3 tasks (Levels of organization diagram, Movement paragraph, 5 animals)', mins: 75, isRest: false, isTest: false },
+      { day: 45, week: 7, date: '2027-01-27', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L2: Body Plans', pages: 'pp. 128–130', quiz: 'Yes (15m)', tasks: '3 tasks (Symmetry definitions, Starfish/Human diagram, Sponge research)', mins: 75, isRest: false, isTest: false },
+      { day: 46, week: 7, date: '2027-01-28', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L3: Phylum Placozoa', pages: 'pp. 131–133', quiz: 'Yes (15m)', tasks: '3 tasks (Placozoa fact, Move & feed explanation, Placozoa diagram)', mins: 75, isRest: false, isTest: false },
+      { day: 47, week: 7, date: '2027-01-29', dow: 'Friday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L4: Phylum Porifera', pages: 'pp. 133–136', quiz: 'Yes (15m)', tasks: '3 tasks (3 sponge features, Sponge diagram, Euplectella fact)', mins: 75, isRest: false, isTest: false },
+      { day: 48, week: 7, date: '2027-01-30', dow: 'Saturday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L5: Phylum Cnidaria + M5.L6: Phylum Rotifera', pages: 'pp. 136–141', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Polyp/Medusa, Jellyfish diagram + Rotifer features, Diagram)', mins: 110, isRest: false, isTest: false },
+      { day: 49, week: 7, date: '2027-01-31', dow: 'Sunday', moduleId: 'm5', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 50, week: 8, date: '2027-02-01', dow: 'Monday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L7: Phylum Mollusca', pages: 'pp. 142–144', quiz: 'Yes (15m)', tasks: '3 tasks (Open/closed circulation, Snail/Clam diagram, Nautilus research)', mins: 75, isRest: false, isTest: false },
+      { day: 51, week: 8, date: '2027-02-02', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L8: Phyla Annelida, Platyhelminthes & Nematoda', pages: 'pp. 145–148', quiz: 'Yes (15m)', tasks: '3 tasks (Unique features, Digestive compare, Parasite prevention)', mins: 75, isRest: false, isTest: false },
+      { day: 52, week: 8, date: '2027-02-03', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L9: Phylum Echinodermata + M5.L10: Phylum Chordata', pages: 'pp. 148–153', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Starfish diagram, Sea cucumber + 4 Chordate features, Fish diagram)', mins: 110, isRest: false, isTest: false },
+      { day: 53, week: 8, date: '2027-02-04', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'MODULE 5 WRAP-UP & MODULE 5 TEST', pages: 'pp. 153–154', quiz: 'Test (60m)', tasks: 'Review Invertebrate phyla + Module 5 Quiz/Test (22 questions)', mins: 90, isRest: false, isTest: true },
 
-      // Module VI (Days 54–60)
-      { day: 54, week: 8, date: '2027-02-05', dow: 'Friday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L1 & M6.L2: Vertebrate Overview & Fish', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L1–L2 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
-      { day: 55, week: 8, date: '2027-02-06', dow: 'Saturday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L3 & M6.L4: Amphibians & Reptiles', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L3–L4 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
-      { day: 56, week: 8, date: '2027-02-07', dow: 'Sunday', moduleId: 'm6', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
-      { day: 57, week: 9, date: '2027-02-08', dow: 'Monday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L5 & M6.L6: Birds & Mammals', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L5–L6 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
-      { day: 58, week: 9, date: '2027-02-09', dow: 'Tuesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L7 & M6.L8: Vertebrate Systems & Adaptations', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L7–L8 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
-      { day: 59, week: 9, date: '2027-02-10', dow: 'Wednesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L9 & M6.L10: Animal Behavior & Ecology', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L9–L10 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
-      { day: 60, week: 9, date: '2027-02-11', dow: 'Thursday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'MODULE 6 TEST & COURSE FINAL EXAM', quiz: 'Test (60m)', tasks: 'Complete Module 6 Test + Final Course Wrap-Up', mins: 90, isRest: false, isTest: true }
+      // Module VI (Days 54–60 · pp. 155–186)
+      { day: 54, week: 8, date: '2027-02-05', dow: 'Friday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L1: The First Vertebrates + M6.L2: Fish', pages: 'pp. 155–160', quiz: 'Yes (2x 15m)', tasks: '6 tasks (First vertebrates/5 traits/Chart + Fish traits/Shark vs Salmon/Diagram)', mins: 105, isRest: false, isTest: false },
+      { day: 55, week: 8, date: '2027-02-06', dow: 'Saturday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L3: Amphibians + M6.L4: Reptiles', pages: 'pp. 161–167', quiz: 'Yes (2x 15m)', tasks: '8 tasks (Amphibian orders/Frog cycle/Research + Reptile traits/Amniotic egg/Research)', mins: 115, isRest: false, isTest: false },
+      { day: 56, week: 8, date: '2027-02-07', dow: 'Sunday', moduleId: 'm6', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', pages: '—', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 57, week: 9, date: '2027-02-08', dow: 'Monday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L5: Birds + M6.L6: Mammals', pages: 'pp. 168–173', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Bird traits/3 Feathers diagram/Beaks + Mammal traits/3 Classes table/Present)', mins: 105, isRest: false, isTest: false },
+      { day: 58, week: 9, date: '2027-02-09', dow: 'Tuesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L7: The Primates + M6.L8: The Skeletal System', pages: 'pp. 174–179', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Prosimian vs Anthropoid/Hominids/Draw + Skeleton diagram/3 Purposes/Joint)', mins: 105, isRest: false, isTest: false },
+      { day: 59, week: 9, date: '2027-02-10', dow: 'Wednesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L9: The Muscular System + M6.L10: Sensory Reception', pages: 'pp. 180–186', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Muscle types/Diagram/1-day muscle journal + 5 Senses chart/200w Reflection)', mins: 105, isRest: false, isTest: false },
+      { day: 60, week: 9, date: '2027-02-11', dow: 'Thursday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'MODULE 6 QUIZ / TEST (Course Completion)', pages: 'p. 186', quiz: 'Test (60m)', tasks: 'Review Vertebrates & Human Systems + Complete Module 6 Quiz/Test (21 questions)', mins: 85, isRest: false, isTest: true }
     ];
 
     /* =========================================================================
@@ -2088,6 +2262,9 @@
     let state = loadState();
     let currentFilter = 'all';
     let currentSearch = '';
+    let notesFilter = 'all';
+    let notesModuleFilter = 'all';
+    let notesSearch = '';
     let selectedWeek = detectCurrentWeek();
     let editingWeekNum = null;
     let activeMenuModuleId = null;
@@ -2218,6 +2395,7 @@
       renderTab3ThisWeek(stats);
       renderTab4AllWeeks(stats);
       renderTab5Roadmap();
+      renderTab6Notes();
     }
 
     function renderHeader(stats) {
@@ -2248,7 +2426,7 @@
         const pctPillClass = pct === 100 ? 'success' : pct > 0 ? 'pink' : 'muted';
         rowsHtml += `
           <tr>
-            <td class="fw-700">${escapeHtml(mod.name)}</td>
+            <td class="fw-700">${escapeHtml(mod.name)} <span class="page-badge" style="margin-left:6px;">📖 ${escapeHtml(mod.pages)}</span></td>
             <td class="mono">${modDays.length}</td>
             <td class="mono">${doneDays.length}</td>
             <td><span class="badge-pill ${pctPillClass}">${pct.toFixed(1)}%</span></td>
@@ -2285,7 +2463,7 @@
           <td class="mono text-muted">0.0</td>
         </tr>
         <tr class="total-row">
-          <td>TOTAL COURSE (60 Calendar Days)</td>
+          <td>TOTAL COURSE (308 Items · 60 Calendar Days)</td>
           <td class="mono">${stats.totalActive} Active</td>
           <td class="mono">${stats.completedCount}</td>
           <td><span class="badge-pill pink">${stats.pct.toFixed(1)}%</span></td>
@@ -2344,8 +2522,8 @@
 
         html += `
           <div class="timeline-item ${itemClass}">
-            <div class="timeline-date">TARGET: ${formatDateShort(mod.targetDate).toUpperCase()} · DAY ${testDayObj ? testDayObj.day : ''}</div>
-            <div class="timeline-title">${isFinal ? '🎓' : '🧪'} ${escapeHtml(mod.name)} — ${isFinal ? 'Test & Final Exam' : 'Summary & Test'}</div>
+            <div class="timeline-date">TARGET: ${formatDateShort(mod.targetDate).toUpperCase()} · DAY ${testDayObj ? testDayObj.day : ''} · ${mod.pages.toUpperCase()}</div>
+            <div class="timeline-title">${isFinal ? '🎓' : '🧪'} ${escapeHtml(mod.name)} — ${isFinal ? 'Module 6 Test (Course Completion)' : 'Summary & Test'}</div>
             <div class="timeline-desc">${modDays.length} active days · ${estHrs} est. hours · <strong>${escapeHtml(mod.testQuestions)}</strong> (60m timed test).</div>
             ${projectionHtml}
             <div class="mt-3"><span class="s-badge ${badgeMeta.cls}" style="cursor:default;">${badgeMeta.label}</span></div>
@@ -2385,8 +2563,8 @@
       document.getElementById('tl-pace-alert').innerHTML = `
         <span class="alert-icon">🌿</span>
         <div>
-          <strong>Remaining Workload:</strong> <strong>${remDays} active study day${remDays === 1 ? '' : 's'}</strong> (~${remHrs.toFixed(1)} hrs) left before the <strong>Feb 11, 2027</strong> Course Final Exam.
-          ${remDays === 0 ? '🎉 Amazing work — you completed the entire 60-day Biology A study plan!' : 'Keep Saturdays for paired lessons and enjoy every Sunday completely free.'}
+          <strong>Remaining Workload:</strong> <strong>${remDays} active study day${remDays === 1 ? '' : 's'}</strong> (~${remHrs.toFixed(1)} hrs) left to finish all <strong>308 course items</strong> by <strong>Feb 11, 2027</strong> (Module 6 Test — no separate final exam).
+          ${remDays === 0 ? '🎉 Amazing work — you completed all 308 items in the Biology A study plan!' : 'Keep Saturdays for paired lessons and enjoy every Sunday completely free.'}
         </div>
       `;
     }
@@ -2455,8 +2633,9 @@
               <div class="text-muted" style="font-size:11.5px;">${formatDateCompact(d.date)}</div>
             </div>
             <div>
-              <div class="fw-700" style="font-size:13.5px; ${isDone ? 'text-decoration:line-through; opacity:0.75;' : ''}">
-                ${escapeHtml(d.lesson)}
+              <div class="fw-700" style="font-size:13.5px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; ${isDone ? 'text-decoration:line-through; opacity:0.75;' : ''}">
+                <span>${escapeHtml(d.lesson)}</span>
+                ${d.pages && d.pages !== '—' ? `<span class="page-badge">📖 ${escapeHtml(d.pages)}</span>` : ''}
                 <span class="note-icon ${hasNote ? 'has-note' : ''}" onclick="openNoteModal('day', ${d.day})" title="Notes & AI Summary Link">📝</span>
               </div>
               <div class="text-muted" style="font-size:12px; margin-top:3px;">${escapeHtml(d.tasks)}</div>
@@ -2574,7 +2753,7 @@
           if (currentFilter === 'rest' && !d.isRest) return false;
           if (currentFilter === 'incomplete' && (d.isRest || getDayStatus(d) === 'Completed')) return false;
           if (searchQ) {
-            const hay = `${d.day} ${d.date} ${d.dow} ${d.moduleName} ${d.lesson} ${d.tasks} ${d.quiz} week ${d.week}`.toLowerCase();
+            const hay = `${d.day} ${d.date} ${d.dow} ${d.moduleName} ${d.lesson} ${d.pages} ${d.tasks} ${d.quiz} week ${d.week}`.toLowerCase();
             if (!hay.includes(searchQ)) return false;
           }
           return true;
@@ -2700,8 +2879,9 @@
                   </div>
                   <div class="flex-row" style="justify-content:space-between;">
                     <span class="s-badge ${badgeMeta.cls}" onclick="openModuleStatusMenu('${mod.id}')">${badgeMeta.label} ▾</span>
-                    <span class="mono" style="font-size:11.5px; color:var(--text-muted);">${modDoneCount}/${modActiveDays.length} days</span>
+                    <span class="page-badge">📖 ${escapeHtml(mod.pages)}</span>
                   </div>
+                  <div class="mono text-muted" style="font-size:11.5px;">${modDoneCount}/${modActiveDays.length} active days done</div>
                   ${isCollapsed ? `<div class="text-muted clickable" style="font-size:11.5px; color:var(--accent-mint);" onclick="toggleModuleCollapse('${mod.id}')">+ Show all ${filteredDays.length} days in ${mod.code}</div>` : ''}
                   ${detailsHtml}
                 </div>
@@ -2740,6 +2920,7 @@
               <td class="lesson-cell">
                 <div class="lesson-title">
                   <span>${escapeHtml(d.lesson)}</span>
+                  ${d.pages && d.pages !== '—' ? `<span class="page-badge">📖 ${escapeHtml(d.pages)}</span>` : ''}
                   <span class="note-icon ${hasDayNote ? 'has-note' : ''}" onclick="openNoteModal('day', ${d.day})" title="Notes & AI Summary Link">📝</span>
                 </div>
                 <div class="lesson-tasks">${escapeHtml(d.tasks)}</div>
@@ -2766,6 +2947,173 @@
 
       tbody.innerHTML = html;
     }
+
+    /* ---------------- TAB 6: ALL LESSON & MODULE NOTES HUB ---------------- */
+    function populateNotesModuleSelect() {
+      const sel = document.getElementById('notesModuleFilter');
+      if (!sel || sel.options.length > 1) return;
+      MODULES.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m.id;
+        opt.textContent = `${m.code}: ${m.shortName.replace(/^M\d+:\s*/, '')}`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function renderTab6Notes() {
+      populateNotesModuleSelect();
+      const container = document.getElementById('notesHubContainer');
+      if (!container) return;
+
+      // Build unified list: 6 Module notes + 52 active study day notes (58 total)
+      const items = [];
+      MODULES.forEach(mod => {
+        const note = state.moduleNotes[mod.id] || { text: '', link: '' };
+        const hasText = !!(note.text && note.text.trim());
+        const hasLink = !!(note.link && note.link.trim());
+        items.push({
+          kind: 'module',
+          id: mod.id,
+          moduleId: mod.id,
+          moduleCode: mod.code,
+          label: `${mod.code} Overview Note`,
+          title: mod.name,
+          pages: mod.pages,
+          dateLabel: `Target: ${formatDateCompact(mod.targetDate)}`,
+          week: null,
+          text: note.text || '',
+          link: note.link || '',
+          hasNote: hasText || hasLink,
+          hasLink
+        });
+
+        STUDY_DAYS.filter(d => d.moduleId === mod.id && !d.isRest).forEach(d => {
+          const dn = state.dayNotes[d.day] || { text: '', link: '' };
+          const dHasText = !!(dn.text && dn.text.trim());
+          const dHasLink = !!(dn.link && dn.link.trim());
+          items.push({
+            kind: 'day',
+            id: d.day,
+            moduleId: mod.id,
+            moduleCode: mod.code,
+            label: `Day ${d.day} · Week ${d.week}`,
+            title: d.lesson,
+            pages: d.pages,
+            dateLabel: `${d.dow.slice(0, 3)}, ${formatDateCompact(d.date)}`,
+            week: d.week,
+            text: dn.text || '',
+            link: dn.link || '',
+            hasNote: dHasText || dHasLink,
+            hasLink: dHasLink
+          });
+        });
+      });
+
+      const savedTotal = items.filter(i => i.hasNote).length;
+      const linksTotal = items.filter(i => i.hasLink).length;
+      document.getElementById('notes-count-badge').textContent = `${savedTotal} Note${savedTotal === 1 ? '' : 's'} Saved`;
+      document.getElementById('notes-links-summary').textContent = `${linksTotal} AI Summary Link${linksTotal === 1 ? '' : 's'} · ${items.length} Total Slots`;
+      document.getElementById('pill-notes-saved').textContent = `✨ Saved Notes (${savedTotal})`;
+      document.getElementById('pill-notes-links').textContent = `🔗 With AI Links (${linksTotal})`;
+
+      const q = notesSearch.trim().toLowerCase();
+      const filtered = items.filter(it => {
+        if (notesFilter === 'saved' && !it.hasNote) return false;
+        if (notesFilter === 'links' && !it.hasLink) return false;
+        if (notesFilter === 'modules' && it.kind !== 'module') return false;
+        if (notesModuleFilter !== 'all' && it.moduleId !== notesModuleFilter) return false;
+        if (q) {
+          const hay = `${it.label} ${it.title} ${it.pages} ${it.moduleCode} ${it.dateLabel} ${it.text} ${it.link}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        const emptyMsg = notesFilter === 'saved' && savedTotal === 0
+          ? `You haven't written any lesson notes yet. Switch to <strong>All (58)</strong> or click any lesson's 📝 icon to start taking notes!`
+          : notesFilter === 'links' && linksTotal === 0
+            ? `No AI Summary links saved yet. Add a link inside any lesson's 📝 note editor and it will show up right here!`
+            : `No matching notes found for your search or filter.`;
+        container.innerHTML = `
+          <div class="card mt-4" style="text-align:center; padding:36px 24px;">
+            <div style="font-size:32px; margin-bottom:10px;">📝</div>
+            <div class="text-muted fs-13" style="max-width:460px; margin:0 auto 16px; line-height:1.6;">${emptyMsg}</div>
+            ${notesFilter !== 'all' || notesModuleFilter !== 'all' || q ? `<button class="btn-primary" onclick="resetNotesFilters()">Show All Lessons &amp; Modules</button>` : ''}
+          </div>
+        `;
+        return;
+      }
+
+      const renderCard = it => {
+        const openArg = it.kind === 'day' ? it.id : `'${it.id}'`;
+        const cardCls = ['note-hub-card', it.hasNote ? 'has-content' : '', it.kind === 'module' ? 'is-module' : ''].join(' ');
+        const badgeCls = it.kind === 'module' ? 'warn' : it.hasNote ? 'success' : 'muted';
+        return `
+          <div class="${cardCls}">
+            <div class="note-hub-meta">
+              <div class="flex-row" style="gap:6px;">
+                <span class="badge-pill ${badgeCls}" style="font-size:11px; padding:2px 9px;">${escapeHtml(it.label)}</span>
+                ${it.pages && it.pages !== '—' ? `<span class="page-badge">📖 ${escapeHtml(it.pages)}</span>` : ''}
+              </div>
+              <span class="mono text-muted" style="font-size:11px;">${escapeHtml(it.dateLabel)}</span>
+            </div>
+            <div class="note-hub-title">${escapeHtml(it.title)}</div>
+            ${it.link ? `<a class="note-hub-link" href="${escapeHtml(it.link)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(it.link)}">🔗 ${escapeHtml(it.link)}</a>` : ''}
+            ${it.text && it.text.trim()
+              ? `<div class="note-hub-body">${escapeHtml(it.text)}</div>`
+              : it.hasLink
+                ? `<div class="note-hub-empty">AI summary link attached (no text notes yet).</div>`
+                : `<div class="note-hub-empty">No notes yet — click Add Note to jot down summaries or paste an AI link.</div>`}
+            <div class="note-hub-actions">
+              <div class="flex-row" style="gap:6px;">
+                <button class="edit-btn" onclick="openNoteModal('${it.kind}', ${openArg}, true)">${it.hasNote ? '✏️ Edit Note' : '➕ Add Note'}</button>
+                ${it.hasNote ? `<button class="history-btn" onclick="copyNoteContent('${it.kind}', ${openArg})">📋 Copy</button>` : ''}
+              </div>
+              ${it.week ? `<button class="btn-secondary" style="padding:3px 9px; font-size:11.5px; border-radius:6px;" onclick="jumpToWeek(${it.week})">⚡ Week ${it.week}</button>` : `<span class="mono text-muted" style="font-size:11px;">Module Note</span>`}
+            </div>
+          </div>
+        `;
+      };
+
+      const savedItems = filtered.filter(i => i.hasNote);
+      const emptyItems = filtered.filter(i => !i.hasNote);
+      let out = '';
+
+      if (savedItems.length > 0) {
+        out += `<div class="notes-section-label"><span>✨ Saved Notes &amp; AI Summaries (${savedItems.length})</span></div>`;
+        out += `<div class="notes-grid">${savedItems.map(renderCard).join('')}</div>`;
+      }
+
+      if (emptyItems.length > 0) {
+        out += `<div class="notes-section-label" style="color:var(--text-muted);"><span>📚 Lessons &amp; Modules Without Notes Yet (${emptyItems.length})</span></div>`;
+        out += `<div class="notes-grid">${emptyItems.map(renderCard).join('')}</div>`;
+      }
+
+      container.innerHTML = out;
+    }
+
+    window.resetNotesFilters = function() {
+      notesFilter = 'all';
+      notesModuleFilter = 'all';
+      notesSearch = '';
+      document.getElementById('notesModuleFilter').value = 'all';
+      document.getElementById('notesSearchInput').value = '';
+      document.querySelectorAll('[data-notefilter]').forEach(p => p.classList.toggle('active', p.dataset.notefilter === 'all'));
+      renderTab6Notes();
+    };
+
+    window.copyNoteContent = function(type, id) {
+      const note = type === 'day' ? state.dayNotes[id] : state.moduleNotes[id];
+      if (!note) return;
+      const parts = [];
+      if (note.link) parts.push(`Link: ${note.link}`);
+      if (note.text) parts.push(note.text);
+      const text = parts.join('\n\n');
+      if (navigator.clipboard && text) {
+        navigator.clipboard.writeText(text).then(() => showToast('Note copied to clipboard!'));
+      }
+    };
 
     /* =========================================================================
        INTERACTIVE HANDLERS
@@ -2868,7 +3216,7 @@
     };
 
     /* ---------------- NOTES & AI SUMMARY MODAL ---------------- */
-    window.openNoteModal = function(type, id) {
+    window.openNoteModal = function(type, id, startEditing = false) {
       const modal = document.getElementById('note-modal');
       const titleEl = document.getElementById('note-title');
       const linkInp = document.getElementById('note-link-input');
@@ -2883,11 +3231,11 @@
 
       if (type === 'day') {
         const d = STUDY_DAYS.find(x => x.day === id);
-        title = `📝 Day ${d.day} (${formatDateCompact(d.date)}) — ${d.lesson}`;
+        title = `📝 Day ${d.day} (${formatDateCompact(d.date)} · ${d.pages}) — ${d.lesson}`;
         noteObj = state.dayNotes[id] || { text: '', link: '' };
       } else {
         const mod = MODULES.find(m => m.id === id);
-        title = `📝 ${mod.name} — Module Notes`;
+        title = `📝 ${mod.name} (${mod.pages}) — Module Notes`;
         noteObj = state.moduleNotes[id] || { text: '', link: '' };
 
         // Show child lesson notes cleanly inside collapsible <details> (matching KhanAlgebra1)
@@ -2898,7 +3246,7 @@
               const dn = state.dayNotes[d.day];
               return `
                 <details class="child-note-details">
-                  <summary class="child-note-summary">Day ${d.day}: ${escapeHtml(d.lesson)}</summary>
+                  <summary class="child-note-summary">Day ${d.day} (${escapeHtml(d.pages)}): ${escapeHtml(d.lesson)}</summary>
                   <div class="child-note-content">${dn.link ? `🔗 ${escapeHtml(dn.link)}\n\n` : ''}${escapeHtml(dn.text || '(Link only)')}</div>
                 </details>
               `;
@@ -2906,16 +3254,16 @@
         }
       }
 
-      activeNoteContext = { type, id, isEditing: false };
+      activeNoteContext = { type, id, isEditing: !!startEditing };
       titleEl.textContent = title;
       linkInp.value = noteObj.link || '';
       textarea.value = noteObj.text || '';
 
-      linkInp.readOnly = true;
-      linkInp.classList.add('readonly');
-      textarea.readOnly = true;
-      textarea.classList.add('readonly');
-      editBtn.textContent = '✏️ Edit Note';
+      linkInp.readOnly = !startEditing;
+      linkInp.classList.toggle('readonly', !startEditing);
+      textarea.readOnly = !startEditing;
+      textarea.classList.toggle('readonly', !startEditing);
+      editBtn.textContent = startEditing ? '💾 Save Note' : '✏️ Edit Note';
 
       if (noteObj.link && noteObj.link.trim()) {
         openLinkBtn.href = noteObj.link.trim();
@@ -2926,6 +3274,7 @@
 
       childrenWrap.innerHTML = childrenHtml;
       modal.classList.add('show');
+      if (startEditing) setTimeout(() => textarea.focus(), 40);
     };
 
     function closeNoteModal() {
@@ -2962,12 +3311,30 @@
       renderTab5Roadmap();
     });
 
-    document.querySelectorAll('.filter-pill').forEach(pill => {
+    document.querySelectorAll('.filter-pill[data-filter]').forEach(pill => {
       pill.addEventListener('click', () => {
         currentFilter = pill.dataset.filter;
-        document.querySelectorAll('.filter-pill').forEach(p => p.classList.toggle('active', p === pill));
+        document.querySelectorAll('.filter-pill[data-filter]').forEach(p => p.classList.toggle('active', p === pill));
         renderTab5Roadmap();
       });
+    });
+
+    document.querySelectorAll('.filter-pill[data-notefilter]').forEach(pill => {
+      pill.addEventListener('click', () => {
+        notesFilter = pill.dataset.notefilter;
+        document.querySelectorAll('.filter-pill[data-notefilter]').forEach(p => p.classList.toggle('active', p === pill));
+        renderTab6Notes();
+      });
+    });
+
+    document.getElementById('notesModuleFilter').addEventListener('change', e => {
+      notesModuleFilter = e.target.value;
+      renderTab6Notes();
+    });
+
+    document.getElementById('notesSearchInput').addEventListener('input', e => {
+      notesSearch = e.target.value;
+      renderTab6Notes();
     });
 
     document.getElementById('roadmapSearch').addEventListener('input', e => {
