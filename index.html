@@ -1,0 +1,3086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biology A Tracker — 60-Day Study Plan (Dec 2026 – Feb 2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Deep Botanical Dark Green Base & Soft Pastel Accents */
+      color-scheme: dark;
+      --bg: #081511;
+      --bg2: #0e221b;
+      --glass: rgba(16, 38, 30, 0.72);
+      --glass-border: rgba(167, 243, 208, 0.14);
+      --card: rgba(17, 39, 31, 0.74);
+      --card-hover: rgba(23, 52, 41, 0.86);
+
+      /* Main Dark Green & Pastel Accents */
+      --accent: #27795b;          /* Main Dark Botanical Green */
+      --accent-deep: #1b5c44;     /* Deeper Forest Emerald */
+      --accent-soft: #a7f3d0;     /* Pastel Mint */
+      --accent2: #d8b4fe;         /* Pastel Lavender */
+      --accent2-deep: #d8b4fe;    /* Pastel Lavender Text */
+      --accent3: #fed7aa;         /* Pastel Peach */
+      --accent3-deep: #fed7aa;    /* Pastel Peach Text */
+      --accent4: #fda4af;         /* Pastel Coral Rose */
+      --accent-mint: #a7f3d0;     /* Pastel Mint */
+      --accent-mint-deep: #86efac;/* Pastel Sage Green Text */
+      --accent-sky: #bae6fd;      /* Pastel Baby Blue */
+      --accent-sky-deep: #bae6fd; /* Pastel Sky Text */
+      --accent-butter: #fef08a;   /* Pastel Buttercream */
+      --accent-pink: #fbcfe8;     /* Soft Pastel Blush */
+
+      /* Typography & Semantic States */
+      --text: #eaf5ef;            /* Soft Botanical White */
+      --text-muted: #8fb0a2;      /* Calm Muted Sage */
+      --success: #86efac;         /* Pastel Mint Green */
+      --warn: #fed7aa;            /* Pastel Apricot */
+      --danger: #fda4af;          /* Pastel Coral */
+
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.34);
+      --shadow-hover: 0 12px 36px rgba(0, 0, 0, 0.46);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(155deg, #07130f 0%, #0b1c16 52%, #0d211a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Ambient Deep Green & Soft Pastel Radial Glows */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 72% 58% at 16% 8%, rgba(39, 121, 91, 0.28) 0%, transparent 60%),
+        radial-gradient(ellipse 62% 50% at 86% 88%, rgba(167, 243, 208, 0.11) 0%, transparent 56%),
+        radial-gradient(ellipse 50% 42% at 84% 14%, rgba(216, 180, 254, 0.10) 0%, transparent 54%),
+        radial-gradient(ellipse 46% 38% at 24% 86%, rgba(254, 215, 170, 0.07) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Custom Dark Emerald Scrollbars */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgba(167, 243, 208, 0.05); border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: rgba(110, 231, 183, 0.24); border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(110, 231, 183, 0.42); }
+
+    /* Header */
+    header {
+      position: relative;
+      z-index: 10;
+      padding: 24px 32px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .logo { display: flex; align-items: center; gap: 13px; }
+    .logo-icon {
+      width: 46px;
+      height: 46px;
+      background: linear-gradient(135deg, #1b5c44 0%, #2e8b6a 60%, #86efac 100%);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 23px;
+      box-shadow: 0 6px 22px rgba(39, 121, 91, 0.48);
+      flex-shrink: 0;
+    }
+    .logo-text h1 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 20px;
+      border: 1.5px solid rgba(110, 231, 183, 0.36);
+      background: linear-gradient(135deg, rgba(27, 92, 68, 0.42), rgba(16, 38, 30, 0.78));
+      box-shadow: 0 0 16px rgba(46, 139, 106, 0.28), inset 0 0 8px rgba(167, 243, 208, 0.12);
+      transition: all 0.3s ease;
+    }
+    .logo-text p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      padding-left: 4px;
+      font-weight: 500;
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .header-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 100px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.24);
+      backdrop-filter: blur(8px);
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-mint);
+      box-shadow: 0 0 10px var(--accent-mint);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .55; transform: scale(1.3); }
+    }
+
+    /* Segmented Tabs */
+    .tabs-wrapper {
+      position: relative;
+      z-index: 10;
+      padding: 20px 32px 0;
+    }
+    .tabs {
+      display: flex;
+      gap: 5px;
+      background: rgba(14, 34, 27, 0.72);
+      border: 1px solid var(--glass-border);
+      border-radius: 15px;
+      padding: 6px;
+      width: fit-content;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+      backdrop-filter: blur(10px);
+    }
+    .tab-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all .22s ease;
+      white-space: nowrap;
+    }
+    .tab-btn:hover {
+      color: var(--text);
+      background: rgba(167, 243, 208, 0.08);
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, #1b5c44 0%, #2d8665 100%);
+      color: #f0fdf7;
+      font-weight: 700;
+      box-shadow: 0 4px 18px rgba(39, 121, 91, 0.50), inset 0 1px 0 rgba(167, 243, 208, 0.28);
+    }
+
+    /* Content & Panels */
+    .content {
+      position: relative;
+      z-index: 5;
+      padding: 24px 32px 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .tab-panel {
+      display: none;
+      animation: fadeIn .3s ease;
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 56px;
+    }
+    .tab-panel.active { display: block; }
+    #panel-allweeks.active {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding-bottom: 0;
+    }
+    #panel-allweeks > .table-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 48px;
+    }
+    #panel-units.active {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding-bottom: 0;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Cards, Grids, Headings */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-soft);
+      transition: background .2s, box-shadow .2s;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      box-shadow: var(--shadow-hover);
+    }
+    .card-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-title-left { display: flex; align-items: center; gap: 8px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+    .section-heading {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--text);
+    }
+    .section-heading .badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      border: 1px solid rgba(167, 243, 208, 0.30);
+      color: #e6fff4;
+      padding: 4px 12px;
+      border-radius: 100px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      box-shadow: 0 3px 12px rgba(39, 121, 91, 0.36);
+    }
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(167, 243, 208, 0.20), transparent);
+      margin: 24px 0;
+    }
+
+    /* Stat Boxes */
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .stat-box:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+    .stat-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+    .stat-box.pink::before { background: linear-gradient(90deg, #a7f3d0, transparent); }
+    .stat-box.lavender::before { background: linear-gradient(90deg, #d8b4fe, transparent); }
+    .stat-box.mint::before { background: linear-gradient(90deg, #86efac, transparent); }
+    .stat-box.peach::before { background: linear-gradient(90deg, #fed7aa, transparent); }
+    .stat-box.sky::before { background: linear-gradient(90deg, #bae6fd, transparent); }
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+    }
+    .stat-value {
+      font-size: 30px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.05;
+    }
+    .stat-sub { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+    .stat-value.pink { color: var(--accent-mint); }
+    .stat-value.lavender { color: var(--accent2); }
+    .stat-value.mint { color: var(--accent-mint-deep); }
+    .stat-value.peach { color: var(--accent3); }
+    .stat-value.sky { color: var(--accent-sky); }
+
+    /* Progress Bars */
+    .progress-track {
+      background: rgba(167, 243, 208, 0.09);
+      border-radius: 100px;
+      height: 10px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 100px;
+      background: linear-gradient(90deg, #27795b 0%, #6ee7b7 55%, #d8b4fe 100%);
+      box-shadow: 0 0 12px rgba(110, 231, 183, 0.45);
+      position: relative;
+      transition: width .7s cubic-bezier(.4, 0, .2, 1);
+      min-width: 0;
+    }
+    .progress-fill.has-val::after {
+      content: '';
+      position: absolute;
+      right: 1px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 8px rgba(167, 243, 208, 0.9);
+    }
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .progress-label strong { color: var(--text); font-family: 'JetBrains Mono', monospace; }
+
+    /* Rule Cards, Tables & Pills */
+    .rule-card {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+      transition: all .2s;
+    }
+    .rule-card:hover {
+      background: var(--card-hover);
+      transform: translateX(4px);
+    }
+    .rule-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .rule-icon.pink { background: rgba(167, 243, 208, 0.14); border: 1px solid rgba(167, 243, 208, 0.25); }
+    .rule-icon.lavender { background: rgba(216, 180, 254, 0.14); border: 1px solid rgba(216, 180, 254, 0.25); }
+    .rule-icon.mint { background: rgba(134, 239, 172, 0.14); border: 1px solid rgba(134, 239, 172, 0.25); }
+    .rule-icon.peach { background: rgba(254, 215, 170, 0.14); border: 1px solid rgba(254, 215, 170, 0.25); }
+    .rule-body h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 5px; color: var(--text); }
+    .rule-body p { font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
+
+    .penalty-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .penalty-table th {
+      padding: 10px 14px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      border-bottom: 1.5px solid rgba(167, 243, 208, 0.14);
+    }
+    .penalty-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(167, 243, 208, 0.07);
+      vertical-align: middle;
+    }
+    .penalty-table tr:last-child td { border-bottom: none; }
+    .penalty-table tr:hover td { background: rgba(167, 243, 208, 0.05); }
+    .penalty-table tr.total-row td {
+      background: linear-gradient(90deg, rgba(27, 92, 68, 0.45), rgba(39, 121, 91, 0.28));
+      font-weight: 700;
+      color: var(--text);
+      border-top: 1.5px solid rgba(167, 243, 208, 0.25);
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-pill.success { background: rgba(134, 239, 172, 0.14); color: #86efac; border: 1px solid rgba(134, 239, 172, 0.30); }
+    .badge-pill.danger { background: rgba(253, 164, 175, 0.14); color: #fda4af; border: 1px solid rgba(253, 164, 175, 0.30); }
+    .badge-pill.warn { background: rgba(254, 215, 170, 0.14); color: #fed7aa; border: 1px solid rgba(254, 215, 170, 0.30); }
+    .badge-pill.gold { background: rgba(254, 240, 138, 0.14); color: #fef08a; border: 1px solid rgba(254, 240, 138, 0.30); }
+    .badge-pill.pink { background: rgba(167, 243, 208, 0.14); color: #a7f3d0; border: 1px solid rgba(167, 243, 208, 0.30); }
+    .badge-pill.lavender { background: rgba(216, 180, 254, 0.14); color: #d8b4fe; border: 1px solid rgba(216, 180, 254, 0.30); }
+    .badge-pill.sky { background: rgba(186, 230, 253, 0.14); color: #bae6fd; border: 1px solid rgba(186, 230, 253, 0.30); }
+    .badge-pill.muted { background: rgba(255, 255, 255, 0.06); color: var(--text-muted); border: 1px solid rgba(255, 255, 255, 0.10); }
+
+    /* Workload Bar Chart (Dashboard & Summary visual) */
+    .chart-bars { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .chart-row { display: grid; grid-template-columns: 220px 1fr 78px; gap: 12px; align-items: center; font-size: 13px; }
+    .chart-label { font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chart-track { height: 22px; background: rgba(255, 255, 255, 0.05); border-radius: 999px; overflow: hidden; position: relative; border: 1px solid rgba(167, 243, 208, 0.14); }
+    .chart-bar-total { height: 100%; border-radius: 999px; position: relative; transition: width 0.6s ease; opacity: 0.88; }
+    .chart-bar-done { height: 100%; border-radius: 999px; background: rgba(255,255,255,0.42); position: absolute; left: 0; top: 0; transition: width 0.5s ease; border-right: 2px solid #ffffff; }
+    .chart-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 12.5px; color: var(--text-muted); text-align: right; }
+
+    /* Tip Cards */
+    .tip-card {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+    }
+    .tip-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #27795b, #a7f3d0, #d8b4fe);
+    }
+    .tip-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .tip-body { font-size: 13.5px; color: var(--text-muted); line-height: 1.65; }
+    .tip-body li { margin-left: 18px; margin-bottom: 4px; }
+
+    /* Timeline (Tab 2) */
+    .timeline { position: relative; padding-left: 34px; }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 11px; top: 4px; bottom: 8px;
+      width: 3px;
+      border-radius: 3px;
+      background: linear-gradient(to bottom, #2e8b6a, #a7f3d0, #d8b4fe, #fed7aa);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 24px;
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-soft);
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -30px;
+      top: 20px;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      border: 2.5px solid #a7f3d0;
+      background: var(--bg);
+      box-shadow: 0 0 10px rgba(167, 243, 208, 0.40);
+    }
+    .timeline-item.done::before {
+      background: #86efac;
+      border-color: #86efac;
+      box-shadow: 0 0 12px rgba(134, 239, 172, 0.70);
+    }
+    .timeline-item.current::before {
+      background: #fef08a;
+      border-color: #fef08a;
+      box-shadow: 0 0 14px rgba(254, 240, 138, 0.70);
+      animation: glow 1.6s infinite;
+    }
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 10px rgba(254, 240, 138, 0.55); }
+      50% { box-shadow: 0 0 22px rgba(254, 240, 138, 0.90); }
+    }
+    .timeline-date {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-mint);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 4px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .timeline-title { font-size: 15.5px; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+    .timeline-desc { font-size: 13px; color: var(--text-muted); line-height: 1.55; }
+    .timeline-projection { font-size: 12.5px; margin-top: 8px; font-weight: 600; }
+    .proj-early { color: var(--success); }
+    .proj-late { color: var(--danger); }
+    .proj-neutral { color: var(--accent2); }
+
+    /* Target Card & 60-Day Progress Blocks (Tab 3) */
+    .target-card {
+      background: linear-gradient(135deg, rgba(27, 92, 68, 0.45) 0%, rgba(18, 48, 37, 0.78) 55%, rgba(45, 39, 68, 0.34) 100%);
+      border: 1.5px solid rgba(167, 243, 208, 0.26);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(12px);
+    }
+    .target-card::before {
+      content: '🌿';
+      position: absolute;
+      right: 26px;
+      top: 18px;
+      font-size: 54px;
+      opacity: .20;
+      pointer-events: none;
+    }
+    .target-card h2 { font-size: 21px; font-weight: 800; margin-bottom: 4px; color: var(--text); }
+    .target-card > p { font-size: 13.5px; color: var(--text-muted); margin-bottom: 20px; font-weight: 500; }
+
+    .week-picker {
+      background: rgba(14, 34, 27, 0.90);
+      border: 1.5px solid rgba(167, 243, 208, 0.28);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 100px;
+      cursor: pointer;
+      outline: none;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.26);
+    }
+    .week-picker:focus { border-color: var(--accent-mint); }
+
+    /* This Week Daily Checklist */
+    .day-checklist { display: flex; flex-direction: column; gap: 10px; }
+    .day-row-card {
+      display: grid;
+      grid-template-columns: auto 108px 1fr auto auto;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(12, 29, 23, 0.72);
+      border: 1px solid rgba(167, 243, 208, 0.12);
+      transition: all .2s ease;
+    }
+    .day-row-card:hover {
+      background: rgba(20, 46, 37, 0.88);
+      border-color: rgba(167, 243, 208, 0.30);
+      transform: translateY(-1px);
+    }
+    .day-row-card.is-done {
+      background: linear-gradient(90deg, rgba(39, 121, 91, 0.28), rgba(14, 34, 27, 0.76));
+      border-color: rgba(134, 239, 172, 0.36);
+    }
+    .day-row-card.is-rest {
+      background: rgba(26, 28, 42, 0.45);
+      border-style: dashed;
+      border-color: rgba(216, 180, 254, 0.28);
+    }
+    .day-row-card.is-test {
+      background: linear-gradient(90deg, rgba(254, 215, 170, 0.13), rgba(27, 92, 68, 0.28));
+      border-color: rgba(254, 215, 170, 0.38);
+    }
+    .day-check-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      border: 2px solid rgba(167, 243, 208, 0.34);
+      background: rgba(8, 21, 17, 0.80);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      transition: all .2s;
+      flex-shrink: 0;
+      color: var(--text);
+    }
+    .day-check-btn:hover { transform: scale(1.08); border-color: var(--accent-mint); }
+    .day-check-btn.done {
+      background: linear-gradient(135deg, #27795b, #3da07b);
+      border-color: #86efac;
+      color: #f0fdf7;
+      box-shadow: 0 0 12px rgba(134, 239, 172, 0.35);
+    }
+    .day-check-btn.inprog {
+      background: rgba(254, 215, 170, 0.22);
+      border-color: #fed7aa;
+      color: #fed7aa;
+    }
+    .day-check-btn.rest {
+      background: rgba(216, 180, 254, 0.16);
+      border-color: rgba(216, 180, 254, 0.40);
+      color: #d8b4fe;
+      cursor: default;
+    }
+
+    /* 60-Day Progress Blocks */
+    .progress-blocks {
+      display: flex;
+      gap: 7px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .progress-block {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1.5px solid rgba(167, 243, 208, 0.16);
+      background: rgba(255, 255, 255, 0.04);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all .18s;
+      user-select: none;
+    }
+    .progress-block:hover { transform: scale(1.14); z-index: 2; box-shadow: 0 4px 14px rgba(110, 231, 183, 0.28); border-color: var(--accent-mint); }
+    .progress-block.filled {
+      background: linear-gradient(135deg, #1f6b50, #34a079);
+      border-color: #86efac;
+      color: #f0fdf7;
+      box-shadow: 0 0 10px rgba(134, 239, 172, 0.35);
+    }
+    .progress-block.inprog {
+      background: rgba(254, 215, 170, 0.22);
+      border-color: #fed7aa;
+      color: #fed7aa;
+    }
+    .progress-block.test-day {
+      border: 2px solid #d8b4fe;
+      background: rgba(216, 180, 254, 0.14);
+      color: #e9d5ff;
+    }
+    .progress-block.test-day.filled {
+      background: linear-gradient(135deg, #27795b, #9b7ede);
+      border-color: #e9d5ff;
+      color: #fff;
+    }
+    .progress-block.rest-day {
+      background: rgba(216, 180, 254, 0.06);
+      border: 1.5px dashed rgba(216, 180, 254, 0.30);
+      color: #a996be;
+    }
+    .progress-block.selected-week {
+      box-shadow: 0 0 0 2px rgba(167, 243, 208, 0.55);
+    }
+
+    /* Alert Boxes */
+    .alert-box {
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 13px;
+      line-height: 1.6;
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+    }
+    .alert-box.info { background: rgba(216, 180, 254, 0.10); border: 1px solid rgba(216, 180, 254, 0.26); color: #e9d5ff; }
+    .alert-box.success { background: rgba(134, 239, 172, 0.10); border: 1px solid rgba(134, 239, 172, 0.26); color: #d1fae5; }
+    .alert-box.warn { background: rgba(254, 215, 170, 0.10); border: 1px solid rgba(254, 215, 170, 0.26); color: #ffedd5; }
+    .alert-box.pink { background: rgba(39, 121, 91, 0.24); border: 1px solid rgba(167, 243, 208, 0.28); color: #d1fae5; }
+    .alert-icon { font-size: 18px; flex-shrink: 0; }
+
+    /* Weekly Table & Ledger (Tab 4) */
+    .ledger {
+      background: var(--card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+    }
+    .ledger-total { text-align: center; min-width: 130px; }
+    .ledger-total .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .07em; font-weight: 700; }
+    .ledger-total .value {
+      font-size: 40px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.1;
+      background: linear-gradient(135deg, #86efac, #d8b4fe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .ledger-breakdown { flex: 1; min-width: 220px; }
+    .ledger-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(167, 243, 208, 0.10);
+      font-size: 13px;
+    }
+    .ledger-row:last-child { border-bottom: none; }
+
+    .table-scroll {
+      position: relative;
+      overflow: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--glass-border);
+      background: var(--card);
+      box-shadow: var(--shadow-soft);
+    }
+    .week-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; }
+    .week-table th {
+      padding: 13px 14px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      color: #a7f3d0;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      border-bottom: 1.5px solid rgba(167, 243, 208, 0.22);
+      background: #0e221b !important;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .week-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid rgba(167, 243, 208, 0.08);
+      vertical-align: middle;
+    }
+    .week-table tr:last-child td { border-bottom: none; }
+    .week-table tr:hover td { background: rgba(167, 243, 208, 0.05); }
+    .week-table tr.current-week td { background: rgba(39, 121, 91, 0.22); }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .score-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 100px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .score-chip.plus { background: rgba(134, 239, 172, 0.15); color: #86efac; }
+    .score-chip.pink { background: rgba(167, 243, 208, 0.14); color: #a7f3d0; }
+    .score-chip.zero { background: rgba(255, 255, 255, 0.06); color: var(--text-muted); }
+
+    /* Tab 5: Full-Height Collapsible Roadmap Table (#schedule-wrap) */
+    #schedule-wrap {
+      position: relative;
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding-bottom: 18px;
+    }
+    #schedule-wrap .table-container {
+      background: rgba(13, 31, 24, 0.84);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(167, 243, 208, 0.16);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    #unified-toolbar {
+      padding: 14px 18px;
+      background: linear-gradient(90deg, rgba(16, 40, 31, 0.94), rgba(21, 48, 38, 0.88));
+      border-bottom: 1px solid rgba(167, 243, 208, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .toolbar-left, .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-pill {
+      padding: 6px 12px;
+      border-radius: 100px;
+      border: 1px solid rgba(167, 243, 208, 0.18);
+      background: rgba(10, 24, 19, 0.72);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .18s;
+      font-family: inherit;
+    }
+    .filter-pill:hover { color: var(--accent-mint); border-color: rgba(167, 243, 208, 0.40); background: rgba(27, 92, 68, 0.35); }
+    .filter-pill.active {
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      color: #f0fdf7;
+      border-color: rgba(167, 243, 208, 0.36);
+      box-shadow: 0 3px 12px rgba(39, 121, 91, 0.40);
+    }
+    .search-input {
+      padding: 7px 14px;
+      border-radius: 100px;
+      border: 1.5px solid rgba(167, 243, 208, 0.20);
+      background: rgba(8, 20, 16, 0.82);
+      color: var(--text);
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+      width: 210px;
+      transition: border-color .2s, width .2s;
+    }
+    .search-input:focus { border-color: var(--accent-mint); width: 250px; }
+    .search-input::placeholder { color: #6d8f80; }
+
+    .table-inner-scroll { flex: 1; overflow: auto; }
+    #schedule-wrap table { width: 100%; border-collapse: collapse; text-align: left; }
+    #schedule-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #10261e;
+      border-bottom: 1.5px solid rgba(167, 243, 208, 0.20);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.26);
+      color: #a7f3d0;
+      font-weight: 800;
+      padding: 14px 16px;
+      font-size: 0.78rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    #schedule-wrap td {
+      padding: 13px 15px;
+      border-bottom: 1px solid rgba(167, 243, 208, 0.08);
+      color: var(--text);
+      font-size: 13px;
+      transition: background-color 0.2s;
+      vertical-align: top;
+    }
+    #schedule-wrap tr:hover td { background: rgba(167, 243, 208, 0.04); }
+    #schedule-wrap tr.row-test td:not(.unit-cell):not(.progress-cell) {
+      background: rgba(254, 215, 170, 0.09);
+    }
+    #schedule-wrap tr.row-rest td:not(.unit-cell):not(.progress-cell) {
+      background: rgba(216, 180, 254, 0.06);
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    #schedule-wrap tr.row-done td:not(.unit-cell):not(.progress-cell) {
+      background: rgba(39, 121, 91, 0.18);
+    }
+
+    #schedule-wrap .unit-cell {
+      min-width: 265px;
+      max-width: 295px;
+      font-weight: 700;
+      color: var(--text);
+      border-right: 1px solid rgba(167, 243, 208, 0.11);
+      background: rgba(11, 27, 21, 0.72);
+      padding-top: 16px;
+    }
+    #schedule-wrap .progress-cell {
+      min-width: 158px;
+      border-right: 1px solid rgba(167, 243, 208, 0.11);
+      background: rgba(12, 29, 23, 0.56);
+      padding-top: 16px;
+    }
+    #schedule-wrap .day-cell {
+      white-space: nowrap;
+      border-right: 1px solid rgba(167, 243, 208, 0.07);
+      min-width: 132px;
+    }
+    #schedule-wrap .lesson-cell { min-width: 280px; }
+    #schedule-wrap .lesson-title { font-weight: 700; color: var(--text); line-height: 1.4; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    #schedule-wrap .lesson-tasks { font-size: 12px; color: var(--text-muted); margin-top: 4px; line-height: 1.45; }
+
+    /* Pastel Type Badges on Dark Emerald */
+    .type-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+    .type-quiz { background: rgba(216, 180, 254, 0.15); color: #d8b4fe; border: 1px solid rgba(216, 180, 254, 0.30); }
+    .type-double { background: rgba(251, 207, 232, 0.14); color: #fbcfe8; border: 1px solid rgba(251, 207, 232, 0.28); }
+    .type-test { background: rgba(254, 240, 138, 0.15); color: #fef08a; border: 1px solid rgba(254, 240, 138, 0.32); }
+    .type-noquiz { background: rgba(186, 230, 253, 0.14); color: #bae6fd; border: 1px solid rgba(186, 230, 253, 0.28); }
+    .type-rest { background: rgba(216, 180, 254, 0.08); color: #c4b5fd; border: 1px dashed rgba(216, 180, 254, 0.34); }
+
+    .points-badge {
+      display: inline-flex;
+      align-items: center;
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      border: 1px solid rgba(167, 243, 208, 0.30);
+      color: #ecfdf5;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+      white-space: nowrap;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
+    }
+    .points-empty { color: #678779; font-style: italic; font-size: 0.8rem; }
+
+    /* Module Status & Day Status Badges */
+    .clickable { cursor: pointer; user-select: none; }
+    .toggle-icon {
+      display: inline-block;
+      width: 18px;
+      font-size: 0.82em;
+      transition: transform 0.25s;
+      color: var(--accent-mint);
+      margin-right: 4px;
+    }
+    .unit-collapsed .toggle-icon { transform: rotate(-90deg); }
+    .unit-title-wrapper { display: flex; flex-direction: column; gap: 8px; }
+    .unit-name-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .unit-name { display: flex; align-items: flex-start; gap: 4px; font-size: 0.94rem; line-height: 1.35; }
+    .s-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: filter 0.18s, transform 0.18s;
+      user-select: none;
+      gap: 5px;
+      width: fit-content;
+      border: 1px solid transparent;
+    }
+    .s-badge:hover { filter: brightness(1.15); transform: translateY(-1px); }
+    .s-notstarted { background: rgba(255, 255, 255, 0.06); color: #a7bfb3; border-color: rgba(255, 255, 255, 0.10); }
+    .s-inprogress { background: rgba(254, 215, 170, 0.15); color: #fed7aa; border-color: rgba(254, 215, 170, 0.30); }
+    .s-ready { background: rgba(216, 180, 254, 0.15); color: #d8b4fe; border-color: rgba(216, 180, 254, 0.30); }
+    .s-passed { background: rgba(134, 239, 172, 0.16); color: #86efac; border-color: rgba(134, 239, 172, 0.32); }
+    .s-retake { background: rgba(253, 164, 175, 0.15); color: #fda4af; border-color: rgba(253, 164, 175, 0.30); }
+    .s-rest { background: rgba(216, 180, 254, 0.10); color: #d8b4fe; border-color: rgba(216, 180, 254, 0.24); }
+
+    /* Progress Cell Date Tracking */
+    .prog-expected { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px; line-height: 1.45; }
+    .prog-expected strong { color: var(--text); font-family: 'JetBrains Mono', monospace; }
+    .prog-input-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+    .prog-input {
+      background: rgba(7, 19, 15, 0.85);
+      border: 1.5px solid rgba(167, 243, 208, 0.20);
+      color: var(--text);
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+      width: 100%;
+      outline: none;
+    }
+    .prog-input:focus { border-color: var(--accent-mint); }
+    .prog-btn {
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      color: #ecfdf5;
+      border: 1px solid rgba(167, 243, 208, 0.28);
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 700;
+      transition: filter 0.2s;
+      font-family: inherit;
+    }
+    .prog-btn:hover { filter: brightness(1.12); }
+    .prog-eval {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 8px;
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+    .prog-early { background: rgba(134, 239, 172, 0.16); color: #86efac; border: 1px solid rgba(134, 239, 172, 0.30); }
+    .prog-late { background: rgba(253, 164, 175, 0.16); color: #fda4af; border: 1px solid rgba(253, 164, 175, 0.30); }
+    .prog-ontime { background: rgba(216, 180, 254, 0.16); color: #d8b4fe; border: 1px solid rgba(216, 180, 254, 0.30); }
+
+    /* Unit Details Inline Form & Attempt History (Template signature widget) */
+    .unit-details {
+      margin-top: 10px;
+      padding: 12px;
+      background: rgba(7, 19, 15, 0.52);
+      border-radius: 12px;
+      border: 1px solid rgba(167, 243, 208, 0.12);
+      cursor: default;
+    }
+    .details-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 700;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .edit-btn, .history-btn {
+      background: rgba(167, 243, 208, 0.08);
+      border: 1px solid rgba(167, 243, 208, 0.24);
+      color: var(--accent-mint);
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.74rem;
+      font-weight: 700;
+      transition: 0.18s;
+      font-family: inherit;
+    }
+    .history-btn { background: rgba(216, 180, 254, 0.08); border-color: rgba(216, 180, 254, 0.28); color: var(--accent2); }
+    .edit-btn:hover { background: rgba(167, 243, 208, 0.18); }
+    .history-btn:hover { background: rgba(216, 180, 254, 0.18); }
+    .details-summary { font-size: 0.82rem; color: var(--text); font-weight: 600; }
+    .details-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px; }
+    .detail-item { display: flex; flex-direction: column; gap: 3px; }
+    .detail-item label { font-size: 0.70rem; color: var(--text-muted); font-weight: 700; }
+    .detail-item input {
+      background: rgba(7, 19, 15, 0.85);
+      border: 1px solid rgba(167, 243, 208, 0.22);
+      color: var(--text);
+      padding: 5px 8px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-family: inherit;
+      outline: none;
+      width: 100%;
+    }
+    .detail-item input:focus { border-color: var(--accent-mint); }
+    .details-actions { margin-top: 10px; display: flex; justify-content: flex-end; gap: 6px; flex-wrap: wrap; }
+    .save-btn { background: #27795b; color: #f0fdf7; border: 1px solid rgba(167, 243, 208, 0.30); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.76rem; }
+    .cancel-btn { background: rgba(253, 164, 175, 0.22); color: #fda4af; border: 1px solid rgba(253, 164, 175, 0.35); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.76rem; }
+    .new-attempt-btn { background: rgba(216, 180, 254, 0.20); color: #e9d5ff; border: 1px solid rgba(216, 180, 254, 0.34); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.76rem; margin-right: auto; }
+    .history-panel { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(167, 243, 208, 0.18); }
+    .history-title { font-size: 0.74rem; color: var(--text-muted); margin-bottom: 6px; font-weight: 700; }
+    .history-list { display: flex; flex-direction: column; gap: 6px; }
+    .history-item {
+      background: rgba(14, 34, 27, 0.65);
+      border: 1px solid rgba(167, 243, 208, 0.10);
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 0.76rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px 8px;
+    }
+
+    /* Popup Status Menu (#sched-menu) */
+    #sched-menu {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #10261e;
+      backdrop-filter: blur(16px);
+      border: 1.5px solid rgba(167, 243, 208, 0.24);
+      border-radius: 16px;
+      padding: 14px;
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 9999;
+      min-width: 230px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+    #sched-menu.show { display: flex; }
+    .menu-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 10, 8, 0.62);
+      backdrop-filter: blur(4px);
+      z-index: 9998;
+      display: none;
+    }
+    .menu-backdrop.show { display: block; }
+    #sched-menu .menu-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      padding: 2px 8px 6px;
+      border-bottom: 1px solid rgba(167, 243, 208, 0.12);
+      margin-bottom: 2px;
+    }
+    #sched-menu .s-opt {
+      display: flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      gap: 9px;
+      transition: background 0.16s;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    #sched-menu .s-opt:hover { background: rgba(167, 243, 208, 0.12); }
+
+    /* Notes & AI Summary Modal (#note-modal) */
+    .note-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.88em;
+      cursor: pointer;
+      opacity: 0.55;
+      transition: 0.18s;
+      padding: 2px 5px;
+      border-radius: 6px;
+    }
+    .note-icon.has-note {
+      opacity: 1;
+      background: rgba(167, 243, 208, 0.16);
+      box-shadow: 0 0 0 1px rgba(167, 243, 208, 0.30);
+    }
+    .note-icon:hover { opacity: 1; transform: scale(1.12); background: rgba(167, 243, 208, 0.18); }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 10, 8, 0.68);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      padding: 16px;
+    }
+    .modal-overlay.show { display: flex; }
+    .modal-content {
+      background: #0d2019;
+      border: 1.5px solid rgba(167, 243, 208, 0.22);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68);
+      overflow: hidden;
+    }
+    .modal-header {
+      padding: 18px 24px;
+      background: linear-gradient(90deg, rgba(27, 92, 68, 0.45), rgba(16, 40, 31, 0.85));
+      border-bottom: 1px solid rgba(167, 243, 208, 0.16);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .modal-header h3 { margin: 0; font-size: 1.05rem; font-weight: 800; color: var(--accent-mint); line-height: 1.35; }
+    .close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(167, 243, 208, 0.22);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.18s;
+      flex-shrink: 0;
+    }
+    .close-btn:hover { background: #27795b; color: #fff; border-color: #a7f3d0; }
+    .modal-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .note-field-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+      display: block;
+    }
+    .note-link-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(167, 243, 208, 0.22);
+      background: rgba(7, 19, 15, 0.85);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .note-link-input:focus { border-color: var(--accent-mint); }
+    .note-link-input.readonly { background: rgba(255, 255, 255, 0.03); border-color: rgba(167, 243, 208, 0.10); }
+    #note-textarea {
+      width: 100%;
+      min-height: 145px;
+      background: rgba(7, 19, 15, 0.85);
+      border: 1.5px solid rgba(167, 243, 208, 0.22);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--text);
+      font-family: inherit;
+      resize: vertical;
+      font-size: 0.93rem;
+      line-height: 1.6;
+      outline: none;
+    }
+    #note-textarea:focus { border-color: var(--accent-mint); }
+    #note-textarea.readonly {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(167, 243, 208, 0.10);
+      cursor: default;
+    }
+    .note-actions { display: flex; justify-content: flex-end; gap: 10px; align-items: center; }
+    .btn-primary, .btn-secondary {
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.84rem;
+      border: none;
+      font-family: inherit;
+      transition: all .18s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      border: 1px solid rgba(167, 243, 208, 0.30);
+      color: #f0fdf7;
+      box-shadow: 0 4px 14px rgba(27, 92, 68, 0.45);
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.12); }
+    .btn-secondary {
+      background: rgba(167, 243, 208, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(167, 243, 208, 0.20);
+    }
+    .btn-secondary:hover { background: rgba(167, 243, 208, 0.16); color: var(--accent-mint); }
+
+    .child-note-details {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(167, 243, 208, 0.12);
+      border-radius: 10px;
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+    .child-note-summary {
+      padding: 10px 14px;
+      background: rgba(16, 40, 31, 0.72);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--accent-mint);
+      user-select: none;
+    }
+    .child-note-content {
+      padding: 12px 14px;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      border-top: 1px solid rgba(167, 243, 208, 0.10);
+      white-space: pre-wrap;
+    }
+
+    /* Inline Week Reflection Input */
+    .inline-input {
+      background: rgba(7, 19, 15, 0.85);
+      border: 1.5px solid rgba(167, 243, 208, 0.28);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 12.5px;
+      width: 100%;
+      outline: none;
+    }
+    .inline-input:focus { border-color: var(--accent-mint); }
+
+    /* Utilities */
+    .mt-3 { margin-top: 12px; }
+    .mt-4 { margin-top: 16px; }
+    .mt-6 { margin-top: 24px; }
+    .gap-col { display: flex; flex-direction: column; gap: 12px; }
+    .gap-col-lg { display: flex; flex-direction: column; gap: 18px; }
+    .flex-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .text-muted { color: var(--text-muted); }
+    .fw-600 { font-weight: 600; }
+    .fw-700 { font-weight: 700; }
+    .fs-13 { font-size: 13px; }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 10000;
+      background: linear-gradient(135deg, #1b5c44, #2e8b6a);
+      border: 1px solid rgba(167, 243, 208, 0.36);
+      color: #f0fdf7;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all .25s ease;
+    }
+    #toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    .day-row-card .type-badge { justify-self: start; }
+    @media (max-width: 720px) {
+      .chart-row { grid-template-columns: 150px 1fr 64px; }
+      .day-row-card { grid-template-columns: auto 1fr auto; }
+      .day-row-date { grid-column: 2 / -1; }
+    }
+    @media (max-width: 768px) {
+      header { padding: 18px 16px 0; }
+      .tabs-wrapper { padding: 14px 16px 0; }
+      .content { padding: 18px 16px 0; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .tab-btn { padding: 8px 12px; font-size: 12px; }
+      .tab-btn .tab-label { display: none; }
+      .search-input, .search-input:focus { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Persistent Header -->
+  <header>
+    <div class="logo">
+      <div class="logo-icon">🧬</div>
+      <div class="logo-text">
+        <h1>Biology A Tracker</h1>
+        <p>60-Day Study Plan · Dec 14, 2026 – Feb 11, 2027</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="header-badge">
+        <div class="dot"></div>
+        <span id="top-status-badge">Week 1 · 0 / 52 Active Days Done</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Segmented Navigation Bar -->
+  <div class="tabs-wrapper">
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="rules" role="tab"><span>📋</span><span class="tab-label">Workflow &amp; Summary</span></button>
+      <button class="tab-btn" data-tab="timeline" role="tab"><span>📅</span><span class="tab-label">Milestones &amp; Timeline</span></button>
+      <button class="tab-btn" data-tab="week" role="tab"><span>⚡</span><span class="tab-label">This Week</span></button>
+      <button class="tab-btn" data-tab="allweeks" role="tab"><span>📊</span><span class="tab-label">All 9 Weeks</span></button>
+      <button class="tab-btn" data-tab="units" role="tab"><span>🗺️</span><span class="tab-label">60-Day Roadmap</span></button>
+    </div>
+  </div>
+
+  <!-- Main Content Panels -->
+  <main class="content">
+
+    <!-- TAB 1: WORKFLOW & MODULE SUMMARY -->
+    <section id="panel-rules" class="tab-panel active">
+      <div class="section-heading">
+        📋 Study Plan Overview
+        <span class="badge">60 Days · 6 Modules</span>
+      </div>
+
+      <div class="gap-col-lg">
+        <div class="rule-card">
+          <div class="rule-icon pink">🌿</div>
+          <div class="rule-body">
+            <h3>Target Study Pace (~1 to 1.5 hrs/day · 75 mins/lesson)</h3>
+            <p>
+              Complete all <strong>6 Modules (52 active study days + 8 Sunday rest buffers)</strong> from <strong>Dec 14, 2026 to Feb 11, 2027</strong>.
+              Total estimated workload is <strong>4,450 minutes (74.2 hours)</strong>, averaging <strong>1.43 hrs per active study day</strong> using the AI-Assisted Summary &amp; Diagram Workflow.
+            </p>
+          </div>
+        </div>
+
+        <!-- Live Module-by-Module Breakdown Table -->
+        <div class="card">
+          <div class="card-title">
+            <span class="card-title-left"><span>📊</span> Module-by-Module Breakdown (Live Linked)</span>
+            <span class="badge-pill pink" id="summary-live-pct">0.0% Complete</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="penalty-table">
+              <thead>
+                <tr>
+                  <th>Module</th>
+                  <th>Active Days</th>
+                  <th>Completed</th>
+                  <th>Progress %</th>
+                  <th>Est. Minutes</th>
+                  <th>Est. Hours</th>
+                  <th>Hours Done</th>
+                </tr>
+              </thead>
+              <tbody id="moduleSummaryBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Visual Bar Chart: Estimated Study Hours by Module -->
+        <div class="card">
+          <div class="card-title">
+            <span class="card-title-left"><span>🌿</span> Estimated Study Hours by Module</span>
+            <span class="text-muted fs-13">Shaded overlay shows completed hours</span>
+          </div>
+          <div class="chart-bars" id="moduleChartBars"></div>
+        </div>
+
+        <div class="rule-card">
+          <div class="rule-icon lavender">🧪</div>
+          <div class="rule-body">
+            <h3>Module Tests &amp; Course Final Exam</h3>
+            <p>
+              Each of the 6 modules wraps up with a dedicated <strong>90-minute Summary &amp; Module Test day</strong> (timed 60m Moodle test, 21–23 questions each), culminating in the <strong>Module 6 Test &amp; Course Final Exam on Thursday, Feb 11, 2027</strong>. Track test scores and attempt history directly inside the <strong>60-Day Roadmap</strong> tab.
+            </p>
+          </div>
+        </div>
+
+        <!-- Status Legend Table -->
+        <div class="card">
+          <div class="card-title">
+            <span class="card-title-left"><span>🏷️</span> Tracking Status Legend</span>
+          </div>
+          <table class="penalty-table">
+            <thead>
+              <tr>
+                <th>Status</th>
+                <th>When to Use</th>
+                <th>Impact on Dashboard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge-pill muted">◻️ Not Started</span></td>
+                <td>Upcoming scheduled lesson or module test</td>
+                <td>Counts toward remaining active days &amp; hours</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill warn">🌱 In Progress</span></td>
+                <td>Read summary or quiz done; assignments still underway</td>
+                <td>Highlighted in pastel peach on the 60-day progress grid</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill success">✅ Completed</span></td>
+                <td>Summary read, timed Moodle quiz taken, all tasks submitted</td>
+                <td>Updates overall completion %, hours completed &amp; module bars</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill lavender">☁️ Rest Day</span></td>
+                <td>Every Sunday (8 buffer days total) — optional flashcards</td>
+                <td>Excluded from 52 active days so your Sundays stay guilt-free</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section-heading">💡 Daily 75-Minute AI-Assisted Study Workflow</div>
+      <div class="grid-2 mt-4">
+        <div class="tip-card">
+          <div class="tip-title"><span>📖</span> Step 1: Read &amp; Summarize (15 mins)</div>
+          <div class="tip-body">
+            <ul>
+              <li>Read the built-in Lesson Summary in <strong>Biology_A.html</strong> first to build a mental map.</li>
+              <li>Paste tricky YouTube video links into AI for a concise, bulleted concept breakdown.</li>
+              <li>Save your AI summary link right inside each day's 📝 Notes modal.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title"><span>⚡</span> Step 2: Take Lesson Quiz (15 mins)</div>
+          <div class="tip-body">
+            <ul>
+              <li>Complete the timed Moodle quiz (<strong>10–20 mins</strong>) immediately while key definitions and processes are fresh.</li>
+              <li>Flag any missed concepts in your lesson notes for Module Test review.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title"><span>🎨</span> Step 3: Submit Assignments (45 mins)</div>
+          <div class="tip-body">
+            <ul>
+              <li>Complete the <strong>2–4 short writing or diagram tasks</strong> (~10–15 mins each).</li>
+              <li>Scrub lesson videos on mute to pause directly on labeled diagrams for quick drawing tasks.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title"><span>🗓️</span> Saturdays (105–115 mins) &amp; Free Sundays</div>
+          <div class="tip-body">
+            <ul>
+              <li>Combine <strong>2 shorter lessons on Saturdays</strong> to stay ahead of pace.</li>
+              <li>Keep all <strong>8 Sundays completely free</strong> for rest, light flashcard review, or catch-up buffer so you finish on <strong>Feb 11, 2027</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MILESTONES & TIMELINE -->
+    <section id="panel-timeline" class="tab-panel">
+      <div class="section-heading">
+        📅 Milestones &amp; Timeline
+        <span class="badge">Dec 14, 2026 – Feb 11, 2027</span>
+      </div>
+
+      <div class="grid-2" style="gap:28px; align-items:start;">
+        <div>
+          <div class="timeline" id="milestonesTimeline"></div>
+        </div>
+
+        <div class="gap-col-lg">
+          <div class="card">
+            <div class="card-title">
+              <span class="card-title-left"><span>📊</span> Overall Progress Overview</span>
+            </div>
+            <div class="gap-col">
+              <div>
+                <div class="progress-label">
+                  <span>Active Study Days Completed</span>
+                  <strong id="tl-days-label">0 / 52 (0.0%)</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="tl-days-bar" style="width:0%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="progress-label">
+                  <span>Estimated Study Hours Completed</span>
+                  <strong id="tl-hours-label">0.0 / 74.2 hrs</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="tl-hours-bar" style="width:0%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="progress-label">
+                  <span>Module Tests Passed</span>
+                  <strong id="tl-tests-label">0 / 6 Modules</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="tl-tests-bar" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 Dashboard KPI Stat Boxes -->
+          <div class="grid-2">
+            <div class="stat-box pink">
+              <div class="stat-label">Total Study Days</div>
+              <div class="stat-value pink">52</div>
+              <div class="stat-sub">+ 8 Sunday Rest Days (60 total)</div>
+            </div>
+            <div class="stat-box mint">
+              <div class="stat-label">Completed Days</div>
+              <div class="stat-value mint" id="kpi-completed-days">0</div>
+              <div class="stat-sub" id="kpi-completion-pct">0.0% of active schedule</div>
+            </div>
+            <div class="stat-box lavender">
+              <div class="stat-label">Total Est. Hours</div>
+              <div class="stat-value lavender">74.2h</div>
+              <div class="stat-sub">4,450 mins across 6 modules</div>
+            </div>
+            <div class="stat-box peach">
+              <div class="stat-label">Hours Completed</div>
+              <div class="stat-value peach" id="kpi-hours-done">0.0h</div>
+              <div class="stat-sub" id="kpi-hours-rem">74.2 hrs remaining</div>
+            </div>
+            <div class="stat-box sky">
+              <div class="stat-label">Avg Daily (Active)</div>
+              <div class="stat-value sky">1.43h</div>
+              <div class="stat-sub">~86 mins/active study day</div>
+            </div>
+            <div class="stat-box pink">
+              <div class="stat-label">Final Deadline</div>
+              <div class="stat-value pink" style="font-size:24px; padding-top:4px;">Feb 11</div>
+              <div class="stat-sub">2027 · Module 6 + Final Exam</div>
+            </div>
+          </div>
+
+          <div class="alert-box pink" id="tl-pace-alert">
+            <span class="alert-icon">🌿</span>
+            <div>
+              <strong>Pacing Guide:</strong> Stay on track with ~75 mins on weekdays and ~110 mins on double-lesson Saturdays to enjoy every Sunday completely off!
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: THIS WEEK DASHBOARD -->
+    <section id="panel-week" class="tab-panel">
+      <div class="section-heading" style="justify-content:space-between;">
+        <div class="flex-row">
+          <span>⚡ This Week's Dashboard</span>
+          <span class="badge" id="tw-date-badge">Week 1</span>
+        </div>
+        <select id="weekSelector" class="week-picker" aria-label="Select Study Week"></select>
+      </div>
+
+      <div class="target-card">
+        <h2 id="tw-heading">Week 1 · Dec 14 – Dec 20, 2026</h2>
+        <p id="tw-sub">Focus: Module I: Principles of Life</p>
+        <div class="grid-3" style="gap:16px;">
+          <div class="stat-box pink">
+            <div class="stat-label">Week Completion</div>
+            <div class="stat-value pink" id="tw-stat-days">0 / 6</div>
+            <div class="stat-sub" id="tw-stat-days-sub">Active study days done</div>
+          </div>
+          <div class="stat-box peach">
+            <div class="stat-label">Weekly Workload</div>
+            <div class="stat-value peach" id="tw-stat-hours">8.0h</div>
+            <div class="stat-sub" id="tw-stat-mins">480 est. minutes</div>
+          </div>
+          <div class="stat-box mint">
+            <div class="stat-label">Course Overall</div>
+            <div class="stat-value mint" id="tw-stat-overall">0.0%</div>
+            <div class="stat-sub" id="tw-stat-overall-sub">0 / 52 active days</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Daily Checklist for Selected Week -->
+      <div class="card mt-6">
+        <div class="card-title">
+          <span class="card-title-left"><span>✅</span> Daily Study Checklist (Click checkbox to cycle status)</span>
+          <button class="btn-secondary" id="btn-complete-week" style="padding:5px 12px; font-size:12px;">✨ Mark Week Completed</button>
+        </div>
+        <div class="day-checklist" id="weekDailyChecklist"></div>
+      </div>
+
+      <!-- 60-Day Visual Progress Blocks Grid -->
+      <div class="card mt-6">
+        <div class="card-title">
+          <span class="card-title-left"><span>🌿</span> 60-Day Visual Progress Tracker (1 Tile = 1 Day — Click to Inspect/Toggle)</span>
+          <span class="mono fs-13 fw-700" style="color:var(--accent-mint)" id="blocks-count-label">0 / 52 Done</span>
+        </div>
+        <div class="progress-blocks" id="progressBlocks"></div>
+        <div class="flex-row mt-4 fs-13 text-muted" style="gap:16px;">
+          <span class="flex-row" style="gap:6px;"><span class="progress-block filled" style="width:16px;height:16px;font-size:0;cursor:default;"></span> Completed</span>
+          <span class="flex-row" style="gap:6px;"><span class="progress-block inprog" style="width:16px;height:16px;font-size:0;cursor:default;"></span> In Progress</span>
+          <span class="flex-row" style="gap:6px;"><span class="progress-block test-day" style="width:16px;height:16px;font-size:0;cursor:default;"></span> Module Test Day</span>
+          <span class="flex-row" style="gap:6px;"><span class="progress-block rest-day" style="width:16px;height:16px;font-size:0;cursor:default;"></span> Sunday Rest Day</span>
+          <span class="flex-row" style="gap:6px;"><span class="progress-block" style="width:16px;height:16px;font-size:0;cursor:default;"></span> Not Started</span>
+        </div>
+      </div>
+
+      <div class="gap-col mt-6">
+        <div class="alert-box warn">
+          <span class="alert-icon">🗓️</span>
+          <div><strong>Saturday Double-Lesson Boost (105–115 mins):</strong> Saturdays pair two shorter lessons together so your Sundays stay 100% open for rest or catching up.</div>
+        </div>
+        <div class="alert-box success">
+          <span class="alert-icon">☁️</span>
+          <div><strong>Sunday Rest &amp; Catch-Up Buffer:</strong> Take a breather! Optional light flashcard review only—no new lessons or mandatory assignments.</div>
+        </div>
+        <div class="alert-box info">
+          <span class="alert-icon">🤖</span>
+          <div><strong>75-Minute AI Routine:</strong> 15m Read &amp; AI Summary → 15m Timed Moodle Quiz → 45m Writing &amp; Diagram Tasks (scrub videos on mute to pause on labeled diagrams).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ALL 9 WEEKS SUMMARY LOG -->
+    <section id="panel-allweeks" class="tab-panel">
+      <div class="section-heading">
+        📊 All 9 Weeks Study Log
+        <span class="badge">Weekly Log</span>
+      </div>
+
+      <div class="ledger mt-3">
+        <div class="ledger-total">
+          <div class="label">Course Progress</div>
+          <div class="value" id="ledgerPct">0.0%</div>
+          <div class="text-muted fs-13 fw-600" id="ledgerDays">0 / 52 Active Days</div>
+        </div>
+        <div class="ledger-breakdown">
+          <div class="ledger-row">
+            <span class="text-muted fw-600">✅ Weeks 100% Completed</span>
+            <strong class="mono" style="color:var(--accent-mint-deep)" id="ledgerFullWeeks">0 / 9</strong>
+          </div>
+          <div class="ledger-row">
+            <span class="text-muted fw-600">⏱️ Study Hours Logged</span>
+            <strong class="mono" style="color:var(--accent-mint)" id="ledgerHours">0.0 / 74.2 hrs</strong>
+          </div>
+          <div class="ledger-row">
+            <span class="text-muted fw-600">🧪 Module Tests Passed</span>
+            <strong class="mono" style="color:var(--accent2-deep)" id="ledgerTests">0 / 6</strong>
+          </div>
+        </div>
+        <div class="gap-col" style="min-width:200px;">
+          <div class="flex-row">
+            <button class="btn-secondary" id="btn-export-json" style="font-size:12px; padding:7px 12px;">📥 Export Backup</button>
+            <button class="btn-secondary" id="btn-import-json" style="font-size:12px; padding:7px 12px;">📤 Import</button>
+            <input type="file" id="importFileInput" accept="application/json" style="display:none;" />
+          </div>
+          <button class="btn-secondary" id="btn-reset-all" style="font-size:12px; padding:7px 12px; color:var(--danger); border-color:rgba(223,84,120,0.30);">🔄 Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="table-scroll mt-6">
+        <table class="week-table">
+          <thead>
+            <tr>
+              <th>Week</th>
+              <th>Date Range</th>
+              <th>Modules Covered</th>
+              <th>Est. Hours</th>
+              <th>Active Progress</th>
+              <th>Status</th>
+              <th>Weekly Reflection / Notes</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="weekTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 5: FULL 60-DAY COLLAPSIBLE ROADMAP -->
+    <section id="panel-units" class="tab-panel">
+      <div id="schedule-wrap">
+        <div class="table-container">
+          <div id="unified-toolbar">
+            <div class="toolbar-left">
+              <button class="btn-secondary" id="btn-toggle-all-modules" style="padding:7px 13px; font-size:12.5px;">↕️ Expand / Collapse All Modules</button>
+              <button class="filter-pill active" data-filter="all">All (60)</button>
+              <button class="filter-pill" data-filter="active">Active (52)</button>
+              <button class="filter-pill" data-filter="tests">Tests (6)</button>
+              <button class="filter-pill" data-filter="rest">Rest (8)</button>
+              <button class="filter-pill" data-filter="incomplete">Incomplete</button>
+            </div>
+            <div class="toolbar-right">
+              <input type="text" id="roadmapSearch" class="search-input" placeholder="🔍 Search lesson, task, date..." />
+            </div>
+          </div>
+
+          <div class="table-inner-scroll">
+            <table id="schedule-table">
+              <thead>
+                <tr>
+                  <th>Module &amp; Test Results</th>
+                  <th>Module Target Date</th>
+                  <th>Day &amp; Date</th>
+                  <th>Lesson / Activity &amp; Assignments</th>
+                  <th>Quiz / Type</th>
+                  <th>Est. Time &amp; Status</th>
+                </tr>
+              </thead>
+              <tbody id="scheduleTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Popup Status Picker Backdrop & Menu -->
+  <div id="menu-backdrop" class="menu-backdrop"></div>
+  <div id="sched-menu" role="menu">
+    <div class="menu-title">Select Module Status</div>
+    <div class="s-opt" data-status="notstarted">◻️ Not Started</div>
+    <div class="s-opt" data-status="inprogress">🌱 In Progress</div>
+    <div class="s-opt" data-status="ready">💜 Ready for Test</div>
+    <div class="s-opt" data-status="passed">✅ Passed Module Test</div>
+    <div class="s-opt" data-status="retake">🔄 Needs Review / Retake</div>
+  </div>
+
+  <!-- Notes & AI Summary Link Modal -->
+  <div id="note-modal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="note-title">Notes &amp; AI Summary</h3>
+        <button class="close-btn" id="btn-close-note" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div id="note-link-group">
+          <label class="note-field-label" for="note-link-input">🔗 AI Summary / Resource Link (Optional)</label>
+          <div class="flex-row" style="flex-wrap:nowrap;">
+            <input type="url" id="note-link-input" class="note-link-input readonly" placeholder="https://... (Paste AI summary or Biology_A.html link)" readonly />
+            <a id="note-open-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="display:none; text-decoration:none; white-space:nowrap;">↗ Open</a>
+          </div>
+        </div>
+        <div>
+          <label class="note-field-label" for="note-textarea">📝 Study Notes, Diagrams &amp; Key Takeaways</label>
+          <textarea id="note-textarea" class="readonly" placeholder="Add your lesson summary notes, diagram reminders, or quiz takeaways..." readonly></textarea>
+        </div>
+        <div class="note-actions">
+          <button id="btn-edit-note" class="btn-primary">✏️ Edit Note</button>
+        </div>
+        <div id="note-children"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast">Saved!</div>
+
+  <script>
+    /* =========================================================================
+       BIOLOGY A — 60-DAY STUDY PLAN DATA (Dec 14, 2026 – Feb 11, 2027)
+       Exact dataset from Biology A 60-Day Study Schedule & Dashboard Workbook
+       ========================================================================= */
+    const MODULES = [
+      {
+        id: 'm1',
+        code: 'Module I',
+        name: 'Module I: Principles of Life',
+        shortName: 'M1: Principles of Life',
+        targetDate: '2026-12-24',
+        testQuestions: '23 questions',
+        color: 'linear-gradient(90deg, #27795b, #a7f3d0)',
+        accentHex: '#a7f3d0',
+        daysRange: [1, 11]
+      },
+      {
+        id: 'm2',
+        code: 'Module II',
+        name: 'Module II: Principles of Inheritance',
+        shortName: 'M2: Inheritance',
+        targetDate: '2027-01-04',
+        testQuestions: '23 questions',
+        color: 'linear-gradient(90deg, #5b4b8a, #d8b4fe)',
+        accentHex: '#d8b4fe',
+        daysRange: [12, 22]
+      },
+      {
+        id: 'm3',
+        code: 'Module III',
+        name: 'Module III: Plants',
+        shortName: 'M3: Plants',
+        targetDate: '2027-01-15',
+        testQuestions: '21 questions',
+        color: 'linear-gradient(90deg, #2d7a64, #86efac)',
+        accentHex: '#86efac',
+        daysRange: [23, 33]
+      },
+      {
+        id: 'm4',
+        code: 'Module IV',
+        name: 'Module IV: Classification',
+        shortName: 'M4: Classification',
+        targetDate: '2027-01-25',
+        testQuestions: '22 questions',
+        color: 'linear-gradient(90deg, #8c6244, #fed7aa)',
+        accentHex: '#fed7aa',
+        daysRange: [34, 43]
+      },
+      {
+        id: 'm5',
+        code: 'Module V',
+        name: 'Module V: Animal Invertebrates',
+        shortName: 'M5: Invertebrates',
+        targetDate: '2027-02-04',
+        testQuestions: 'Module 5 Quiz/Test',
+        color: 'linear-gradient(90deg, #3b6f8c, #bae6fd)',
+        accentHex: '#bae6fd',
+        daysRange: [44, 53]
+      },
+      {
+        id: 'm6',
+        code: 'Module VI',
+        name: 'Module VI: Animal Vertebrates',
+        shortName: 'M6: Vertebrates',
+        targetDate: '2027-02-11',
+        testQuestions: 'Module 6 Test + Course Final',
+        color: 'linear-gradient(90deg, #7c4d66, #fbcfe8)',
+        accentHex: '#fbcfe8',
+        daysRange: [54, 60]
+      }
+    ];
+
+    const STUDY_DAYS = [
+      // Module I (Days 1–11)
+      { day: 1, week: 1, date: '2026-12-14', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: "M1.L1: Biology's Big Ideas", quiz: 'Yes (10m)', tasks: '3 tasks (Observations, Biotic/Abiotic chart, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 2, week: 1, date: '2026-12-15', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L2: Cell Theory', quiz: 'Yes (15m)', tasks: '3 tasks (3 Principles, Scientist summary, Medicine paragraph)', mins: 75, isRest: false, isTest: false },
+      { day: 3, week: 1, date: '2026-12-16', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L3: Carbon Compounds', quiz: 'Yes (15m)', tasks: '3 tasks (Comparison chart, Food research, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 4, week: 1, date: '2026-12-17', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L4: Cell Structures', quiz: 'Yes (15m)', tasks: '3 tasks (Mitochondria paragraph, Cell diagram, Plant vs Animal)', mins: 75, isRest: false, isTest: false },
+      { day: 5, week: 1, date: '2026-12-18', dow: 'Friday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L5: Eukaryotic Cells', quiz: 'Yes (15m)', tasks: '2 tasks (5 Organelles function, Reflection)', mins: 70, isRest: false, isTest: false },
+      { day: 6, week: 1, date: '2026-12-19', dow: 'Saturday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L6: Prokaryotic Cells + M1.L7: Cell Metabolism', quiz: 'Yes (2x 10m)', tasks: '6 tasks (Prokaryote list/compare/bacteria + Lock & Key/Pathways/Enzymes)', mins: 110, isRest: false, isTest: false },
+      { day: 7, week: 1, date: '2026-12-20', dow: 'Sunday', moduleId: 'm1', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 8, week: 2, date: '2026-12-21', dow: 'Monday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L8: Transport Across Membranes', quiz: 'Yes (10m)', tasks: '3 tasks (Active/Passive, Osmosis diagram, Potato/grape lab)', mins: 80, isRest: false, isTest: false },
+      { day: 9, week: 2, date: '2026-12-22', dow: 'Tuesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L9: Photosynthesis', quiz: 'Yes (10m)', tasks: '3 tasks (Photosynthesis diagram, Glucose/O2 summary, ATP summary)', mins: 75, isRest: false, isTest: false },
+      { day: 10, week: 2, date: '2026-12-23', dow: 'Wednesday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'M1.L10: Cellular Respiration', quiz: 'Yes (15m)', tasks: '4 tasks (Respiration diagram, Aerobic/Anaerobic table, Research, Reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 11, week: 2, date: '2026-12-24', dow: 'Thursday', moduleId: 'm1', moduleName: 'Module I: Principles of Life', lesson: 'MODULE 1 SUMMARY & MODULE 1 TEST', quiz: 'Test (60m)', tasks: 'Review M1 summaries + Complete Module 1 Test (23 questions)', mins: 90, isRest: false, isTest: true },
+
+      // Module II (Days 12–22)
+      { day: 12, week: 2, date: '2026-12-25', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L1: Cell Division', quiz: 'Yes (10m)', tasks: '3 tasks (150w Essay, Cell cycle diagram, Mitosis model)', mins: 75, isRest: false, isTest: false },
+      { day: 13, week: 2, date: '2026-12-26', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L2: Meiosis + M2.L3: Reproduction', quiz: 'Yes (10m)', tasks: '6 tasks (Meiosis stages/reflection + Reproduction essay/research/Venn)', mins: 110, isRest: false, isTest: false },
+      { day: 14, week: 2, date: '2026-12-27', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 15, week: 3, date: '2026-12-28', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L4: Patterns of Inheritance', quiz: 'Yes (10m)', tasks: '3 tasks (F2 short answer, Genotype/Phenotype table, Punnett Bb x Bb)', mins: 75, isRest: false, isTest: false },
+      { day: 16, week: 3, date: '2026-12-29', dow: 'Tuesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L5: Chromosomes', quiz: 'Yes (10m)', tasks: '3 tasks (Chromosome diagram, Mutation research, Reflection)', mins: 75, isRest: false, isTest: false },
+      { day: 17, week: 3, date: '2026-12-30', dow: 'Wednesday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L6: Human Genetics', quiz: 'No Quiz', tasks: '3 tasks (1-page Essay, Eye color Punnett square, Mutation chart)', mins: 70, isRest: false, isTest: false },
+      { day: 18, week: 3, date: '2026-12-31', dow: 'Thursday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L7: The Structure of DNA', quiz: 'Yes (10m)', tasks: '3 tasks (DNA diagram, Genetic disorder research, 200w Reflection)', mins: 75, isRest: false, isTest: false },
+      { day: 19, week: 3, date: '2027-01-01', dow: 'Friday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L8: From DNA to Proteins', quiz: 'No Quiz', tasks: '3 tasks (Protein synthesis diagram, Genetic disorder research, Reflection)', mins: 65, isRest: false, isTest: false },
+      { day: 20, week: 3, date: '2027-01-02', dow: 'Saturday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'M2.L9: Gene Expression + M2.L10: Genetic Engineering', quiz: 'Yes (10m + 20m)', tasks: '5 tasks (Transcription/Translation, Compare, Analogy + Research, Debate)', mins: 110, isRest: false, isTest: false },
+      { day: 21, week: 3, date: '2027-01-03', dow: 'Sunday', moduleId: 'm2', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 22, week: 4, date: '2027-01-04', dow: 'Monday', moduleId: 'm2', moduleName: 'Module II: Principles of Inheritance', lesson: 'MODULE 2 SUMMARY & MODULE 2 TEST', quiz: 'Test (60m)', tasks: 'Review M2 Punnett squares & DNA + Module 2 Test (23 questions)', mins: 90, isRest: false, isTest: true },
+
+      // Module III (Days 23–33)
+      { day: 23, week: 4, date: '2027-01-05', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L1: Classifying Life', quiz: 'Yes (15m)', tasks: '3 tasks (Plant/animal taxonomy, 5 differences chart, Short essay)', mins: 75, isRest: false, isTest: false },
+      { day: 24, week: 4, date: '2027-01-06', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L2: Plant Classification', quiz: 'Yes (20m)', tasks: '3 tasks (1-page essay, Flowering plant diagram, Diversity reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 25, week: 4, date: '2027-01-07', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L3: Seedless Plants', quiz: 'Yes (20m)', tasks: '3 tasks (Fern life cycle diagram, Local plant research, 150w Reflection)', mins: 80, isRest: false, isTest: false },
+      { day: 26, week: 4, date: '2027-01-08', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L4: Seed Plants (Spermophytes)', quiz: 'Yes (20m)', tasks: '3 tasks (Land survival features, Angiosperm cycle diagram, Pine vs Mango)', mins: 80, isRest: false, isTest: false },
+      { day: 27, week: 4, date: '2027-01-09', dow: 'Saturday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L5: Gymnosperms + M3.L6: Angiosperms', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Gymnosperm report/5 MCQs + Flower/seed diagram, Pollinators)', mins: 110, isRest: false, isTest: false },
+      { day: 28, week: 4, date: '2027-01-10', dow: 'Sunday', moduleId: 'm3', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 29, week: 5, date: '2027-01-11', dow: 'Monday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L7: Seed Dispersal', quiz: 'Yes (15m)', tasks: '3 tasks (4 dispersal methods diagram, Mangrove research, 150w Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 30, week: 5, date: '2027-01-12', dow: 'Tuesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L8: Plant Tropisms', quiz: 'Yes (20m)', tasks: '3 tasks (Definitions, Auxin/light diagram, Phototropism vs Gravitropism)', mins: 75, isRest: false, isTest: false },
+      { day: 31, week: 5, date: '2027-01-13', dow: 'Wednesday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L9: Seasonal Changes in Plants', quiz: 'Yes (15m)', tasks: '2 tasks (1-page seasonal report, Photoperiodism investigation)', mins: 70, isRest: false, isTest: false },
+      { day: 32, week: 5, date: '2027-01-14', dow: 'Thursday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'M3.L10: Plants and Humans', quiz: 'Yes (15m)', tasks: '2 tasks (5 local plants research, 150-200w Essay)', mins: 70, isRest: false, isTest: false },
+      { day: 33, week: 5, date: '2027-01-15', dow: 'Friday', moduleId: 'm3', moduleName: 'Module III: Plants', lesson: 'MODULE 3 SUMMARY & MODULE 3 TEST', quiz: 'Test (60m)', tasks: 'Review M3 plant groups & life cycles + Module 3 Test (21 questions)', mins: 90, isRest: false, isTest: true },
+
+      // Module IV (Days 34–43)
+      { day: 34, week: 5, date: '2027-01-16', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L1: Classification Systems + M4.L2: Kingdoms', quiz: 'Yes (2x 15m + Quick)', tasks: '5 tasks (Classify 10 organisms, Linnaeus + Kingdom table, 10 pics, Essay)', mins: 115, isRest: false, isTest: false },
+      { day: 35, week: 5, date: '2027-01-17', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 36, week: 6, date: '2027-01-18', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L3: Eubacteria', quiz: 'Yes (15m)', tasks: '2 tasks (Eubacterium diagram, 150-200w Double Nature essay)', mins: 70, isRest: false, isTest: false },
+      { day: 37, week: 6, date: '2027-01-19', dow: 'Tuesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L4: Archaebacteria', quiz: 'Yes (15m)', tasks: '3 tasks (Archaebacterial diagram, Extreme habitat research, Essay)', mins: 75, isRest: false, isTest: false },
+      { day: 38, week: 6, date: '2027-01-20', dow: 'Wednesday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L5: Protista', quiz: 'Yes (15m)', tasks: '2 tasks (3 short answers, Amoeba/Paramecium diagram)', mins: 70, isRest: false, isTest: false },
+      { day: 39, week: 6, date: '2027-01-21', dow: 'Thursday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L6: Fungi', quiz: 'Yes (15m)', tasks: '3 tasks (Short answers, Fungus diagram, Decomposer food web)', mins: 75, isRest: false, isTest: false },
+      { day: 40, week: 6, date: '2027-01-22', dow: 'Friday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L7: Plantae + M4.L8: Animalia', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Plant observation, Food web + Animal traits, Vertebrate list)', mins: 110, isRest: false, isTest: false },
+      { day: 41, week: 6, date: '2027-01-23', dow: 'Saturday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'M4.L9: Viruses + M4.L10: Protozoa', quiz: 'Yes (2x 15m)', tasks: '7 tasks (Lytic cycle diagram, Viral disease + Protozoa vs Bacteria, Disease)', mins: 115, isRest: false, isTest: false },
+      { day: 42, week: 6, date: '2027-01-24', dow: 'Sunday', moduleId: 'm4', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 43, week: 7, date: '2027-01-25', dow: 'Monday', moduleId: 'm4', moduleName: 'Module IV: Classification', lesson: 'MODULE 4 WRAP-UP & MODULE 4 TEST', quiz: 'Test (60m)', tasks: 'Review 6 Kingdoms & Viruses + Module 4 Test (22 questions)', mins: 90, isRest: false, isTest: true },
+
+      // Module V (Days 44–53)
+      { day: 44, week: 7, date: '2027-01-26', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L1: Overview of the Animal Kingdom', quiz: 'Yes (15m)', tasks: '3 tasks (Levels of organization diagram, Movement paragraph, 5 animals)', mins: 75, isRest: false, isTest: false },
+      { day: 45, week: 7, date: '2027-01-27', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L2: Body Plans', quiz: 'Yes (15m)', tasks: '3 tasks (Symmetry definitions, Starfish/Human diagram, Sponge research)', mins: 75, isRest: false, isTest: false },
+      { day: 46, week: 7, date: '2027-01-28', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L3: Phylum Placozoa', quiz: 'Yes (15m)', tasks: '3 tasks (Placozoa fact, Move & feed explanation, Placozoa diagram)', mins: 75, isRest: false, isTest: false },
+      { day: 47, week: 7, date: '2027-01-29', dow: 'Friday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L4: Phylum Porifera', quiz: 'Yes (15m)', tasks: '3 tasks (3 sponge features, Sponge diagram, Euplectella fact)', mins: 75, isRest: false, isTest: false },
+      { day: 48, week: 7, date: '2027-01-30', dow: 'Saturday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L5: Phylum Cnidaria + M5.L6: Phylum Rotifera', quiz: 'Yes (2x 15m)', tasks: '6 tasks (Polyp/Medusa, Jellyfish diagram + Rotifer features, Diagram)', mins: 110, isRest: false, isTest: false },
+      { day: 49, week: 7, date: '2027-01-31', dow: 'Sunday', moduleId: 'm5', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 50, week: 8, date: '2027-02-01', dow: 'Monday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L7: Phylum Mollusca', quiz: 'Yes (15m)', tasks: '3 tasks (Open/closed circulation, Snail/Clam diagram, Nautilus research)', mins: 75, isRest: false, isTest: false },
+      { day: 51, week: 8, date: '2027-02-02', dow: 'Tuesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L8: Phyla Annelida, Platyhelminthes & Nematoda', quiz: 'Yes (15m)', tasks: '3 tasks (Unique features, Digestive compare, Parasite prevention)', mins: 75, isRest: false, isTest: false },
+      { day: 52, week: 8, date: '2027-02-03', dow: 'Wednesday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'M5.L9: Phylum Echinodermata + M5.L10: Phylum Chordata', quiz: 'Yes (2x 15m)', tasks: '5 tasks (Starfish diagram, Sea cucumber + 4 Chordate features, Fish diagram)', mins: 110, isRest: false, isTest: false },
+      { day: 53, week: 8, date: '2027-02-04', dow: 'Thursday', moduleId: 'm5', moduleName: 'Module V: Animal Invertebrates', lesson: 'MODULE 5 WRAP-UP & MODULE 5 TEST', quiz: 'Test (60m)', tasks: 'Review Invertebrate phyla + Module 5 Quiz/Test', mins: 90, isRest: false, isTest: true },
+
+      // Module VI (Days 54–60)
+      { day: 54, week: 8, date: '2027-02-05', dow: 'Friday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L1 & M6.L2: Vertebrate Overview & Fish', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L1–L2 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
+      { day: 55, week: 8, date: '2027-02-06', dow: 'Saturday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L3 & M6.L4: Amphibians & Reptiles', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L3–L4 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
+      { day: 56, week: 8, date: '2027-02-07', dow: 'Sunday', moduleId: 'm6', moduleName: 'Rest Day', lesson: 'Rest & Weekly Catch-Up Buffer', quiz: '—', tasks: 'Optional light flashcard review', mins: 0, isRest: true, isTest: false },
+      { day: 57, week: 9, date: '2027-02-08', dow: 'Monday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L5 & M6.L6: Birds & Mammals', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L5–L6 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
+      { day: 58, week: 9, date: '2027-02-09', dow: 'Tuesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L7 & M6.L8: Vertebrate Systems & Adaptations', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L7–L8 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
+      { day: 59, week: 9, date: '2027-02-10', dow: 'Wednesday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'M6.L9 & M6.L10: Animal Behavior & Ecology', quiz: 'Yes (Est. 2x 15m)', tasks: 'Complete M6.L9–L10 summaries, quizzes & assignments', mins: 105, isRest: false, isTest: false },
+      { day: 60, week: 9, date: '2027-02-11', dow: 'Thursday', moduleId: 'm6', moduleName: 'Module VI: Animal Vertebrates', lesson: 'MODULE 6 TEST & COURSE FINAL EXAM', quiz: 'Test (60m)', tasks: 'Complete Module 6 Test + Final Course Wrap-Up', mins: 90, isRest: false, isTest: true }
+    ];
+
+    /* =========================================================================
+       STATE MANAGEMENT (LocalStorage)
+       ========================================================================= */
+    const STORAGE_KEY = 'biology_a_study_tracker_v1';
+
+    function getDefaultState() {
+      return {
+        dayStatus: {},          // { [dayNum]: 'Not Started' | 'In Progress' | 'Completed' }
+        dayNotes: {},           // { [dayNum]: { text: '', link: '' } }
+        moduleStatus: {},       // { [moduleId]: 'notstarted' | 'inprogress' | 'ready' | 'passed' | 'retake' }
+        moduleActualDate: {},   // { [moduleId]: 'YYYY-MM-DD' }
+        moduleNotes: {},        // { [moduleId]: { text: '', link: '' } }
+        moduleTests: {},        // { [moduleId]: { current: {date, attempt, score, grade}, history: [] } }
+        weekReflections: {},    // { [weekNum]: 'string' }
+        collapsedModules: { m2: true, m3: true, m4: true, m5: true, m6: true } // Module I open by default
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        return Object.assign(getDefaultState(), parsed);
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    let state = loadState();
+    let currentFilter = 'all';
+    let currentSearch = '';
+    let selectedWeek = detectCurrentWeek();
+    let editingWeekNum = null;
+    let activeMenuModuleId = null;
+    let activeNoteContext = null; // { type: 'day'|'module', id: number|string, title: string }
+    let editingModuleDetails = {}; // { [moduleId]: boolean }
+    let openHistoryModules = {};   // { [moduleId]: boolean }
+
+    function saveState(msg) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        if (msg) showToast(msg);
+      } catch (e) {
+        console.error('Could not save state', e);
+      }
+    }
+
+    function showToast(message) {
+      const el = document.getElementById('toast');
+      el.textContent = message;
+      el.classList.add('show');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove('show'), 2000);
+    }
+
+    /* =========================================================================
+       HELPERS & COMPUTATIONS
+       ========================================================================= */
+    function detectCurrentWeek() {
+      const now = new Date();
+      const todayISO = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      const found = STUDY_DAYS.find(d => d.date === todayISO);
+      if (found) return found.week;
+      if (todayISO < STUDY_DAYS[0].date) return 1;
+      if (todayISO > STUDY_DAYS[STUDY_DAYS.length - 1].date) return 9;
+      return 1;
+    }
+
+    function getDayStatus(dayObj) {
+      if (dayObj.isRest) return 'Rest Day';
+      return state.dayStatus[dayObj.day] || 'Not Started';
+    }
+
+    function getModuleStatus(modId) {
+      if (state.moduleStatus[modId]) return state.moduleStatus[modId];
+      // Auto-infer gentle default if days have progress
+      const modDays = STUDY_DAYS.filter(d => d.moduleId === modId && !d.isRest);
+      const done = modDays.filter(d => getDayStatus(d) === 'Completed').length;
+      if (done === modDays.length && done > 0) return 'passed';
+      if (done > 0 || modDays.some(d => getDayStatus(d) === 'In Progress')) return 'inprogress';
+      return 'notstarted';
+    }
+
+    function formatDateShort(iso) {
+      const [y, m, d] = iso.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      return dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function formatDateCompact(iso) {
+      const [y, m, d] = iso.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      return dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    }
+
+    function diffDays(targetISO, actualISO) {
+      const t = new Date(targetISO + 'T00:00:00');
+      const a = new Date(actualISO + 'T00:00:00');
+      return Math.round((a - t) / (1000 * 60 * 60 * 24));
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function computeStats() {
+      const activeDays = STUDY_DAYS.filter(d => !d.isRest);
+      const restDays = STUDY_DAYS.filter(d => d.isRest);
+      const completedActive = activeDays.filter(d => getDayStatus(d) === 'Completed');
+      const totalMins = activeDays.reduce((s, d) => s + d.mins, 0);
+      const doneMins = completedActive.reduce((s, d) => s + d.mins, 0);
+      const passedModules = MODULES.filter(m => getModuleStatus(m.id) === 'passed').length;
+
+      return {
+        totalActive: activeDays.length,       // 52
+        totalRest: restDays.length,           // 8
+        totalCalendar: STUDY_DAYS.length,     // 60
+        completedCount: completedActive.length,
+        pct: activeDays.length ? (completedActive.length / activeDays.length) * 100 : 0,
+        totalMins,
+        totalHours: totalMins / 60,
+        doneMins,
+        doneHours: doneMins / 60,
+        passedModules
+      };
+    }
+
+    function getModuleBadgeMeta(statusKey) {
+      const map = {
+        notstarted: { cls: 's-notstarted', label: '◻️ Not Started' },
+        inprogress: { cls: 's-inprogress', label: '🌱 In Progress' },
+        ready:      { cls: 's-ready',      label: '💜 Ready for Test' },
+        passed:     { cls: 's-passed',     label: '✅ Passed Test' },
+        retake:     { cls: 's-retake',     label: '🔄 Needs Retake' }
+      };
+      return map[statusKey] || map.notstarted;
+    }
+
+    function getQuizBadgeClass(quizStr, isRest, isTest) {
+      if (isRest) return 'type-rest';
+      if (isTest) return 'type-test';
+      if (quizStr === 'No Quiz') return 'type-noquiz';
+      if (quizStr.includes('2x') || quizStr.includes('+')) return 'type-double';
+      return 'type-quiz';
+    }
+
+    /* =========================================================================
+       RENDER ALL SECTIONS
+       ========================================================================= */
+    function renderAll() {
+      const stats = computeStats();
+      renderHeader(stats);
+      renderTab1Summary(stats);
+      renderTab2Timeline(stats);
+      renderTab3ThisWeek(stats);
+      renderTab4AllWeeks(stats);
+      renderTab5Roadmap();
+    }
+
+    function renderHeader(stats) {
+      const activeWeek = detectCurrentWeek();
+      document.getElementById('top-status-badge').textContent =
+        `Week ${activeWeek} · ${stats.completedCount} / ${stats.totalActive} Done (${stats.pct.toFixed(1)}%)`;
+    }
+
+    /* ---------------- TAB 1: WORKFLOW & MODULE SUMMARY ---------------- */
+    function renderTab1Summary(stats) {
+      document.getElementById('summary-live-pct').textContent = `${stats.pct.toFixed(1)}% Complete`;
+
+      const tbody = document.getElementById('moduleSummaryBody');
+      const chartWrap = document.getElementById('moduleChartBars');
+      let rowsHtml = '';
+      let chartHtml = '';
+      const maxHrs = 14.5;
+
+      MODULES.forEach(mod => {
+        const modDays = STUDY_DAYS.filter(d => d.moduleId === mod.id && !d.isRest);
+        const doneDays = modDays.filter(d => getDayStatus(d) === 'Completed');
+        const estMins = modDays.reduce((s, d) => s + d.mins, 0);
+        const doneMins = doneDays.reduce((s, d) => s + d.mins, 0);
+        const estHrs = estMins / 60;
+        const doneHrs = doneMins / 60;
+        const pct = modDays.length ? (doneDays.length / modDays.length) * 100 : 0;
+
+        const pctPillClass = pct === 100 ? 'success' : pct > 0 ? 'pink' : 'muted';
+        rowsHtml += `
+          <tr>
+            <td class="fw-700">${escapeHtml(mod.name)}</td>
+            <td class="mono">${modDays.length}</td>
+            <td class="mono">${doneDays.length}</td>
+            <td><span class="badge-pill ${pctPillClass}">${pct.toFixed(1)}%</span></td>
+            <td class="mono">${estMins.toLocaleString()}</td>
+            <td class="mono">${estHrs.toFixed(1)}</td>
+            <td class="mono fw-700" style="color:var(--accent-mint-deep)">${doneHrs.toFixed(1)}</td>
+          </tr>
+        `;
+
+        const widthPct = Math.min(100, (estHrs / maxHrs) * 100);
+        const doneRatio = estHrs > 0 ? (doneHrs / estHrs) * 100 : 0;
+        chartHtml += `
+          <div class="chart-row">
+            <div class="chart-label" title="${escapeHtml(mod.name)}">${escapeHtml(mod.shortName)}</div>
+            <div class="chart-track">
+              <div class="chart-bar-total" style="width:${widthPct}%; background:${mod.color};">
+                ${doneRatio > 0 ? `<div class="chart-bar-done" style="width:${doneRatio}%;"></div>` : ''}
+              </div>
+            </div>
+            <div class="chart-val">${estHrs.toFixed(1)} hrs</div>
+          </div>
+        `;
+      });
+
+      // Rest Day Row + Total Course Row (Exact match to Dashboard & Summary sheet)
+      rowsHtml += `
+        <tr style="background:rgba(216,180,254,0.06);">
+          <td class="fw-600 text-muted">☁️ Rest Day (Weekly Sunday Buffers)</td>
+          <td class="mono text-muted">${stats.totalRest}</td>
+          <td class="mono text-muted">—</td>
+          <td><span class="badge-pill lavender">Rest Buffer</span></td>
+          <td class="mono text-muted">0</td>
+          <td class="mono text-muted">0.0</td>
+          <td class="mono text-muted">0.0</td>
+        </tr>
+        <tr class="total-row">
+          <td>TOTAL COURSE (60 Calendar Days)</td>
+          <td class="mono">${stats.totalActive} Active</td>
+          <td class="mono">${stats.completedCount}</td>
+          <td><span class="badge-pill pink">${stats.pct.toFixed(1)}%</span></td>
+          <td class="mono">${stats.totalMins.toLocaleString()}</td>
+          <td class="mono">${stats.totalHours.toFixed(1)}</td>
+          <td class="mono" style="color:var(--accent-mint-deep)">${stats.doneHours.toFixed(1)}</td>
+        </tr>
+      `;
+
+      tbody.innerHTML = rowsHtml;
+      chartWrap.innerHTML = chartHtml;
+    }
+
+    /* ---------------- TAB 2: MILESTONES & TIMELINE ---------------- */
+    function renderTab2Timeline(stats) {
+      const container = document.getElementById('milestonesTimeline');
+      const todayISO = new Date().toISOString().slice(0, 10);
+
+      let html = `
+        <div class="timeline-item ${stats.completedCount > 0 ? 'done' : 'current'}">
+          <div class="timeline-date">DEC 14, 2026 · MON (DAY 1)</div>
+          <div class="timeline-title">🚀 60-Day Study Plan Kickoff</div>
+          <div class="timeline-desc">Begin <strong>Module I: Principles of Life</strong> with M1.L1 Biology's Big Ideas using the 75-minute AI-Assisted Summary &amp; Diagram Workflow.</div>
+          <span class="badge-pill pink mt-3">🌿 Start Date</span>
+        </div>
+      `;
+
+      MODULES.forEach((mod, idx) => {
+        const modDays = STUDY_DAYS.filter(d => d.moduleId === mod.id && !d.isRest);
+        const doneDays = modDays.filter(d => getDayStatus(d) === 'Completed').length;
+        const estHrs = (modDays.reduce((s, d) => s + d.mins, 0) / 60).toFixed(1);
+        const modStatus = getModuleStatus(mod.id);
+        const actualDate = state.moduleActualDate[mod.id];
+        const testDayObj = STUDY_DAYS.find(d => d.moduleId === mod.id && d.isTest);
+
+        let itemClass = '';
+        if (modStatus === 'passed' || doneDays === modDays.length) itemClass = 'done';
+        else if (modStatus === 'inprogress' || doneDays > 0 || (idx === 0 && stats.completedCount === 0)) itemClass = 'current';
+
+        let projectionHtml = '';
+        if (actualDate) {
+          const diff = diffDays(mod.targetDate, actualDate);
+          if (diff < 0) {
+            projectionHtml = `<div class="timeline-projection proj-early">⚡ Completed ${formatDateShort(actualDate)} (${Math.abs(diff)} day${Math.abs(diff) > 1 ? 's' : ''} ahead of target!)</div>`;
+          } else if (diff === 0) {
+            projectionHtml = `<div class="timeline-projection proj-early">✅ Completed right on target (${formatDateShort(actualDate)})!</div>`;
+          } else {
+            projectionHtml = `<div class="timeline-projection proj-late">⏳ Completed ${formatDateShort(actualDate)} (${diff} day${diff > 1 ? 's' : ''} past target)</div>`;
+          }
+        } else {
+          projectionHtml = `<div class="timeline-projection proj-neutral">📌 Progress: ${doneDays} / ${modDays.length} active study days completed</div>`;
+        }
+
+        const badgeMeta = getModuleBadgeMeta(modStatus);
+        const isFinal = mod.id === 'm6';
+
+        html += `
+          <div class="timeline-item ${itemClass}">
+            <div class="timeline-date">TARGET: ${formatDateShort(mod.targetDate).toUpperCase()} · DAY ${testDayObj ? testDayObj.day : ''}</div>
+            <div class="timeline-title">${isFinal ? '🎓' : '🧪'} ${escapeHtml(mod.name)} — ${isFinal ? 'Test & Final Exam' : 'Summary & Test'}</div>
+            <div class="timeline-desc">${modDays.length} active days · ${estHrs} est. hours · <strong>${escapeHtml(mod.testQuestions)}</strong> (60m timed test).</div>
+            ${projectionHtml}
+            <div class="mt-3"><span class="s-badge ${badgeMeta.cls}" style="cursor:default;">${badgeMeta.label}</span></div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      // Update Right-Column Progress Bars & KPIs
+      const daysPct = stats.pct;
+      const hrsPct = stats.totalHours > 0 ? (stats.doneHours / stats.totalHours) * 100 : 0;
+      const testsPct = (stats.passedModules / MODULES.length) * 100;
+
+      document.getElementById('tl-days-label').textContent = `${stats.completedCount} / ${stats.totalActive} (${daysPct.toFixed(1)}%)`;
+      const daysBar = document.getElementById('tl-days-bar');
+      daysBar.style.width = `${daysPct}%`;
+      daysBar.classList.toggle('has-val', daysPct > 1);
+
+      document.getElementById('tl-hours-label').textContent = `${stats.doneHours.toFixed(1)} / ${stats.totalHours.toFixed(1)} hrs`;
+      const hrsBar = document.getElementById('tl-hours-bar');
+      hrsBar.style.width = `${hrsPct}%`;
+      hrsBar.classList.toggle('has-val', hrsPct > 1);
+
+      document.getElementById('tl-tests-label').textContent = `${stats.passedModules} / ${MODULES.length} Modules`;
+      const testsBar = document.getElementById('tl-tests-bar');
+      testsBar.style.width = `${testsPct}%`;
+      testsBar.classList.toggle('has-val', testsPct > 1);
+
+      document.getElementById('kpi-completed-days').textContent = stats.completedCount;
+      document.getElementById('kpi-completion-pct').textContent = `${daysPct.toFixed(1)}% of active schedule`;
+      document.getElementById('kpi-hours-done').textContent = `${stats.doneHours.toFixed(1)}h`;
+      const remHrs = Math.max(0, stats.totalHours - stats.doneHours);
+      document.getElementById('kpi-hours-rem').textContent = `${remHrs.toFixed(1)} hrs remaining`;
+
+      const remDays = stats.totalActive - stats.completedCount;
+      document.getElementById('tl-pace-alert').innerHTML = `
+        <span class="alert-icon">🌿</span>
+        <div>
+          <strong>Remaining Workload:</strong> <strong>${remDays} active study day${remDays === 1 ? '' : 's'}</strong> (~${remHrs.toFixed(1)} hrs) left before the <strong>Feb 11, 2027</strong> Course Final Exam.
+          ${remDays === 0 ? '🎉 Amazing work — you completed the entire 60-day Biology A study plan!' : 'Keep Saturdays for paired lessons and enjoy every Sunday completely free.'}
+        </div>
+      `;
+    }
+
+    /* ---------------- TAB 3: THIS WEEK DASHBOARD ---------------- */
+    function populateWeekSelector() {
+      const sel = document.getElementById('weekSelector');
+      let opts = '';
+      for (let w = 1; w <= 9; w++) {
+        const wDays = STUDY_DAYS.filter(d => d.week === w);
+        const start = formatDateCompact(wDays[0].date);
+        const end = formatDateCompact(wDays[wDays.length - 1].date);
+        opts += `<option value="${w}" ${w === selectedWeek ? 'selected' : ''}>Week ${w}: ${start} – ${end}</option>`;
+      }
+      sel.innerHTML = opts;
+    }
+
+    function renderTab3ThisWeek(stats) {
+      populateWeekSelector();
+      const wDays = STUDY_DAYS.filter(d => d.week === selectedWeek);
+      const wActive = wDays.filter(d => !d.isRest);
+      const wDone = wActive.filter(d => getDayStatus(d) === 'Completed');
+      const wMins = wActive.reduce((s, d) => s + d.mins, 0);
+      const wHours = wMins / 60;
+      const startStr = formatDateShort(wDays[0].date);
+      const endStr = formatDateShort(wDays[wDays.length - 1].date);
+
+      const modsInWeek = [...new Set(wActive.map(d => d.moduleName))];
+      document.getElementById('tw-date-badge').textContent = `Week ${selectedWeek} of 9`;
+      document.getElementById('tw-heading').textContent = `Week ${selectedWeek} · ${startStr} – ${endStr}`;
+      document.getElementById('tw-sub').textContent = `Focus: ${modsInWeek.join(' & ')}`;
+
+      document.getElementById('tw-stat-days').textContent = `${wDone.length} / ${wActive.length}`;
+      document.getElementById('tw-stat-days-sub').textContent =
+        wDone.length === wActive.length ? '🎉 All active days completed!' : `${wActive.length - wDone.length} active day(s) left this week`;
+      document.getElementById('tw-stat-hours').textContent = `${wHours.toFixed(1)}h`;
+      document.getElementById('tw-stat-mins').textContent = `${wMins.toLocaleString()} est. minutes`;
+      document.getElementById('tw-stat-overall').textContent = `${stats.pct.toFixed(1)}%`;
+      document.getElementById('tw-stat-overall-sub').textContent = `${stats.completedCount} / ${stats.totalActive} active days`;
+
+      // Daily Checklist Cards
+      const listEl = document.getElementById('weekDailyChecklist');
+      listEl.innerHTML = wDays.map(d => {
+        const st = getDayStatus(d);
+        const isDone = st === 'Completed';
+        const isInProg = st === 'In Progress';
+        const noteObj = state.dayNotes[d.day];
+        const hasNote = noteObj && (noteObj.text?.trim() || noteObj.link?.trim());
+
+        const rowClasses = [
+          'day-row-card',
+          isDone ? 'is-done' : '',
+          d.isRest ? 'is-rest' : '',
+          d.isTest ? 'is-test' : ''
+        ].join(' ');
+
+        const btnClass = d.isRest ? 'rest' : isDone ? 'done' : isInProg ? 'inprog' : '';
+        const btnIcon = d.isRest ? '☁️' : isDone ? '✓' : isInProg ? '⋯' : '';
+        const qCls = getQuizBadgeClass(d.quiz, d.isRest, d.isTest);
+
+        return `
+          <div class="${rowClasses}">
+            <button class="day-check-btn ${btnClass}" ${d.isRest ? 'disabled' : `onclick="cycleDayStatus(${d.day})"`} title="${d.isRest ? 'Sunday Rest Day' : 'Click to cycle: Not Started → In Progress → Completed'}">${btnIcon}</button>
+            <div class="day-row-date">
+              <div class="mono fw-700" style="font-size:12.5px; color:var(--accent-mint);">Day ${d.day} · ${d.dow.slice(0, 3)}</div>
+              <div class="text-muted" style="font-size:11.5px;">${formatDateCompact(d.date)}</div>
+            </div>
+            <div>
+              <div class="fw-700" style="font-size:13.5px; ${isDone ? 'text-decoration:line-through; opacity:0.75;' : ''}">
+                ${escapeHtml(d.lesson)}
+                <span class="note-icon ${hasNote ? 'has-note' : ''}" onclick="openNoteModal('day', ${d.day})" title="Notes & AI Summary Link">📝</span>
+              </div>
+              <div class="text-muted" style="font-size:12px; margin-top:3px;">${escapeHtml(d.tasks)}</div>
+            </div>
+            <span class="type-badge ${qCls}">${escapeHtml(d.quiz)}</span>
+            <div style="text-align:right; min-width:74px;">
+              ${d.mins > 0 ? `<span class="points-badge">${d.mins}m</span>` : `<span class="badge-pill lavender">Rest</span>`}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // 60-Day Progress Blocks Grid
+      document.getElementById('blocks-count-label').textContent = `${stats.completedCount} / ${stats.totalActive} Active Done`;
+      const blocksEl = document.getElementById('progressBlocks');
+      blocksEl.innerHTML = STUDY_DAYS.map(d => {
+        const st = getDayStatus(d);
+        const cls = ['progress-block'];
+        if (d.isRest) cls.push('rest-day');
+        else {
+          if (d.isTest) cls.push('test-day');
+          if (st === 'Completed') cls.push('filled');
+          else if (st === 'In Progress') cls.push('inprog');
+        }
+        if (d.week === selectedWeek) cls.push('selected-week');
+        const tip = `Day ${d.day} (${d.dow.slice(0,3)} ${formatDateCompact(d.date)}) — ${d.lesson} [${st}]`;
+        return `<div class="${cls.join(' ')}" title="${escapeHtml(tip)}" onclick="${d.isRest ? `jumpToWeek(${d.week})` : `cycleDayStatus(${d.day})`}">${d.day}</div>`;
+      }).join('');
+    }
+
+    /* ---------------- TAB 4: ALL 9 WEEKS SUMMARY LOG ---------------- */
+    function renderTab4AllWeeks(stats) {
+      document.getElementById('ledgerPct').textContent = `${stats.pct.toFixed(1)}%`;
+      document.getElementById('ledgerDays').textContent = `${stats.completedCount} / ${stats.totalActive} Active Days`;
+      document.getElementById('ledgerHours').textContent = `${stats.doneHours.toFixed(1)} / ${stats.totalHours.toFixed(1)} hrs`;
+      document.getElementById('ledgerTests').textContent = `${stats.passedModules} / ${MODULES.length}`;
+
+      let fullWeeksCount = 0;
+      const currentWeekNum = detectCurrentWeek();
+      const tbody = document.getElementById('weekTableBody');
+      let html = '';
+
+      for (let w = 1; w <= 9; w++) {
+        const wDays = STUDY_DAYS.filter(d => d.week === w);
+        const wActive = wDays.filter(d => !d.isRest);
+        const wDone = wActive.filter(d => getDayStatus(d) === 'Completed');
+        const wMins = wActive.reduce((s, d) => s + d.mins, 0);
+        const wHrs = wMins / 60;
+        const pct = wActive.length ? (wDone.length / wActive.length) * 100 : 0;
+        if (wDone.length === wActive.length && wActive.length > 0) fullWeeksCount++;
+
+        const startStr = formatDateCompact(wDays[0].date);
+        const endStr = formatDateCompact(wDays[wDays.length - 1].date);
+        const modCodes = [...new Set(wActive.map(d => {
+          const m = MODULES.find(x => x.id === d.moduleId);
+          return m ? m.shortName : d.moduleName;
+        }))].join(' · ');
+
+        let statusBadge = `<span class="badge-pill muted">◻️ Upcoming</span>`;
+        if (pct === 100) statusBadge = `<span class="badge-pill success">✅ Completed</span>`;
+        else if (wDone.length > 0 || wActive.some(d => getDayStatus(d) === 'In Progress')) statusBadge = `<span class="badge-pill warn">🌱 In Progress</span>`;
+        else if (w === currentWeekNum) statusBadge = `<span class="badge-pill pink">⚡ Current Week</span>`;
+
+        const reflection = state.weekReflections[w] || '';
+        const isEditing = editingWeekNum === w;
+
+        html += `
+          <tr class="${w === currentWeekNum ? 'current-week' : ''}">
+            <td class="mono fw-700" style="color:var(--accent-mint); white-space:nowrap;">Week ${w}</td>
+            <td class="mono" style="white-space:nowrap; font-size:12px;">${startStr} – ${endStr}</td>
+            <td class="fw-600" style="min-width:170px;">${escapeHtml(modCodes)}</td>
+            <td class="mono" style="white-space:nowrap;"><span class="score-chip pink">${wHrs.toFixed(1)}h</span></td>
+            <td style="min-width:130px;">
+              <div class="mono fw-700" style="font-size:12px; margin-bottom:4px;">${wDone.length} / ${wActive.length} days (${pct.toFixed(0)}%)</div>
+              <div class="progress-track" style="height:6px; margin-top:0;">
+                <div class="progress-fill" style="width:${pct}%"></div>
+              </div>
+            </td>
+            <td>${statusBadge}</td>
+            <td style="min-width:200px;">
+              ${isEditing
+                ? `<input type="text" id="week-refl-input-${w}" class="inline-input" value="${escapeHtml(reflection)}" placeholder="Add weekly reflection or goal..." />`
+                : `<span class="text-muted">${reflection ? escapeHtml(reflection) : '<em>No reflection yet</em>'}</span>`}
+            </td>
+            <td style="white-space:nowrap;">
+              <div class="flex-row" style="gap:6px; flex-wrap:nowrap;">
+                ${isEditing
+                  ? `<button class="save-btn" onclick="saveWeekReflection(${w})">💾 Save</button>
+                     <button class="cancel-btn" onclick="cancelWeekReflection()">✕</button>`
+                  : `<button class="edit-btn" onclick="startEditWeek(${w})">✏️ Edit</button>
+                     <button class="history-btn" onclick="jumpToWeek(${w})" title="Open in This Week tab">⚡ View</button>`}
+              </div>
+            </td>
+          </tr>
+        `;
+      }
+
+      document.getElementById('ledgerFullWeeks').textContent = `${fullWeeksCount} / 9`;
+      tbody.innerHTML = html;
+    }
+
+    /* ---------------- TAB 5: FULL 60-DAY COLLAPSIBLE ROADMAP ---------------- */
+    function renderTab5Roadmap() {
+      const tbody = document.getElementById('scheduleTableBody');
+      const searchQ = currentSearch.trim().toLowerCase();
+      let html = '';
+
+      MODULES.forEach(mod => {
+        let modDays = STUDY_DAYS.filter(d => d.moduleId === mod.id);
+
+        // Apply filter & search
+        const filteredDays = modDays.filter(d => {
+          if (currentFilter === 'active' && d.isRest) return false;
+          if (currentFilter === 'tests' && !d.isTest) return false;
+          if (currentFilter === 'rest' && !d.isRest) return false;
+          if (currentFilter === 'incomplete' && (d.isRest || getDayStatus(d) === 'Completed')) return false;
+          if (searchQ) {
+            const hay = `${d.day} ${d.date} ${d.dow} ${d.moduleName} ${d.lesson} ${d.tasks} ${d.quiz} week ${d.week}`.toLowerCase();
+            if (!hay.includes(searchQ)) return false;
+          }
+          return true;
+        });
+
+        if (filteredDays.length === 0) return;
+
+        const isCollapsed = !!state.collapsedModules[mod.id] && !searchQ && currentFilter === 'all';
+        const visibleDays = isCollapsed ? [filteredDays[0]] : filteredDays;
+        const rowspan = visibleDays.length;
+
+        const modActiveDays = modDays.filter(d => !d.isRest);
+        const modDoneCount = modActiveDays.filter(d => getDayStatus(d) === 'Completed').length;
+        const modStatus = getModuleStatus(mod.id);
+        const badgeMeta = getModuleBadgeMeta(modStatus);
+        const modNote = state.moduleNotes[mod.id];
+        const hasModNote = modNote && (modNote.text?.trim() || modNote.link?.trim());
+
+        const actualDate = state.moduleActualDate[mod.id] || '';
+        let evalHtml = '';
+        if (actualDate) {
+          const diff = diffDays(mod.targetDate, actualDate);
+          if (diff < 0) evalHtml = `<div class="prog-eval prog-early">⚡ ${Math.abs(diff)}d early</div>`;
+          else if (diff === 0) evalHtml = `<div class="prog-eval prog-ontime">✅ On time</div>`;
+          else evalHtml = `<div class="prog-eval prog-late">⏳ ${diff}d late</div>`;
+        }
+
+        // Module Test Details Widget
+        const testRec = state.moduleTests[mod.id] || { current: { date: '', attempt: '1', score: '', notes: '' }, history: [] };
+        const isEditDet = !!editingModuleDetails[mod.id];
+        const isHistOpen = !!openHistoryModules[mod.id];
+
+        const detailsHtml = `
+          <div class="unit-details" onclick="event.stopPropagation()">
+            <div class="details-header">
+              <span>Test Result</span>
+              <div class="flex-row" style="gap:4px;">
+                <button class="history-btn" onclick="toggleModuleHistory('${mod.id}')">🕑 History (${testRec.history.length})</button>
+                <button class="edit-btn" onclick="toggleModuleEdit('${mod.id}')">${isEditDet ? 'Close' : '✏️ Edit'}</button>
+              </div>
+            </div>
+            <div class="details-summary">
+              Score: <span class="mono" style="color:var(--accent-mint);">${testRec.current.score ? escapeHtml(testRec.current.score) + '%' : '—'}</span>
+              ${testRec.current.date ? `<span class="text-muted" style="font-size:11px; margin-left:6px;">(${formatDateCompact(testRec.current.date)})</span>` : ''}
+            </div>
+            ${isEditDet ? `
+              <div class="details-grid">
+                <div class="detail-item">
+                  <label>Test Date</label>
+                  <input type="date" id="det-date-${mod.id}" value="${escapeHtml(testRec.current.date)}" />
+                </div>
+                <div class="detail-item">
+                  <label>Attempt #</label>
+                  <input type="number" min="1" id="det-attempt-${mod.id}" value="${escapeHtml(testRec.current.attempt || '1')}" />
+                </div>
+                <div class="detail-item">
+                  <label>Score (%)</label>
+                  <input type="number" min="0" max="100" id="det-score-${mod.id}" value="${escapeHtml(testRec.current.score)}" placeholder="e.g. 92" />
+                </div>
+                <div class="detail-item">
+                  <label>Remark</label>
+                  <input type="text" id="det-notes-${mod.id}" value="${escapeHtml(testRec.current.notes)}" placeholder="Passed / Review" />
+                </div>
+              </div>
+              <div class="details-actions">
+                <button class="new-attempt-btn" onclick="addModuleAttempt('${mod.id}')">➕ New Attempt</button>
+                <button class="cancel-btn" onclick="toggleModuleEdit('${mod.id}')">✕</button>
+                <button class="save-btn" onclick="saveModuleDetails('${mod.id}')">💾 Save</button>
+              </div>
+            ` : ''}
+            ${isHistOpen ? `
+              <div class="history-panel">
+                <div class="history-title">Past Attempts (${testRec.history.length})</div>
+                <div class="history-list">
+                  ${testRec.history.length === 0
+                    ? `<div class="text-muted" style="font-size:11.5px;">No previous attempts logged yet.</div>`
+                    : testRec.history.map(h => `
+                      <div class="history-item">
+                        <div><span class="text-muted">Attempt:</span> <strong>#${escapeHtml(h.attempt)}</strong></div>
+                        <div><span class="text-muted">Score:</span> <strong style="color:var(--accent-mint);">${escapeHtml(h.score || '-')}%</strong></div>
+                        <div><span class="text-muted">Date:</span> ${escapeHtml(h.date || '-')}</div>
+                        <div><span class="text-muted">Note:</span> ${escapeHtml(h.notes || '-')}</div>
+                      </div>
+                    `).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+
+        visibleDays.forEach((d, rIdx) => {
+          const st = getDayStatus(d);
+          const dayNote = state.dayNotes[d.day];
+          const hasDayNote = dayNote && (dayNote.text?.trim() || dayNote.link?.trim());
+          const qCls = getQuizBadgeClass(d.quiz, d.isRest, d.isTest);
+          const rowCls = [
+            isCollapsed ? 'unit-collapsed' : '',
+            d.isTest ? 'row-test' : '',
+            d.isRest ? 'row-rest' : '',
+            st === 'Completed' ? 'row-done' : ''
+          ].join(' ');
+
+          const dayStatusBadge = d.isRest
+            ? `<span class="s-badge s-rest" style="cursor:default;">☁️ Rest Day</span>`
+            : st === 'Completed'
+              ? `<span class="s-badge s-passed" onclick="cycleDayStatus(${d.day})" title="Click to change status">✅ Completed</span>`
+              : st === 'In Progress'
+                ? `<span class="s-badge s-inprogress" onclick="cycleDayStatus(${d.day})" title="Click to change status">🌱 In Progress</span>`
+                : `<span class="s-badge s-notstarted" onclick="cycleDayStatus(${d.day})" title="Click to change status">◻️ Not Started</span>`;
+
+          html += `<tr class="${rowCls}">`;
+
+          if (rIdx === 0) {
+            html += `
+              <td class="unit-cell" rowspan="${rowspan}">
+                <div class="unit-title-wrapper">
+                  <div class="unit-name-row">
+                    <div class="unit-name clickable" onclick="toggleModuleCollapse('${mod.id}')" title="Click to expand/collapse module days">
+                      <span class="toggle-icon">▼</span>
+                      <span>${escapeHtml(mod.name)}</span>
+                    </div>
+                    <span class="note-icon ${hasModNote ? 'has-note' : ''}" onclick="openNoteModal('module', '${mod.id}')" title="Module notes & all day notes">📝</span>
+                  </div>
+                  <div class="flex-row" style="justify-content:space-between;">
+                    <span class="s-badge ${badgeMeta.cls}" onclick="openModuleStatusMenu('${mod.id}')">${badgeMeta.label} ▾</span>
+                    <span class="mono" style="font-size:11.5px; color:var(--text-muted);">${modDoneCount}/${modActiveDays.length} days</span>
+                  </div>
+                  ${isCollapsed ? `<div class="text-muted clickable" style="font-size:11.5px; color:var(--accent-mint);" onclick="toggleModuleCollapse('${mod.id}')">+ Show all ${filteredDays.length} days in ${mod.code}</div>` : ''}
+                  ${detailsHtml}
+                </div>
+              </td>
+              <td class="progress-cell" rowspan="${rowspan}">
+                <div class="prog-expected">
+                  Target Test:<br/><strong>${formatDateShort(mod.targetDate)}</strong>
+                </div>
+                <div class="prog-input-group">
+                  <input type="date" class="prog-input" id="prog-date-${mod.id}" value="${escapeHtml(actualDate)}" />
+                  <button class="prog-btn" onclick="saveModuleActualDate('${mod.id}')">💾 Update</button>
+                </div>
+                ${evalHtml}
+              </td>
+            `;
+          }
+
+          if (isCollapsed) {
+            html += `
+              <td colspan="4" class="clickable" onclick="toggleModuleCollapse('${mod.id}')" style="vertical-align:middle; padding:22px 20px; color:var(--text-muted);">
+                <div class="flex-row" style="justify-content:space-between;">
+                  <div>
+                    <strong style="color:var(--text);">${mod.code} Collapsed</strong> — Days ${mod.daysRange[0]}–${mod.daysRange[1]} (${modActiveDays.length} active study days · ${(modActiveDays.reduce((s, x) => s + x.mins, 0) / 60).toFixed(1)} hrs · Test on ${formatDateCompact(mod.targetDate)})
+                  </div>
+                  <span class="badge-pill pink">Click to Expand ▾</span>
+                </div>
+              </td>
+            `;
+          } else {
+            html += `
+              <td class="day-cell">
+                <div class="mono fw-700" style="color:var(--accent-mint);">Day ${d.day}</div>
+                <div style="font-size:12px; font-weight:600;">${d.dow.slice(0, 3)}, ${formatDateCompact(d.date)}</div>
+                <div class="text-muted" style="font-size:11px;">Week ${d.week}</div>
+              </td>
+              <td class="lesson-cell">
+                <div class="lesson-title">
+                  <span>${escapeHtml(d.lesson)}</span>
+                  <span class="note-icon ${hasDayNote ? 'has-note' : ''}" onclick="openNoteModal('day', ${d.day})" title="Notes & AI Summary Link">📝</span>
+                </div>
+                <div class="lesson-tasks">${escapeHtml(d.tasks)}</div>
+              </td>
+              <td style="white-space:nowrap;">
+                <span class="type-badge ${qCls}">${escapeHtml(d.quiz)}</span>
+              </td>
+              <td style="white-space:nowrap;">
+                <div class="gap-col" style="gap:6px; align-items:flex-start;">
+                  ${d.mins > 0 ? `<span class="points-badge">${d.mins}m · ${(d.mins / 60).toFixed(2)}h</span>` : `<span class="points-empty">0m · 0.00h</span>`}
+                  ${dayStatusBadge}
+                </div>
+              </td>
+            `;
+          }
+
+          html += `</tr>`;
+        });
+      });
+
+      if (!html) {
+        html = `<tr><td colspan="6" style="text-align:center; padding:36px; color:var(--text-muted);">No matching study days found. Try clearing your filter or search! 🌸</td></tr>`;
+      }
+
+      tbody.innerHTML = html;
+    }
+
+    /* =========================================================================
+       INTERACTIVE HANDLERS
+       ========================================================================= */
+    window.cycleDayStatus = function(dayNum) {
+      const dayObj = STUDY_DAYS.find(d => d.day === dayNum);
+      if (!dayObj || dayObj.isRest) return;
+      const cur = getDayStatus(dayObj);
+      const next = cur === 'Not Started' ? 'In Progress' : cur === 'In Progress' ? 'Completed' : 'Not Started';
+      state.dayStatus[dayNum] = next;
+      saveState(`Day ${dayNum}: ${next}`);
+      renderAll();
+    };
+
+    window.jumpToWeek = function(weekNum) {
+      selectedWeek = weekNum;
+      switchTab('week');
+      renderAll();
+    };
+
+    window.startEditWeek = function(weekNum) {
+      editingWeekNum = weekNum;
+      renderTab4AllWeeks(computeStats());
+      const inp = document.getElementById(`week-refl-input-${weekNum}`);
+      if (inp) inp.focus();
+    };
+
+    window.saveWeekReflection = function(weekNum) {
+      const inp = document.getElementById(`week-refl-input-${weekNum}`);
+      if (inp) state.weekReflections[weekNum] = inp.value.trim();
+      editingWeekNum = null;
+      saveState(`Saved Week ${weekNum} reflection`);
+      renderTab4AllWeeks(computeStats());
+    };
+
+    window.cancelWeekReflection = function() {
+      editingWeekNum = null;
+      renderTab4AllWeeks(computeStats());
+    };
+
+    window.toggleModuleCollapse = function(modId) {
+      state.collapsedModules[modId] = !state.collapsedModules[modId];
+      saveState();
+      renderTab5Roadmap();
+    };
+
+    window.openModuleStatusMenu = function(modId) {
+      activeMenuModuleId = modId;
+      document.getElementById('menu-backdrop').classList.add('show');
+      document.getElementById('sched-menu').classList.add('show');
+    };
+
+    function closeModuleStatusMenu() {
+      activeMenuModuleId = null;
+      document.getElementById('menu-backdrop').classList.remove('show');
+      document.getElementById('sched-menu').classList.remove('show');
+    }
+
+    window.saveModuleActualDate = function(modId) {
+      const inp = document.getElementById(`prog-date-${modId}`);
+      if (!inp) return;
+      state.moduleActualDate[modId] = inp.value;
+      saveState('Module completion date updated!');
+      renderAll();
+    };
+
+    window.toggleModuleEdit = function(modId) {
+      editingModuleDetails[modId] = !editingModuleDetails[modId];
+      renderTab5Roadmap();
+    };
+
+    window.toggleModuleHistory = function(modId) {
+      openHistoryModules[modId] = !openHistoryModules[modId];
+      renderTab5Roadmap();
+    };
+
+    window.saveModuleDetails = function(modId) {
+      if (!state.moduleTests[modId]) state.moduleTests[modId] = { current: {}, history: [] };
+      state.moduleTests[modId].current = {
+        date: document.getElementById(`det-date-${modId}`)?.value || '',
+        attempt: document.getElementById(`det-attempt-${modId}`)?.value || '1',
+        score: document.getElementById(`det-score-${modId}`)?.value || '',
+        notes: document.getElementById(`det-notes-${modId}`)?.value || ''
+      };
+      editingModuleDetails[modId] = false;
+      saveState('Module test result saved!');
+      renderAll();
+    };
+
+    window.addModuleAttempt = function(modId) {
+      if (!state.moduleTests[modId]) state.moduleTests[modId] = { current: {}, history: [] };
+      const cur = state.moduleTests[modId].current;
+      if (cur && (cur.score || cur.date)) {
+        state.moduleTests[modId].history.unshift({ ...cur });
+      }
+      const nextNum = String((parseInt(cur?.attempt || '1', 10) || 1) + 1);
+      state.moduleTests[modId].current = { date: '', attempt: nextNum, score: '', notes: '' };
+      saveState(`Archived attempt & started Attempt #${nextNum}`);
+      renderTab5Roadmap();
+    };
+
+    /* ---------------- NOTES & AI SUMMARY MODAL ---------------- */
+    window.openNoteModal = function(type, id) {
+      const modal = document.getElementById('note-modal');
+      const titleEl = document.getElementById('note-title');
+      const linkInp = document.getElementById('note-link-input');
+      const openLinkBtn = document.getElementById('note-open-link');
+      const textarea = document.getElementById('note-textarea');
+      const editBtn = document.getElementById('btn-edit-note');
+      const childrenWrap = document.getElementById('note-children');
+
+      let noteObj = { text: '', link: '' };
+      let title = '';
+      let childrenHtml = '';
+
+      if (type === 'day') {
+        const d = STUDY_DAYS.find(x => x.day === id);
+        title = `📝 Day ${d.day} (${formatDateCompact(d.date)}) — ${d.lesson}`;
+        noteObj = state.dayNotes[id] || { text: '', link: '' };
+      } else {
+        const mod = MODULES.find(m => m.id === id);
+        title = `📝 ${mod.name} — Module Notes`;
+        noteObj = state.moduleNotes[id] || { text: '', link: '' };
+
+        // Show child lesson notes cleanly inside collapsible <details> (matching KhanAlgebra1)
+        const childDays = STUDY_DAYS.filter(d => d.moduleId === id && state.dayNotes[d.day] && (state.dayNotes[d.day].text?.trim() || state.dayNotes[d.day].link?.trim()));
+        if (childDays.length > 0) {
+          childrenHtml = `<div class="note-field-label" style="margin-top:4px;">📚 Lesson Notes in ${mod.code} (${childDays.length})</div>` +
+            childDays.map(d => {
+              const dn = state.dayNotes[d.day];
+              return `
+                <details class="child-note-details">
+                  <summary class="child-note-summary">Day ${d.day}: ${escapeHtml(d.lesson)}</summary>
+                  <div class="child-note-content">${dn.link ? `🔗 ${escapeHtml(dn.link)}\n\n` : ''}${escapeHtml(dn.text || '(Link only)')}</div>
+                </details>
+              `;
+            }).join('');
+        }
+      }
+
+      activeNoteContext = { type, id, isEditing: false };
+      titleEl.textContent = title;
+      linkInp.value = noteObj.link || '';
+      textarea.value = noteObj.text || '';
+
+      linkInp.readOnly = true;
+      linkInp.classList.add('readonly');
+      textarea.readOnly = true;
+      textarea.classList.add('readonly');
+      editBtn.textContent = '✏️ Edit Note';
+
+      if (noteObj.link && noteObj.link.trim()) {
+        openLinkBtn.href = noteObj.link.trim();
+        openLinkBtn.style.display = 'inline-flex';
+      } else {
+        openLinkBtn.style.display = 'none';
+      }
+
+      childrenWrap.innerHTML = childrenHtml;
+      modal.classList.add('show');
+    };
+
+    function closeNoteModal() {
+      document.getElementById('note-modal').classList.remove('show');
+      activeNoteContext = null;
+    }
+
+    /* ---------------- TAB SWITCHING & GLOBAL LISTENERS ---------------- */
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tabName}`));
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById('weekSelector').addEventListener('change', e => {
+      selectedWeek = parseInt(e.target.value, 10);
+      renderTab3ThisWeek(computeStats());
+    });
+
+    document.getElementById('btn-complete-week').addEventListener('click', () => {
+      const wActive = STUDY_DAYS.filter(d => d.week === selectedWeek && !d.isRest);
+      wActive.forEach(d => { state.dayStatus[d.day] = 'Completed'; });
+      saveState(`Marked all active days in Week ${selectedWeek} Completed! 🌸`);
+      renderAll();
+    });
+
+    document.getElementById('btn-toggle-all-modules').addEventListener('click', () => {
+      const anyExpanded = MODULES.some(m => !state.collapsedModules[m.id]);
+      MODULES.forEach(m => { state.collapsedModules[m.id] = anyExpanded; });
+      saveState();
+      renderTab5Roadmap();
+    });
+
+    document.querySelectorAll('.filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        currentFilter = pill.dataset.filter;
+        document.querySelectorAll('.filter-pill').forEach(p => p.classList.toggle('active', p === pill));
+        renderTab5Roadmap();
+      });
+    });
+
+    document.getElementById('roadmapSearch').addEventListener('input', e => {
+      currentSearch = e.target.value;
+      renderTab5Roadmap();
+    });
+
+    document.getElementById('menu-backdrop').addEventListener('click', closeModuleStatusMenu);
+    document.querySelectorAll('#sched-menu .s-opt').forEach(opt => {
+      opt.addEventListener('click', () => {
+        if (!activeMenuModuleId) return;
+        state.moduleStatus[activeMenuModuleId] = opt.dataset.status;
+        closeModuleStatusMenu();
+        saveState('Module status updated!');
+        renderAll();
+      });
+    });
+
+    document.getElementById('btn-close-note').addEventListener('click', closeNoteModal);
+    document.getElementById('note-modal').addEventListener('click', e => {
+      if (e.target.id === 'note-modal') closeNoteModal();
+    });
+
+    document.getElementById('btn-edit-note').addEventListener('click', () => {
+      if (!activeNoteContext) return;
+      const linkInp = document.getElementById('note-link-input');
+      const openLinkBtn = document.getElementById('note-open-link');
+      const textarea = document.getElementById('note-textarea');
+      const editBtn = document.getElementById('btn-edit-note');
+
+      if (!activeNoteContext.isEditing) {
+        activeNoteContext.isEditing = true;
+        linkInp.readOnly = false;
+        linkInp.classList.remove('readonly');
+        textarea.readOnly = false;
+        textarea.classList.remove('readonly');
+        editBtn.textContent = '💾 Save Note';
+        textarea.focus();
+      } else {
+        const payload = { text: textarea.value, link: linkInp.value.trim() };
+        if (activeNoteContext.type === 'day') state.dayNotes[activeNoteContext.id] = payload;
+        else state.moduleNotes[activeNoteContext.id] = payload;
+
+        activeNoteContext.isEditing = false;
+        linkInp.readOnly = true;
+        linkInp.classList.add('readonly');
+        textarea.readOnly = true;
+        textarea.classList.add('readonly');
+        editBtn.textContent = '✏️ Edit Note';
+
+        if (payload.link) {
+          openLinkBtn.href = payload.link;
+          openLinkBtn.style.display = 'inline-flex';
+        } else {
+          openLinkBtn.style.display = 'none';
+        }
+
+        saveState('Note saved!');
+        renderAll();
+      }
+    });
+
+    // Export / Import / Reset Controls
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `biology-a-study-progress-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Exported progress backup!');
+    });
+
+    document.getElementById('btn-import-json').addEventListener('click', () => {
+      document.getElementById('importFileInput').click();
+    });
+
+    document.getElementById('importFileInput').addEventListener('change', e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          state = Object.assign(getDefaultState(), parsed);
+          saveState('Imported progress backup! 🌸');
+          renderAll();
+        } catch (err) {
+          alert('Invalid JSON backup file.');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+
+    document.getElementById('btn-reset-all').addEventListener('click', () => {
+      if (!confirm('Reset all study progress, test results, and notes?')) return;
+      state = getDefaultState();
+      saveState('Progress reset.');
+      renderAll();
+    });
+
+    // Escape key closes modals/menus
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeModuleStatusMenu();
+        closeNoteModal();
+      }
+    });
+
+    // Initial Render
+    renderAll();
+  </script>
+</body>
+</html>
