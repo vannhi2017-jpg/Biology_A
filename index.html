@@ -96,18 +96,24 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-    .logo { display: flex; align-items: center; gap: 13px; }
+    .logo { display: flex; align-items: center; gap: 14px; }
     .logo-icon {
-      width: 46px;
-      height: 46px;
+      width: 48px;
+      height: 48px;
       background: linear-gradient(135deg, #1b5c44 0%, #2e8b6a 60%, #86efac 100%);
       border-radius: 14px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 23px;
+      font-size: 24px;
       box-shadow: 0 6px 22px rgba(39, 121, 91, 0.48);
       flex-shrink: 0;
+    }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
     }
     .logo-text h1 {
       font-size: 18px;
@@ -121,51 +127,59 @@
       box-shadow: 0 0 16px rgba(46, 139, 106, 0.28), inset 0 0 8px rgba(167, 243, 208, 0.12);
       transition: all 0.3s ease;
     }
-    .logo-text p {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 3px;
-      padding-left: 4px;
-      font-weight: 500;
-    }
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
     .header-badge {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       background: var(--glass);
       border: 1px solid var(--glass-border);
       border-radius: 100px;
-      padding: 8px 16px;
-      font-size: 13px;
+      padding: 4px 12px;
+      font-size: 12px;
       font-weight: 600;
-      color: var(--text);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.24);
+      color: var(--text-muted);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
       backdrop-filter: blur(8px);
     }
+    .header-badge span { color: var(--text); }
     .dot {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: var(--accent-mint);
       box-shadow: 0 0 10px var(--accent-mint);
       animation: pulse 2s infinite;
+      flex-shrink: 0;
     }
     @keyframes pulse {
       0%, 100% { opacity: 1; transform: scale(1); }
       50% { opacity: .55; transform: scale(1.3); }
     }
 
-    /* Segmented Tabs */
+    /* Side-by-Side Segmented Tab Groups */
     .tabs-wrapper {
       position: relative;
       z-index: 10;
-      padding: 20px 32px 0;
+      padding: 18px 32px 0;
+    }
+    .tab-groups-row {
+      display: flex;
+      gap: 20px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+    }
+    .tab-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .tab-group-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+      color: var(--text-muted);
+      padding-left: 8px;
     }
     .tabs {
       display: flex;
@@ -224,23 +238,6 @@
       padding-bottom: 56px;
     }
     .tab-panel.active { display: block; }
-    #panel-allweeks.active {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      padding-bottom: 0;
-    }
-    #panel-allweeks > .table-scroll {
-      flex: 1;
-      overflow-y: auto;
-      padding-bottom: 48px;
-    }
-    #panel-units.active {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      padding-bottom: 0;
-    }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
@@ -1557,10 +1554,23 @@
       gap: 12px;
       flex-wrap: wrap;
       margin-bottom: 12px;
-      padding: 10px 16px;
+      padding: 12px 16px;
       border-radius: 12px;
-      background: linear-gradient(90deg, rgba(27, 92, 68, 0.38), rgba(17, 39, 31, 0.65));
-      border: 1px solid rgba(167, 243, 208, 0.18);
+      background: linear-gradient(90deg, rgba(27, 92, 68, 0.42), rgba(17, 39, 31, 0.72));
+      border: 1px solid rgba(167, 243, 208, 0.20);
+      cursor: pointer;
+      user-select: none;
+      transition: background .18s, border-color .18s;
+    }
+    .notes-module-header:hover {
+      background: linear-gradient(90deg, rgba(35, 112, 84, 0.52), rgba(22, 50, 40, 0.82));
+      border-color: rgba(167, 243, 208, 0.34);
+    }
+    .notes-module-block.module-collapsed .notes-module-header {
+      margin-bottom: 0;
+    }
+    .notes-module-block.module-collapsed .toggle-icon {
+      transform: rotate(-90deg);
     }
     .notes-module-title {
       font-size: 14.5px;
@@ -1570,6 +1580,64 @@
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
+    }
+    .notes-module-footer {
+      margin-top: 14px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: rgba(11, 27, 21, 0.84);
+      border: 1px solid rgba(167, 243, 208, 0.18);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+    }
+    .notes-module-footer-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mod-footer-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .mod-footer-divider {
+      width: 1px;
+      height: 22px;
+      background: rgba(167, 243, 208, 0.16);
+    }
+    .notes-module-footer .prog-input {
+      width: auto;
+      min-width: 132px;
+      padding: 5px 8px;
+      font-size: 0.78rem;
+    }
+    .notes-module-footer .prog-btn {
+      white-space: nowrap;
+      padding: 5px 10px;
+      font-size: 0.78rem;
+    }
+    .notes-module-footer .prog-eval {
+      width: auto;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+    .mod-inline-edit {
+      padding-top: 10px;
+      border-top: 1px dashed rgba(167, 243, 208, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 10px;
+    }
+    .mod-inline-edit .detail-item { min-width: 115px; flex: 1; }
+    .mod-inline-edit .details-actions { margin-top: 0; align-items: center; }
+    @media (max-width: 920px) {
+      .mod-footer-divider { display: none; }
     }
 
     /* Utilities */
@@ -1631,26 +1699,31 @@
       <div class="logo-icon">🧬</div>
       <div class="logo-text">
         <h1>Biology A Tracker</h1>
-        <p>Holiday-Adjusted 67-Day Plan · Dec 14, 2026 – Feb 18, 2027 · 308 Items (186 PDF pp.)</p>
-      </div>
-    </div>
-    <div class="header-right">
-      <div class="header-badge">
-        <div class="dot"></div>
-        <span id="top-status-badge">Week 1 · 0 / 52 Active Days Done</span>
+        <div class="header-badge">
+          <div class="dot"></div>
+          <span id="top-status-badge">Week 1 · 0 / 52 Done (0.0%)</span>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Segmented Navigation Bar -->
+  <!-- Side-by-Side Segmented Navigation Groups -->
   <div class="tabs-wrapper">
-    <div class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="rules" role="tab"><span>📋</span><span class="tab-label">Workflow &amp; Summary</span></button>
-      <button class="tab-btn" data-tab="timeline" role="tab"><span>📅</span><span class="tab-label">Milestones &amp; Timeline</span></button>
-      <button class="tab-btn" data-tab="week" role="tab"><span>⚡</span><span class="tab-label">This Week</span></button>
-      <button class="tab-btn" data-tab="allweeks" role="tab"><span>📊</span><span class="tab-label">All 10 Weeks</span></button>
-      <button class="tab-btn" data-tab="units" role="tab"><span>🗺️</span><span class="tab-label">67-Day Roadmap</span></button>
-      <button class="tab-btn" data-tab="notes" role="tab"><span>📝</span><span class="tab-label">All Notes</span></button>
+    <div class="tab-groups-row">
+      <div class="tab-group">
+        <span class="tab-group-label">Study Plan</span>
+        <div class="tabs" role="tablist" aria-label="Study Plan">
+          <button class="tab-btn active" data-tab="rules" role="tab"><span>📋</span><span class="tab-label">Workflow &amp; Summary</span></button>
+          <button class="tab-btn" data-tab="timeline" role="tab"><span>📅</span><span class="tab-label">Milestones &amp; Timeline</span></button>
+        </div>
+      </div>
+      <div class="tab-group">
+        <span class="tab-group-label">Progress Checker</span>
+        <div class="tabs" role="tablist" aria-label="Progress Checker">
+          <button class="tab-btn" data-tab="week" role="tab"><span>⚡</span><span class="tab-label">This Week</span></button>
+          <button class="tab-btn" data-tab="notes" role="tab"><span>📝</span><span class="tab-label">All Notes</span></button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -1956,30 +2029,8 @@
         </div>
       </div>
 
-      <div class="gap-col mt-6">
-        <div class="alert-box warn">
-          <span class="alert-icon">🗓️</span>
-          <div><strong>Saturday Double-Lesson Boost (105–115 mins):</strong> Saturdays pair two shorter lessons together so your Sundays stay 100% open for rest or catching up.</div>
-        </div>
-        <div class="alert-box success">
-          <span class="alert-icon">☁️</span>
-          <div><strong>Sunday Rest &amp; Catch-Up Buffer:</strong> Take a breather! Optional light flashcard review only—no new lessons or mandatory assignments.</div>
-        </div>
-        <div class="alert-box info">
-          <span class="alert-icon">🤖</span>
-          <div><strong>75-Minute AI Routine:</strong> 15m Read &amp; AI Summary → 15m Timed Moodle Quiz → 45m Writing &amp; Diagram Tasks (scrub videos on mute to pause on labeled diagrams).</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 4: ALL 10 WEEKS SUMMARY LOG -->
-    <section id="panel-allweeks" class="tab-panel">
-      <div class="section-heading">
-        📊 All 10 Weeks Study Log
-        <span class="badge">Weekly Log</span>
-      </div>
-
-      <div class="ledger mt-3">
+      <!-- Course Progress Ledger & Backup Controls -->
+      <div class="ledger mt-6">
         <div class="ledger-total">
           <div class="label">Course Progress</div>
           <div class="value" id="ledgerPct">0.0%</div>
@@ -2009,7 +2060,8 @@
         </div>
       </div>
 
-      <div class="table-scroll mt-6">
+      <!-- 10-Week Study Log Table -->
+      <div class="table-scroll mt-4">
         <table class="week-table">
           <thead>
             <tr>
@@ -2026,47 +2078,24 @@
           <tbody id="weekTableBody"></tbody>
         </table>
       </div>
-    </section>
 
-    <!-- TAB 5: FULL 60-DAY COLLAPSIBLE ROADMAP -->
-    <section id="panel-units" class="tab-panel">
-      <div id="schedule-wrap">
-        <div class="table-container">
-          <div id="unified-toolbar">
-            <div class="toolbar-left">
-              <button class="btn-secondary" id="btn-toggle-all-modules" style="padding:7px 13px; font-size:12.5px;">↕️ Expand / Collapse All Modules</button>
-              <button class="filter-pill active" data-filter="all">All (67)</button>
-              <button class="filter-pill" data-filter="active">Active (52)</button>
-              <button class="filter-pill" data-filter="tests">Tests (6)</button>
-              <button class="filter-pill" data-filter="holidays">Holidays (7)</button>
-              <button class="filter-pill" data-filter="rest">Rest (8)</button>
-              <button class="filter-pill" data-filter="incomplete">Incomplete</button>
-            </div>
-            <div class="toolbar-right">
-              <input type="text" id="roadmapSearch" class="search-input" placeholder="🔍 Search lesson, task, page, date..." />
-            </div>
-          </div>
-
-          <div class="table-inner-scroll">
-            <table id="schedule-table">
-              <thead>
-                <tr>
-                  <th>Module &amp; Test Results</th>
-                  <th>Module Target Date</th>
-                  <th>Day &amp; Date</th>
-                  <th>Lesson / Activity &amp; Companion Pages</th>
-                  <th>Quiz / Type</th>
-                  <th>Est. Time &amp; Status</th>
-                </tr>
-              </thead>
-              <tbody id="scheduleTableBody"></tbody>
-            </table>
-          </div>
+      <div class="gap-col mt-6">
+        <div class="alert-box warn">
+          <span class="alert-icon">🗓️</span>
+          <div><strong>Saturday Double-Lesson Boost (105–115 mins):</strong> Saturdays pair two shorter lessons together so your Sundays stay 100% open for rest or catching up.</div>
+        </div>
+        <div class="alert-box success">
+          <span class="alert-icon">☁️</span>
+          <div><strong>Sunday Rest &amp; Catch-Up Buffer:</strong> Take a breather! Optional light flashcard review only—no new lessons or mandatory assignments.</div>
+        </div>
+        <div class="alert-box info">
+          <span class="alert-icon">🤖</span>
+          <div><strong>75-Minute AI Routine:</strong> 15m Read &amp; AI Summary → 15m Timed Moodle Quiz → 45m Writing &amp; Diagram Tasks (scrub videos on mute to pause on labeled diagrams).</div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 6: ALL LESSON & MODULE NOTES HUB -->
+    <!-- TAB 4: ALL LESSON & MODULE NOTES HUB -->
     <section id="panel-notes" class="tab-panel">
       <div class="section-heading" style="justify-content:space-between;">
         <div class="flex-row">
@@ -2078,6 +2107,7 @@
 
       <div class="notes-toolbar">
         <div class="toolbar-left">
+          <button class="btn-secondary" id="btn-toggle-all-modules" style="padding:6px 12px; font-size:12px;">↕️ Expand / Collapse All Modules</button>
           <button class="filter-pill active" data-notefilter="all">All (58)</button>
           <button class="filter-pill" data-notefilter="saved" id="pill-notes-saved">✨ Saved Notes (0)</button>
           <button class="filter-pill" data-notefilter="links" id="pill-notes-links">🔗 With AI Links (0)</button>
@@ -2329,8 +2359,6 @@
     }
 
     let state = loadState();
-    let currentFilter = 'all';
-    let currentSearch = '';
     let notesFilter = 'all';
     let notesModuleFilter = 'all';
     let notesSearch = '';
@@ -2470,8 +2498,7 @@
       renderTab1Summary(stats);
       renderTab2Timeline(stats);
       renderTab3ThisWeek(stats);
-      renderTab4AllWeeks(stats);
-      renderTab5Roadmap();
+      renderLedger(stats);
       renderTab6Notes();
     }
 
@@ -2780,8 +2807,8 @@
       }).join('');
     }
 
-    /* ---------------- TAB 4: ALL 10 WEEKS SUMMARY LOG ---------------- */
-    function renderTab4AllWeeks(stats) {
+    /* ---------------- LEDGER & 10-WEEK TABLE (INSIDE THIS WEEK) ---------------- */
+    function renderLedger(stats) {
       document.getElementById('ledgerPct').textContent = `${stats.pct.toFixed(1)}%`;
       document.getElementById('ledgerDays').textContent = `${stats.completedCount} / ${stats.totalActive} Active Days`;
       document.getElementById('ledgerHours').textContent = `${stats.doneHours.toFixed(1)} / ${stats.totalHours.toFixed(1)} hrs`;
@@ -2800,7 +2827,7 @@
         const wMins = wActive.reduce((s, d) => s + d.mins, 0);
         const wHrs = wMins / 60;
         const pct = wActive.length ? (wDone.length / wActive.length) * 100 : 0;
-        if (wDone.length === wActive.length && wActive.length > 0) fullWeeksCount++;
+        if (wActive.length > 0 && wDone.length === wActive.length) fullWeeksCount++;
 
         const startStr = formatDateCompact(wDays[0].date);
         const endStr = formatDateCompact(wDays[wDays.length - 1].date);
@@ -2819,7 +2846,7 @@
         const isEditing = editingWeekNum === w;
 
         html += `
-          <tr class="${w === currentWeekNum ? 'current-week' : ''}">
+          <tr class="${w === selectedWeek ? 'current-week' : ''}">
             <td class="mono fw-700" style="color:var(--accent-mint); white-space:nowrap;">Week ${w}</td>
             <td class="mono" style="white-space:nowrap; font-size:12px;">${startStr} – ${endStr}</td>
             <td class="fw-600" style="min-width:190px;">${escapeHtml(modCodes)}${holTag}</td>
@@ -2842,7 +2869,7 @@
                   ? `<button class="save-btn" onclick="saveWeekReflection(${w})">💾 Save</button>
                      <button class="cancel-btn" onclick="cancelWeekReflection()">✕</button>`
                   : `<button class="edit-btn" onclick="startEditWeek(${w})">✏️ Edit</button>
-                     <button class="history-btn" onclick="jumpToWeek(${w})" title="Open in This Week tab">⚡ View</button>`}
+                     <button class="history-btn" onclick="jumpToWeek(${w})" title="Jump to Week ${w} above">⚡ View</button>`}
               </div>
             </td>
           </tr>
@@ -2850,226 +2877,10 @@
       }
 
       document.getElementById('ledgerFullWeeks').textContent = `${fullWeeksCount} / ${TOTAL_WEEKS}`;
-      tbody.innerHTML = html;
+      if (tbody) tbody.innerHTML = html;
     }
 
-    /* ---------------- TAB 5: FULL 60-DAY COLLAPSIBLE ROADMAP ---------------- */
-    function renderTab5Roadmap() {
-      const tbody = document.getElementById('scheduleTableBody');
-      const searchQ = currentSearch.trim().toLowerCase();
-      let html = '';
-
-      MODULES.forEach(mod => {
-        let modDays = STUDY_DAYS.filter(d => d.moduleId === mod.id);
-
-        // Apply filter & search
-        const filteredDays = modDays.filter(d => {
-          if (currentFilter === 'active' && isOffDay(d)) return false;
-          if (currentFilter === 'tests' && !d.isTest) return false;
-          if (currentFilter === 'holidays' && !d.isHoliday) return false;
-          if (currentFilter === 'rest' && !d.isRest) return false;
-          if (currentFilter === 'incomplete' && (isOffDay(d) || getDayStatus(d) === 'Completed')) return false;
-          if (searchQ) {
-            const hay = `${d.day} ${d.date} ${d.dow} ${d.moduleName} ${d.lesson} ${d.pages} ${d.tasks} ${d.quiz} week ${d.week}`.toLowerCase();
-            if (!hay.includes(searchQ)) return false;
-          }
-          return true;
-        });
-
-        if (filteredDays.length === 0) return;
-
-        const isCollapsed = !!state.collapsedModules[mod.id] && !searchQ && currentFilter === 'all';
-        const visibleDays = isCollapsed ? [filteredDays[0]] : filteredDays;
-        const rowspan = visibleDays.length;
-
-        const modActiveDays = modDays.filter(d => !isOffDay(d));
-        const modDoneCount = modActiveDays.filter(d => getDayStatus(d) === 'Completed').length;
-        const modStatus = getModuleStatus(mod.id);
-        const badgeMeta = getModuleBadgeMeta(modStatus);
-        const modNote = state.moduleNotes[mod.id];
-        const hasModNote = modNote && (modNote.text?.trim() || modNote.link?.trim());
-
-        const actualDate = state.moduleActualDate[mod.id] || '';
-        let evalHtml = '';
-        if (actualDate) {
-          const diff = diffDays(mod.targetDate, actualDate);
-          if (diff < 0) evalHtml = `<div class="prog-eval prog-early">⚡ ${Math.abs(diff)}d early</div>`;
-          else if (diff === 0) evalHtml = `<div class="prog-eval prog-ontime">✅ On time</div>`;
-          else evalHtml = `<div class="prog-eval prog-late">⏳ ${diff}d late</div>`;
-        }
-
-        // Module Test Details Widget
-        const testRec = state.moduleTests[mod.id] || { current: { date: '', attempt: '1', score: '', notes: '' }, history: [] };
-        const isEditDet = !!editingModuleDetails[mod.id];
-        const isHistOpen = !!openHistoryModules[mod.id];
-
-        const detailsHtml = `
-          <div class="unit-details" onclick="event.stopPropagation()">
-            <div class="details-header">
-              <span>Test Result</span>
-              <div class="flex-row" style="gap:4px;">
-                <button class="history-btn" onclick="toggleModuleHistory('${mod.id}')">🕑 History (${testRec.history.length})</button>
-                <button class="edit-btn" onclick="toggleModuleEdit('${mod.id}')">${isEditDet ? 'Close' : '✏️ Edit'}</button>
-              </div>
-            </div>
-            <div class="details-summary">
-              Score: <span class="mono" style="color:var(--accent-mint);">${testRec.current.score ? escapeHtml(testRec.current.score) + '%' : '—'}</span>
-              ${testRec.current.date ? `<span class="text-muted" style="font-size:11px; margin-left:6px;">(${formatDateCompact(testRec.current.date)})</span>` : ''}
-            </div>
-            ${isEditDet ? `
-              <div class="details-grid">
-                <div class="detail-item">
-                  <label>Test Date</label>
-                  <input type="date" id="det-date-${mod.id}" value="${escapeHtml(testRec.current.date)}" />
-                </div>
-                <div class="detail-item">
-                  <label>Attempt #</label>
-                  <input type="number" min="1" id="det-attempt-${mod.id}" value="${escapeHtml(testRec.current.attempt || '1')}" />
-                </div>
-                <div class="detail-item">
-                  <label>Score (%)</label>
-                  <input type="number" min="0" max="100" id="det-score-${mod.id}" value="${escapeHtml(testRec.current.score)}" placeholder="e.g. 92" />
-                </div>
-                <div class="detail-item">
-                  <label>Remark</label>
-                  <input type="text" id="det-notes-${mod.id}" value="${escapeHtml(testRec.current.notes)}" placeholder="Passed / Review" />
-                </div>
-              </div>
-              <div class="details-actions">
-                <button class="new-attempt-btn" onclick="addModuleAttempt('${mod.id}')">➕ New Attempt</button>
-                <button class="cancel-btn" onclick="toggleModuleEdit('${mod.id}')">✕</button>
-                <button class="save-btn" onclick="saveModuleDetails('${mod.id}')">💾 Save</button>
-              </div>
-            ` : ''}
-            ${isHistOpen ? `
-              <div class="history-panel">
-                <div class="history-title">Past Attempts (${testRec.history.length})</div>
-                <div class="history-list">
-                  ${testRec.history.length === 0
-                    ? `<div class="text-muted" style="font-size:11.5px;">No previous attempts logged yet.</div>`
-                    : testRec.history.map(h => `
-                      <div class="history-item">
-                        <div><span class="text-muted">Attempt:</span> <strong>#${escapeHtml(h.attempt)}</strong></div>
-                        <div><span class="text-muted">Score:</span> <strong style="color:var(--accent-mint);">${escapeHtml(h.score || '-')}%</strong></div>
-                        <div><span class="text-muted">Date:</span> ${escapeHtml(h.date || '-')}</div>
-                        <div><span class="text-muted">Note:</span> ${escapeHtml(h.notes || '-')}</div>
-                      </div>
-                    `).join('')}
-                </div>
-              </div>
-            ` : ''}
-          </div>
-        `;
-
-        visibleDays.forEach((d, rIdx) => {
-          const st = getDayStatus(d);
-          const off = isOffDay(d);
-          const dayNote = state.dayNotes[d.day];
-          const hasDayNote = dayNote && (dayNote.text?.trim() || dayNote.link?.trim());
-          const qCls = getQuizBadgeClass(d.quiz, d.isRest, d.isTest, d.isHoliday);
-          const rowCls = [
-            isCollapsed ? 'unit-collapsed' : '',
-            d.isTest ? 'row-test' : '',
-            d.isRest ? 'row-rest' : '',
-            d.isHoliday ? 'row-holiday' : '',
-            st === 'Completed' ? 'row-done' : ''
-          ].join(' ');
-
-          const dayStatusBadge = d.isHoliday
-            ? `<span class="s-badge s-holiday" style="cursor:default;">🧧 Holiday</span>`
-            : d.isRest
-              ? `<span class="s-badge s-rest" style="cursor:default;">☁️ Rest Day</span>`
-              : st === 'Completed'
-                ? `<span class="s-badge s-passed" onclick="cycleDayStatus(${d.day})" title="Click to change status">✅ Completed</span>`
-                : st === 'In Progress'
-                  ? `<span class="s-badge s-inprogress" onclick="cycleDayStatus(${d.day})" title="Click to change status">🌱 In Progress</span>`
-                  : `<span class="s-badge s-notstarted" onclick="cycleDayStatus(${d.day})" title="Click to change status">◻️ Not Started</span>`;
-
-          html += `<tr class="${rowCls}">`;
-
-          if (rIdx === 0) {
-            html += `
-              <td class="unit-cell" rowspan="${rowspan}">
-                <div class="unit-title-wrapper">
-                  <div class="unit-name-row">
-                    <div class="unit-name clickable" onclick="toggleModuleCollapse('${mod.id}')" title="Click to expand/collapse module days">
-                      <span class="toggle-icon">▼</span>
-                      <span>${escapeHtml(mod.name)}</span>
-                    </div>
-                    <span class="note-icon ${hasModNote ? 'has-note' : ''}" onclick="openNoteModal('module', '${mod.id}')" title="Module notes & all day notes">📝</span>
-                  </div>
-                  <div class="flex-row" style="justify-content:space-between;">
-                    <span class="s-badge ${badgeMeta.cls}" onclick="openModuleStatusMenu('${mod.id}')">${badgeMeta.label} ▾</span>
-                    <span class="page-badge">📖 ${escapeHtml(mod.pages)}</span>
-                  </div>
-                  <div class="mono text-muted" style="font-size:11.5px;">${modDoneCount}/${modActiveDays.length} active days done</div>
-                  ${isCollapsed ? `<div class="text-muted clickable" style="font-size:11.5px; color:var(--accent-mint);" onclick="toggleModuleCollapse('${mod.id}')">+ Show all ${filteredDays.length} days in ${mod.code}</div>` : ''}
-                  ${detailsHtml}
-                </div>
-              </td>
-              <td class="progress-cell" rowspan="${rowspan}">
-                <div class="prog-expected">
-                  Target Test:<br/><strong>${formatDateShort(mod.targetDate)}</strong>
-                </div>
-                <div class="prog-input-group">
-                  <input type="date" class="prog-input" id="prog-date-${mod.id}" value="${escapeHtml(actualDate)}" />
-                  <button class="prog-btn" onclick="saveModuleActualDate('${mod.id}')">💾 Update</button>
-                </div>
-                ${evalHtml}
-              </td>
-            `;
-          }
-
-          if (isCollapsed) {
-            html += `
-              <td colspan="4" class="clickable" onclick="toggleModuleCollapse('${mod.id}')" style="vertical-align:middle; padding:22px 20px; color:var(--text-muted);">
-                <div class="flex-row" style="justify-content:space-between;">
-                  <div>
-                    <strong style="color:var(--text);">${mod.code} Collapsed</strong> — Days ${mod.daysRange[0]}–${mod.daysRange[1]} (${modActiveDays.length} active study days · ${(modActiveDays.reduce((s, x) => s + x.mins, 0) / 60).toFixed(1)} hrs · Test on ${formatDateCompact(mod.targetDate)})
-                  </div>
-                  <span class="badge-pill pink">Click to Expand ▾</span>
-                </div>
-              </td>
-            `;
-          } else {
-            html += `
-              <td class="day-cell">
-                <div class="mono fw-700" style="color:var(--accent-mint);">Day ${d.day}</div>
-                <div style="font-size:12px; font-weight:600;">${d.dow.slice(0, 3)}, ${formatDateCompact(d.date)}</div>
-                <div class="text-muted" style="font-size:11px;">Week ${d.week}</div>
-              </td>
-              <td class="lesson-cell">
-                <div class="lesson-title">
-                  <span>${escapeHtml(d.lesson)}</span>
-                  ${d.pages && d.pages !== '—' ? `<span class="page-badge">📖 ${escapeHtml(d.pages)}</span>` : ''}
-                  ${!off ? `<span class="note-icon ${hasDayNote ? 'has-note' : ''}" onclick="openNoteModal('day', ${d.day})" title="Notes & AI Summary Link">📝</span>` : ''}
-                </div>
-                <div class="lesson-tasks">${escapeHtml(d.tasks)}</div>
-              </td>
-              <td style="white-space:nowrap;">
-                <span class="type-badge ${qCls}">${d.isHoliday ? 'Holiday' : escapeHtml(d.quiz)}</span>
-              </td>
-              <td style="white-space:nowrap;">
-                <div class="gap-col" style="gap:6px; align-items:flex-start;">
-                  ${d.mins > 0 ? `<span class="points-badge">${d.mins}m · ${(d.mins / 60).toFixed(2)}h</span>` : `<span class="points-empty">0m · 0.00h</span>`}
-                  ${dayStatusBadge}
-                </div>
-              </td>
-            `;
-          }
-
-          html += `</tr>`;
-        });
-      });
-
-      if (!html) {
-        html = `<tr><td colspan="6" style="text-align:center; padding:36px; color:var(--text-muted);">No matching study days found. Try clearing your filter or search! 🌸</td></tr>`;
-      }
-
-      tbody.innerHTML = html;
-    }
-
-    /* ---------------- TAB 6: ALL LESSON & MODULE NOTES HUB ---------------- */
+    /* ---------------- TAB 4: ALL LESSON & MODULE NOTES HUB ---------------- */
     function populateNotesModuleSelect() {
       const sel = document.getElementById('notesModuleFilter');
       if (!sel || sel.options.length > 1) return;
@@ -3197,7 +3008,7 @@
         `;
       };
 
-      // Group strictly by Module so each Module cuts to a fresh section with its Module Note always FIRST
+      // Group strictly by Module so each Module cuts to a fresh collapsible section with its Module Note FIRST and Module Test/Date Footer ALWAYS visible
       let out = '';
       MODULES.forEach(mod => {
         const modItems = filtered.filter(it => it.moduleId === mod.id);
@@ -3210,11 +3021,102 @@
           return a.id - b.id;
         });
 
+        const isCollapsed = !!state.collapsedModules[mod.id] && !q;
         const modSavedCount = modItems.filter(i => i.hasNote).length;
+        const modActiveDays = STUDY_DAYS.filter(d => d.moduleId === mod.id && !isOffDay(d));
+        const modDoneCount = modActiveDays.filter(d => getDayStatus(d) === 'Completed').length;
+
+        const modStatus = getModuleStatus(mod.id);
+        const badgeMeta = getModuleBadgeMeta(modStatus);
+
+        const actualDate = state.moduleActualDate[mod.id] || '';
+        let evalHtml = '';
+        if (actualDate) {
+          const diff = diffDays(mod.targetDate, actualDate);
+          if (diff < 0) evalHtml = `<div class="prog-eval prog-early">⚡ ${Math.abs(diff)}d early</div>`;
+          else if (diff === 0) evalHtml = `<div class="prog-eval prog-ontime">✅ On time</div>`;
+          else evalHtml = `<div class="prog-eval prog-late">⏳ ${diff}d late</div>`;
+        }
+
+        const testRec = state.moduleTests[mod.id] || { current: { date: '', attempt: '1', score: '', notes: '' }, history: [] };
+        const isEditDet = !!editingModuleDetails[mod.id];
+        const isHistOpen = !!openHistoryModules[mod.id];
+
+        const footerHtml = `
+          <div class="notes-module-footer" onclick="event.stopPropagation()">
+            <div class="notes-module-footer-bar">
+              <div class="mod-footer-group">
+                <span class="s-badge ${badgeMeta.cls}" onclick="openModuleStatusMenu('${mod.id}')">${badgeMeta.label} ▾</span>
+                <span class="mono text-muted" style="font-size:11.5px;">${modDoneCount}/${modActiveDays.length} days</span>
+              </div>
+              <span class="mod-footer-divider"></span>
+              <div class="mod-footer-group">
+                <span class="text-muted" style="font-size:12px;">Target: <strong class="mono" style="color:var(--text);">${formatDateShort(mod.targetDate)}</strong></span>
+                <input type="date" class="prog-input" id="prog-date-${mod.id}" value="${escapeHtml(actualDate)}" aria-label="Actual completion date for ${escapeHtml(mod.code)}" />
+                <button class="prog-btn" onclick="saveModuleActualDate('${mod.id}')">💾 Update</button>
+                ${evalHtml}
+              </div>
+              <span class="mod-footer-divider"></span>
+              <div class="mod-footer-group">
+                <span class="details-summary">
+                  Score: <span class="mono" style="color:var(--accent-mint);">${testRec.current.score ? escapeHtml(testRec.current.score) + '%' : '—'}</span>
+                  ${testRec.current.date ? `<span class="text-muted" style="font-size:11px; margin-left:4px;">(${formatDateCompact(testRec.current.date)})</span>` : ''}
+                  ${testRec.current.notes ? `<span class="text-muted" style="font-size:11px; margin-left:4px;">· ${escapeHtml(testRec.current.notes)}</span>` : ''}
+                </span>
+                <button class="history-btn" onclick="toggleModuleHistory('${mod.id}')">🕑 History (${testRec.history.length})</button>
+                <button class="edit-btn" onclick="toggleModuleEdit('${mod.id}')">${isEditDet ? 'Close' : '✏️ Edit'}</button>
+              </div>
+            </div>
+            ${isEditDet ? `
+              <div class="mod-inline-edit">
+                <div class="detail-item">
+                  <label>Test Date</label>
+                  <input type="date" id="det-date-${mod.id}" value="${escapeHtml(testRec.current.date)}" />
+                </div>
+                <div class="detail-item" style="max-width:95px;">
+                  <label>Attempt #</label>
+                  <input type="number" min="1" id="det-attempt-${mod.id}" value="${escapeHtml(testRec.current.attempt || '1')}" />
+                </div>
+                <div class="detail-item" style="max-width:105px;">
+                  <label>Score (%)</label>
+                  <input type="number" min="0" max="100" id="det-score-${mod.id}" value="${escapeHtml(testRec.current.score)}" placeholder="e.g. 92" />
+                </div>
+                <div class="detail-item">
+                  <label>Remark</label>
+                  <input type="text" id="det-notes-${mod.id}" value="${escapeHtml(testRec.current.notes)}" placeholder="Passed / Review" />
+                </div>
+                <div class="details-actions">
+                  <button class="new-attempt-btn" onclick="addModuleAttempt('${mod.id}')">➕ New Attempt</button>
+                  <button class="cancel-btn" onclick="toggleModuleEdit('${mod.id}')">✕</button>
+                  <button class="save-btn" onclick="saveModuleDetails('${mod.id}')">💾 Save</button>
+                </div>
+              </div>
+            ` : ''}
+            ${isHistOpen ? `
+              <div class="history-panel" style="margin-top:0;">
+                <div class="history-title">Past Attempts (${testRec.history.length})</div>
+                <div class="history-list">
+                  ${testRec.history.length === 0
+                    ? `<div class="text-muted" style="font-size:11.5px;">No previous attempts logged yet.</div>`
+                    : testRec.history.map(h => `
+                      <div class="history-item">
+                        <div><span class="text-muted">Attempt:</span> <strong>#${escapeHtml(h.attempt)}</strong></div>
+                        <div><span class="text-muted">Score:</span> <strong style="color:var(--accent-mint);">${escapeHtml(h.score || '-')}%</strong></div>
+                        <div><span class="text-muted">Date:</span> ${escapeHtml(h.date || '-')}</div>
+                        <div><span class="text-muted">Note:</span> ${escapeHtml(h.notes || '-')}</div>
+                      </div>
+                    `).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+
         out += `
-          <div class="notes-module-block">
-            <div class="notes-module-header">
+          <div class="notes-module-block ${isCollapsed ? 'module-collapsed' : ''}">
+            <div class="notes-module-header" onclick="toggleModuleCollapse('${mod.id}')" title="Click to expand or collapse module">
               <div class="notes-module-title">
+                <span class="toggle-icon">▼</span>
                 <span>🧬 ${escapeHtml(mod.name)}</span>
                 <span class="page-badge">📖 ${escapeHtml(mod.pages)}</span>
               </div>
@@ -3222,10 +3124,10 @@
                 <span class="badge-pill ${modSavedCount > 0 ? 'success' : 'muted'}" style="font-size:11px; padding:3px 10px;">
                   ${modSavedCount} / ${modItems.length} Notes Saved
                 </span>
-                <span class="mono text-muted" style="font-size:11.5px;">Test: ${formatDateCompact(mod.targetDate)}</span>
+                <span class="mono text-muted" style="font-size:11.5px;">${isCollapsed ? `Collapsed · ${modItems.length} cards` : `Test: ${formatDateCompact(mod.targetDate)}`}</span>
               </div>
             </div>
-            <div class="notes-grid">${modItems.map(renderCard).join('')}</div>
+            ${!isCollapsed ? `<div class="notes-grid">${modItems.map(renderCard).join('')}</div>${footerHtml}` : ''}
           </div>
         `;
       });
@@ -3272,11 +3174,13 @@
       selectedWeek = weekNum;
       switchTab('week');
       renderAll();
+      const panel = document.getElementById('panel-week');
+      if (panel) panel.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
     window.startEditWeek = function(weekNum) {
       editingWeekNum = weekNum;
-      renderTab4AllWeeks(computeStats());
+      renderLedger(computeStats());
       const inp = document.getElementById(`week-refl-input-${weekNum}`);
       if (inp) inp.focus();
     };
@@ -3286,18 +3190,18 @@
       if (inp) state.weekReflections[weekNum] = inp.value.trim();
       editingWeekNum = null;
       saveState(`Saved Week ${weekNum} reflection`);
-      renderTab4AllWeeks(computeStats());
+      renderLedger(computeStats());
     };
 
     window.cancelWeekReflection = function() {
       editingWeekNum = null;
-      renderTab4AllWeeks(computeStats());
+      renderLedger(computeStats());
     };
 
     window.toggleModuleCollapse = function(modId) {
       state.collapsedModules[modId] = !state.collapsedModules[modId];
       saveState();
-      renderTab5Roadmap();
+      renderTab6Notes();
     };
 
     window.openModuleStatusMenu = function(modId) {
@@ -3322,12 +3226,12 @@
 
     window.toggleModuleEdit = function(modId) {
       editingModuleDetails[modId] = !editingModuleDetails[modId];
-      renderTab5Roadmap();
+      renderTab6Notes();
     };
 
     window.toggleModuleHistory = function(modId) {
       openHistoryModules[modId] = !openHistoryModules[modId];
-      renderTab5Roadmap();
+      renderTab6Notes();
     };
 
     window.saveModuleDetails = function(modId) {
@@ -3352,7 +3256,7 @@
       const nextNum = String((parseInt(cur?.attempt || '1', 10) || 1) + 1);
       state.moduleTests[modId].current = { date: '', attempt: nextNum, score: '', notes: '' };
       saveState(`Archived attempt & started Attempt #${nextNum}`);
-      renderTab5Roadmap();
+      renderTab6Notes();
     };
 
     /* ---------------- NOTES & AI SUMMARY MODAL ---------------- */
@@ -3434,7 +3338,9 @@
 
     document.getElementById('weekSelector').addEventListener('change', e => {
       selectedWeek = parseInt(e.target.value, 10);
-      renderTab3ThisWeek(computeStats());
+      const stats = computeStats();
+      renderTab3ThisWeek(stats);
+      renderLedger(stats);
     });
 
     document.getElementById('btn-complete-week').addEventListener('click', () => {
@@ -3448,15 +3354,7 @@
       const anyExpanded = MODULES.some(m => !state.collapsedModules[m.id]);
       MODULES.forEach(m => { state.collapsedModules[m.id] = anyExpanded; });
       saveState();
-      renderTab5Roadmap();
-    });
-
-    document.querySelectorAll('.filter-pill[data-filter]').forEach(pill => {
-      pill.addEventListener('click', () => {
-        currentFilter = pill.dataset.filter;
-        document.querySelectorAll('.filter-pill[data-filter]').forEach(p => p.classList.toggle('active', p === pill));
-        renderTab5Roadmap();
-      });
+      renderTab6Notes();
     });
 
     document.querySelectorAll('.filter-pill[data-notefilter]').forEach(pill => {
@@ -3475,11 +3373,6 @@
     document.getElementById('notesSearchInput').addEventListener('input', e => {
       notesSearch = e.target.value;
       renderTab6Notes();
-    });
-
-    document.getElementById('roadmapSearch').addEventListener('input', e => {
-      currentSearch = e.target.value;
-      renderTab5Roadmap();
     });
 
     document.getElementById('menu-backdrop').addEventListener('click', closeModuleStatusMenu);
