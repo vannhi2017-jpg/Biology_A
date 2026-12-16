@@ -1701,7 +1701,7 @@
         <h1>Biology A Tracker</h1>
         <div class="header-badge">
           <div class="dot"></div>
-          <span id="top-status-badge">Week 1 · 0 / 52 Done (0.0%)</span>
+          <span id="top-status-badge">Biology A · 0 / 52 Active Days (0.0%) · 0.0 / 74.3 hrs · 0 / 6 Modules</span>
         </div>
       </div>
     </div>
@@ -2503,9 +2503,8 @@
     }
 
     function renderHeader(stats) {
-      const activeWeek = detectCurrentWeek();
       document.getElementById('top-status-badge').textContent =
-        `Week ${activeWeek} · ${stats.completedCount} / ${stats.totalActive} Done (${stats.pct.toFixed(1)}%)`;
+        `Biology A · ${stats.completedCount} / ${stats.totalActive} Active Days (${stats.pct.toFixed(1)}%) · ${stats.doneHours.toFixed(1)} / ${stats.totalHours.toFixed(1)} hrs · ${stats.passedModules} / ${MODULES.length} Modules`;
     }
 
     /* ---------------- TAB 1: WORKFLOW & MODULE SUMMARY ---------------- */
